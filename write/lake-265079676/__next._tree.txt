@@ -1,4 +1,7 @@
-:HL["/_next/static/chunks/c4ce84cec5927d86.css","style"]
-:HL["/_next/static/chunks/bb5fbe1d929cff87.css","style"]
+:HL["/_next/static/chunks/11fwf4il5x8e5.css","style"]
+:HL["/_next/static/chunks/2e4lxq9wjah5k.css","style"]
 :HC["/",""]
-0:{"buildId":"3V_qyMPC3_Cqh-trNVvRf","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"write","paramType":null,"paramKey":"write","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"lake-265079676","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"lake-265079676","s":["components","hooks","services","stores"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"write","h":64,"c":"$Q2"}]]
+0:{"b":"PUuD080doyVu79SShzhkN","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
