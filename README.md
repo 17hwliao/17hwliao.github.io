@@ -49,7 +49,7 @@ npm run publish:pages
 
 发布脚本隔离构建根路径静态站，校验文章页面和本地配图，再向本仓库 `main` 分支追加静态提交。相同源码版本重复运行会跳过，不强制覆盖并发更新。本仓库是生成物，请在源码仓库修改页面或内容；本 README 模板位于源码的 `scripts/pages-repository.README.md`。
 
-旧地址 `17hwliao.github.io/17hwliao-blog/` 迁移后用于跳转到当前站点。
+旧地址 `17hwliao.github.io/17hwliao-blog/` 不再维护；旧仓库关闭 GitHub Pages 后将失效。
 
 ## 技术与许可
 

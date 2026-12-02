@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/c4ce84cec5927d86.css","style"]
 :HL["/_next/static/chunks/bb5fbe1d929cff87.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/489ad9170a5ffec8.css","style"]
-0:{"buildId":"IF4vUVZlfCqHcuojQQ2Ku","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"(home)","paramType":null,"paramKey":"(home)","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/_next/static/chunks/a67e136bf7778e62.css","style"]
+0:{"buildId":"jkaYu9d9oQUxYZHjxucPw","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"(home)","paramType":null,"paramKey":"(home)","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
