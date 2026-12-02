@@ -1,37 +1,221 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-269639535","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T9496,<h2 id="文件读取">文件读取</h2><h3 id="一次性读取">一次性读取</h3><h1 id="核心区别总结超级清晰">. 核心区别总结（超级清晰）</h1><p>表格</p>
+<table class="ne-table" id="AUzgw"><tbody><tr><td width="150"><p class="ne-p" id="ubc6d1f77"><strong><span class="ne-text">方式</span></strong></p></td><td width="150"><p class="ne-p" id="ue7f8dd68"><strong><span class="ne-text">返回类型</span></strong></p></td><td width="150"><p class="ne-p" id="uf93f636c"><strong><span class="ne-text">数据</span></strong></p></td><td width="150"><p class="ne-p" id="u9d5fef92"><strong><span class="ne-text">要不要关闭</span></strong></p></td><td width="150"><p class="ne-p" id="uac17767e"><strong><span class="ne-text">适合场景</span></strong></p></td></tr><tr><td width="150"><p class="ne-p" id="ue795b0e9"><strong><span class="ne-text">os.ReadFile</span></strong></p></td><td width="150"><p class="ne-p" id="ufbd16880"><code class="ne-code"><span class="ne-text">[]byte</span></code></p></td><td width="150"><p class="ne-p" id="uc3980b75"><strong><span class="ne-text">文件全部内容</span></strong></p></td><td width="150"><p class="ne-p" id="u914110e8"><span class="ne-text">❌</span><span class="ne-text"> 不用</span></p></td><td width="150"><p class="ne-p" id="u0d52f101"><span class="ne-text">小文件、直接读</span></p></td></tr><tr><td width="150"><p class="ne-p" id="u213b42ec"><strong><span class="ne-text">os.Open</span></strong></p></td><td width="150"><p class="ne-p" id="u5400429d"><code class="ne-code"><span class="ne-text">*os.File</span></code></p></td><td width="150"><p class="ne-p" id="ua8097987"><strong><span class="ne-text">文件指针</span></strong></p></td><td width="150"><p class="ne-p" id="udc99a74b"><span class="ne-text">✅</span><span class="ne-text"> </span><strong><span class="ne-text">必须关</span></strong></p></td><td width="150"><p class="ne-p" id="uba90eb75"><span class="ne-text">大文件、逐行读、分段读</span></p></td></tr></tbody></table>
+
+
+<pre data-code="byteData, _ := os.ReadFile(&quot;go_study/hello.txt&quot;)
+fmt.Println(string(byteData))" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">byteData</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ReadFile</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/hello.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">byteData</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span></span></code></pre><h3 id="获取当前go文件的路径">获取当前go文件的路径</h3><p>后面实现文件上传的时候都要使用 io 分片 :</p>
+<pre data-code="var filepath string = &quot;./ / / / /&quot;  
+//使用io分片实现全部文件的上传工作 ; 
+os.Open(filepath).var (file , err)
+if err != nil {
+  fmp(err) 
+  return err  
+}
+// 使用defer 后手关一下系统消耗 :
+defer file.Close() 
+
+for {
+  buf := make([]byte,32) 
+  _ , err = file.Read(buf)
+  if err == io.EOF {
+      break 
+  }
+  fmp (&quot;%s&quot; , string(buf))
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> filepath</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "./ / / / /"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">  </span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//使用io分片实现全部文件的上传工作 ; </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">filepath</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  fmp</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">  </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 使用defer 后手关一下系统消耗 :</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">defer</span><span style="color:#E45649;--shiki-dark:#E06C75"> file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Close</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">for</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  buf</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> make</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66">32</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  _</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">buf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> ==</span><span style="color:#E45649;--shiki-dark:#E06C75"> io</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">EOF</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">      break</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmp</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">buf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p><strong>需要先创建一个 使用 bufio 类中 对象 的 代理 对象</strong></p>
+<p>可以通过获取当前go文件的路径，然后用相对于当前go文件的路径去打开文件</p>
+<pre data-code="// GetCurrentFilePath 获取当前文件路径
+func GetCurrentFilePath() string {
+  _, file, _, _ := runtime.Caller(1)
+  return file
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// GetCurrentFilePath 获取当前文件路径</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> GetCurrentFilePath</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> runtime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Caller</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> file</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h3 id="分片读---gt-使用-buf-创建字节数组">分片读 --&gt; 使用 buf : 创建字节数组</h3><pre data-code="file, _ := os.Open(&quot;go_study/hello.txt&quot;)
+defer file.Close()
+for {
+  buf := make([]byte, 1)   //每次读取 1 个字节
+  _, err := file.Read(buf)    // 获取到读取后的字节数组
+  if err == io.EOF {
+    break
+  }
+  fmt.Printf(&quot;%s&quot;, buf)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/hello.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">defer</span><span style="color:#E45649;--shiki-dark:#E06C75"> file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Close</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">for</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  buf</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> make</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//每次读取 1 个字节</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">buf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)    </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 获取到读取后的字节数组</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> ==</span><span style="color:#E45649;--shiki-dark:#E06C75"> io</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">EOF</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    break</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">buf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h3 id="带缓冲读---gt-使用readreader---gt-内部实现的-readline-实现按行读取">带缓冲读 --&gt; 使用ReadReader : --&gt; 内部实现的 ReadLine 实现按行读取</h3><p>按行读</p>
+<pre data-code="file, _ := os.Open(&quot;go_study/hello.txt&quot;)
+buf := bufio.NewReader(file)
+for {
+  line, _, err := buf.ReadLine() 
+  fmt.Println(string(line)) 
+  if err != nil { 
+    break
+  }
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/hello.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">buf</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> bufio</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewReader</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">for</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  line</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> buf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ReadLine</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">line</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)) </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    break</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>指定分割符</p>
+<p>Go复制代码</p>
+<p><strong>使用 for 读取的时候 要获取内部 error 防止出现报错</strong></p>
+<pre data-code="file, _ := os.Open(&quot;go_study/hello.txt&quot;)
+scanner := bufio.NewScanner(file)
+scanner.Split(bufio.ScanWords) // 按照单词读
+//scanner.Split(bufio.ScanLines) // 按照行读
+//scanner.Split(bufio.ScanRunes) // 按照中文字符读
+//scanner.Split(bufio.ScanBytes) // 按照字节读读，中文会乱码
+
+for scanner.Scan() {
+  fmt.Println(scanner.Text())    
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/hello.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">scanner</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> bufio</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewScanner</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">file</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">scanner</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Split</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">bufio</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ScanWords</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 按照单词读</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//scanner.Split(bufio.ScanLines) // 按照行读</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//scanner.Split(bufio.ScanRunes) // 按照中文字符读</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//scanner.Split(bufio.ScanBytes) // 按照字节读读，中文会乱码</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">for</span><span style="color:#E45649;--shiki-dark:#E06C75"> scanner</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">scanner</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Text</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())    </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="文件写入">文件写入</h2><h3 id="一次性写">一次性写</h3><pre data-code="err := os.WriteFile(&quot;go_study/file1.txt&quot;, []byte(&quot;这是内容&quot;), os.ModePerm)
+fmt.Println(err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">WriteFile</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/file1.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, []</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"这是内容"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#E45649;--shiki-dark:#E06C75">os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ModePerm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h3 id="文件的打开方式">文件的打开方式</h3><p>常见的一些打开模式</p>
+<pre data-code="// 如果文件不存在就创建
+os.O_CREATE|os.O_WRONLY   实现写入的时候的打开状态
+// 追加写
+os.O_APPEND|os.O_WRONLY    
+// 可读可写
+os.O_RDWR          
+os.O_CREATE|os.O_RDONLY, 0777)  实现只读  --&gt;  实现 io.ReaderAll(file) " data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>// 如果文件不存在就创建</span></span>
+<span class="line"><span>os.O_CREATE|os.O_WRONLY   实现写入的时候的打开状态</span></span>
+<span class="line"><span>// 追加写</span></span>
+<span class="line"><span>os.O_APPEND|os.O_WRONLY    </span></span>
+<span class="line"><span>// 可读可写</span></span>
+<span class="line"><span>os.O_RDWR          </span></span>
+<span class="line"><span>os.O_CREATE|os.O_RDONLY, 0777)  实现只读  -->  实现 io.ReaderAll(file) </span></span></code></pre><p>完整的模式</p>
+<pre data-code="const (
+  O_RDONLY int = syscall.O_RDONLY // 只读
+  O_WRONLY int = syscall.O_WRONLY // 只写
+  O_RDWR   int = syscall.O_RDWR   // 读写
+  
+  O_APPEND int = syscall.O_APPEND // 追加
+  O_CREATE int = syscall.O_CREAT  // 如果不存在就创建
+  O_EXCL   int = syscall.O_EXCL   // 文件必须不存在
+  O_SYNC   int = syscall.O_SYNC   // 同步打开
+  O_TRUNC  int = syscall.O_TRUNC  // 打开时清空文件
+)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>const (</span></span>
+<span class="line"><span>  O_RDONLY int = syscall.O_RDONLY // 只读</span></span>
+<span class="line"><span>  O_WRONLY int = syscall.O_WRONLY // 只写</span></span>
+<span class="line"><span>  O_RDWR   int = syscall.O_RDWR   // 读写</span></span>
+<span class="line"><span>  </span></span>
+<span class="line"><span>  O_APPEND int = syscall.O_APPEND // 追加</span></span>
+<span class="line"><span>  O_CREATE int = syscall.O_CREAT  // 如果不存在就创建</span></span>
+<span class="line"><span>  O_EXCL   int = syscall.O_EXCL   // 文件必须不存在</span></span>
+<span class="line"><span>  O_SYNC   int = syscall.O_SYNC   // 同步打开</span></span>
+<span class="line"><span>  O_TRUNC  int = syscall.O_TRUNC  // 打开时清空文件</span></span>
+<span class="line"><span>)</span></span></code></pre><h3 id="文件的权限">文件的权限</h3><p>主要用于linux系统，在windows下这个参数会被无视，代表文件的模式和权限位，</p>
+<p>三个占位符</p>
+<p>第一个是文件所有者所拥有的权限</p>
+<p>第二个是文件所在组对其拥有的权限</p>
+<p>第三个占位符是指其他人对文件拥有的权限</p>
+<p>根据UNIX系统的权限模型，文件或目录的权限模式由三个数字表示，分别代表 所有者（Owner） 、组（Group） 和 其他用户(Other) 的权限。每个数字由三个比特位组成，分别代表读、写和执行权限。因此，对于一个mode参数值，它的每一个数字都是一个八进制数字，代表三个比特位的权限组合</p>
+<pre data-code="R：读，Read的缩写，八进制值为 4；
+W：写，Write的缩写，八进制值为 2；
+X：执行，Execute的缩写，八进制值为 1；" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>R：读，Read的缩写，八进制值为 4；</span></span>
+<span class="line"><span>W：写，Write的缩写，八进制值为 2；</span></span>
+<span class="line"><span>X：执行，Execute的缩写，八进制值为 1；</span></span></code></pre><p>例如</p>
+<pre data-code="0444 表示三者均为只读的权限；
+0666 表示三者均为“读写”的权限；
+0777 表示三者均为读写执行的权限；
+0764 表示所有者有读写执行（7=4+2+1）的权限，组有读写（6=4+2）的权限，其他用户则为只读（4=4）；" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>0444 表示三者均为只读的权限；</span></span>
+<span class="line"><span>0666 表示三者均为“读写”的权限；</span></span>
+<span class="line"><span>0777 表示三者均为读写执行的权限；</span></span>
+<span class="line"><span>0764 表示所有者有读写执行（7=4+2+1）的权限，组有读写（6=4+2）的权限，其他用户则为只读（4=4）；</span></span></code></pre><h2 id="文件复制">文件复制</h2><p>Go复制代码</p>
+<p><strong>io . Copy( 目标文件 , 拷贝文件 )</strong></p>
+<pre data-code="io.Copy(dst Writer, src Reader) (written int64, err error)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>io.Copy(dst Writer, src Reader) (written int64, err error)</span></span></code></pre><p>将src文件的内容复制到dst文件</p>
+<pre data-code="read, _ := os.Open(&quot;go_study/file1.txt&quot;)
+write, _ := os.Create(&quot;go_study/file3.txt&quot;) // 默认是 可读可写，不存在就创建，清空文件
+n, err := io.Copy(write, read)
+fmt.Println(n, err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/file1.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study/file3.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 默认是 可读可写，不存在就创建，清空文件</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">n</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> io</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Copy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">n</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h2 id="目录操作">目录操作</h2><pre data-code="dir, _ := os.ReadDir(&quot;go_study&quot;)
+for _(索引), entry(value) := range dir {
+  info, _ := entry.Info()
+  fmt.Println(entry.IsDir(), entry.Name(), info.Size()) // 是否是文件夹 , 文件名，文件大小，单位比特
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">dir</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ReadDir</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"go_study"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">for</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">索引</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#4078F2;--shiki-dark:#61AFEF">entry</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#383A42;--shiki-dark:#E5C07B">:=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> range</span><span style="color:#E45649;--shiki-dark:#E06C75"> dir</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> entry</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">entry</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">IsDir</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(), </span><span style="color:#E45649;--shiki-dark:#E06C75">entry</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(), </span><span style="color:#E45649;--shiki-dark:#E06C75">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Size</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()) </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 是否是文件夹 , 文件名，文件大小，单位比特</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="参考文档">参考文档</h2><p>文件打开模式 <a href="https://zhuanlan.zhihu.com/p/602074026">https://zhuanlan.zhihu.com/p/602074026</a></p>
+<p>go文件权限 <a href="https://blog.csdn.net/qq_35844043/article/details/129380567">https://blog.csdn.net/qq_35844043/article/details/129380567</a></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-269639535","config":{"title":"Go 文件读写与缓冲 I/O","tags":["Goland"],"date":"2026-05-13T09:50:13.000Z","createdAt":"2026-05-13T09:50:13.000Z","updatedAt":"2026-06-26T13:35:52.000Z","contentUpdatedAt":"2026-06-26T13:35:51.000Z","firstPublishedAt":"2026-05-13T09:50:20.947Z","publishedAt":"2026-06-26T13:35:51.000Z","summary":"文件读取一次性读取. 核心区别总结（超级清晰）表格方式","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":269639535,"slug":"bdq4yqy6s7pg36u8","directory":["Goland","Goland 语言入门","文件操作"],"status":1,"empty":false,"bodySha256":"9c4583ef46bc437fde73a98f59facac5759825416948c2e8614281b0f5348637","missingImageReferences":[]}},"html":"$17","toc":[{"id":"文件读取","text":"文件读取","level":2},{"id":"一次性读取","text":"一次性读取","level":3},{"id":"核心区别总结超级清晰","text":"\\. 核心区别总结（超级清晰）","level":1},{"id":"获取当前go文件的路径","text":"获取当前go文件的路径","level":3},{"id":"分片读---gt-使用-buf-创建字节数组","text":"分片读 \\-\\-&gt; 使用 buf : 创建字节数组","level":3},{"id":"带缓冲读---gt-使用readreader---gt-内部实现的-readline-实现按行读取","text":"带缓冲读 \\-\\-&gt; 使用ReadReader : \\-\\-&gt; 内部实现的 ReadLine 实现按行读取","level":3},{"id":"文件写入","text":"文件写入","level":2},{"id":"一次性写","text":"一次性写","level":3},{"id":"文件的打开方式","text":"文件的打开方式","level":3},{"id":"文件的权限","text":"文件的权限","level":3},{"id":"文件复制","text":"文件复制","level":2},{"id":"目录操作","text":"目录操作","level":2},{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-269639535","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

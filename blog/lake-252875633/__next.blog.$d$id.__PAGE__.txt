@@ -1,37 +1,149 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-252875633","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T2fea,<ul>
+<li>集合根接口 :</li>
+</ul>
+<p>其他具体实现放十六天的不同集合中去了</p>
+<ol>
+<li>boolean containsAll( Collection&lt;?&gt; c ) ; //判断所给是否为子集</li>
+</ol>
+<p>实际使用 : List1.containsAll(List2)</p>
+<ol start="2">
+<li>default boolean removeIf( Predicate&lt;? super T&gt; filter ) //按条件删除元素</li>
+</ol>
+<p>boolean changed = numbers.removeIf(n -&gt; n % 2 == 0); //删除队内偶数</p>
+<ol start="3">
+<li><p>clear( Collection&lt;?&gt; c ) //清除当前集合中的全部元素</p>
+</li>
+<li><p>boolean equals( Object c ) //比较是否元素相等</p>
+</li>
+</ol>
+<p>int hashcode() //不同集合中求hashcode的方法也不同</p>
+<ol start="5">
+<li><p>boolean` addAll(int pos , collection&lt;? extends T&gt;c ) 在指定位置插入指定集合的全部元素 : 底层迭代器实现</p>
+</li>
+<li><p>boolean containsAll( Collection&lt;?&gt;c )在尾部添加该列表的全部元素</p>
+</li>
+<li><p>default void replaceAll( UNaryOperator&lt;T&gt; operator ) //对所有元素执行所给操作</p>
+</li>
+<li><p>default void sort( Comparator &lt;? super T&gt;c ) //基础排序</p>
+</li>
+<li><p>get( int pos ) //得到pos位置的数 , set(int pos) //设置pos位置的元素</p>
+</li>
+<li><p>独特的搜索函数 : int indexof( Object o) 查询该元素在当前列表第一次出现下标 int lastIndexOf( Object o ) 查询该元素在当前列表中的最后一次出现</p>
+</li>
+<li><p>List&lt;T&gt;subList( int fromIndex , int toIndex )返回当前集合在指定范围内的子集</p>
+</li>
+<li><p>内部实现的ArrayList内部实现的add等方法 , 内部都会调用grow扩容方法 ; 底层 : private Object[] grow( int mincapacity )</p>
+</li>
+</ol>
+<p>列表内部空间大小 不为0时 , 按照当前长度 , 最小( 传入 )和推荐( 当前大小的0.5倍 )长度三参数实现扩容操作 为0时, 初始化大小为max(mincapacity , 10 ) 内部参数固定为10</p>
+<p>扩容的辅助方法 : newlength( int oldLength , int minGrowth , int prefGrowth ) 比较minGrowth和 prefGrowth得出新的长度 max(,,,) + old</p>
+<p>超出 : return hugeLength(int oldLenfth m int minGrowth) 三种判断</p>
+<p>&lt;0 超出int最大值 || &lt;= 最大长度范围 ,len = 最大长度 || 位于最大长度和int 范围之间的直接返回/抛出异常</p>
+<p>|| 不加参数 , 重载调用的是容量+1 , 操作</p>
+<ul>
+<li>List列表 ( 线性表 )</li>
+</ul>
+<p>在定义集合类时直接 List&lt;类型&gt; 名 = new 需要实现的数据结构类型&lt;&gt;() ;</p>
+<p>接口定义 , 可以使用全部方法 , 方便之后转化类型</p>
+<p>创建顺序表 : ArrayList&lt;&gt;() ; LinkedList&lt;&gt;() ;</p>
+<p>实现创建列表 + 初始化为已知数组 : List&lt;类型&gt; 名= Array.asList() ; 直接传多个元素 , 引用类型都是 OK 的</p>
+<ul>
+<li>Java迭代器</li>
+</ul>
+<p>内部指针指向的是原数组中的元素的顺序不会变 ;</p>
+<p>for(var it : list){}</p>
+<p>在编译后转化为 Iterator var2 = list.i terator() ;</p>
+<p>while( var2.hasNext() ){ String s = (String)var2.next() } ;</p>
+<p>集合类都支持 foreach 语句 :</p>
+<p>Iterator 内部定义的方法 : boolean hasNext() ;先判断才向后迭代</p>
+<p>T next() ; 遍历当前的元素 ;</p>
+<p>迭代器名.remove 移除上一个被遍历元素 ;</p>
+<p>注意迭代器是一次性用品;</p>
+<p>局部变量是不可放置在lambda方法中的 , 这里也不可以放置</p>
+<p>转化为静态变量可实现 ++ ;</p>
+<p>list.forEach(lambda语句) : 内部实现依然是迭代器 -&gt; for(T t : this) -&gt; iterator 迭代器while循环实现 常见一般为输出语句 -&gt; 可以转化为方法引用 ; ( 局部变量不可以输入 )</p>
+<ul>
+<li>最底层( 低过Object )的接口Iterable :</li>
+</ul>
+<p>内部装载的是 Iterator 迭代器的创建方法 :</p>
+<p>通过借Iterable提供迭代器生成方法, 只要实现类, 就可以调用foreach语法 :</p>
+<pre data-code="static class Test implements Iterable&lt;String&gt;{
+    @Override
+    public Iterator&lt;String&gt; iterator() {
+        return new Iterator&lt;String&gt;(){   //生成匿名的Iterator对象
+            @Override
+            public boolean hasNext() {
+                return true ;
+            }
+            @Override
+            public String next(){
+                return &quot;gay&quot; ;
+            }
+        } ;
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Test</span><span style="color:#A626A4;--shiki-dark:#C678DD"> implements</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Iterable</span><span style="color:#C18401;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#C18401;--shiki-dark:#ABB2BF">></span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Override</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Iterator</span><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#4078F2;--shiki-dark:#61AFEF"> iterator</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Iterator</span><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>(){   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//生成匿名的Iterator对象</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Override</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> boolean</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> hasNext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                return</span><span style="color:#986801;--shiki-dark:#D19A66"> true</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Override</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> next</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                return</span><span style="color:#50A14F;--shiki-dark:#98C379"> "gay"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        } ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p><strong>ListIterator</strong> 看作是 <strong>Iterator</strong> 版增强版 : 列表专用的</p>
+<table class="ne-table" id="B8QIQ"><tbody><tr><td width="250"></td><td width="250"><p class="ne-p" id="ufd12a55c"><span class="ne-text">属性</span></p></td><td width="250"><p class="ne-p" id="u10a36616"><span class="ne-text">Iterator</span></p></td><td width="250"><p class="ne-p" id="ufe9a4af7"><span class="ne-text">ListIterator</span></p></td></tr><tr><td width="250"></td><td width="250"><p class="ne-p" id="uf3b27333"><strong><span class="ne-text">遍历方向</span></strong></p></td><td width="250"><p class="ne-p" id="ucd4009fa"><span class="ne-text">只能向前（单向）</span></p></td><td width="250"><p class="ne-p" id="u183dd1e6"><span class="ne-text">双向（向前和向后）</span></p></td></tr><tr><td width="250"></td><td width="250"><p class="ne-p" id="udb50944d"><strong><span class="ne-text">获取索引</span></strong></p></td><td width="250"><p class="ne-p" id="u3e362895"><span class="ne-text">❌</span><span class="ne-text"> 不支持</span></p></td><td width="250"><p class="ne-p" id="u4472d1f5"><span class="ne-text">✅</span><span class="ne-text"> </span><code class="ne-code"><span class="ne-text">nextIndex()</span></code></p><p class="ne-p" id="ue1e81111"><span class="ne-text">、</span><code class="ne-code"><span class="ne-text">previousIndex()</span></code></p></td></tr><tr><td width="250"></td><td width="250"><p class="ne-p" id="ud2024104"><strong><span class="ne-text">修改元素</span></strong></p></td><td width="250"><p class="ne-p" id="uaa5a49ff"><span class="ne-text">❌</span><span class="ne-text"> 不支持</span></p></td><td width="250"><p class="ne-p" id="u476208e0"><span class="ne-text">✅</span><span class="ne-text"> </span><code class="ne-code"><span class="ne-text">set(E e)</span></code></p><p class="ne-p" id="u772a37ff"><span class="ne-text"> </span><span class="ne-text">替换当前元素</span></p></td></tr><tr><td width="250"></td><td width="250"><p class="ne-p" id="u8d52d2f0"><strong><span class="ne-text">添加元素</span></strong></p></td><td width="250"><p class="ne-p" id="u8e0a8ad8"><span class="ne-text">❌</span><span class="ne-text"> 不支持</span></p></td><td width="250"><p class="ne-p" id="u0cd37b98"><span class="ne-text">✅</span><span class="ne-text"> </span><code class="ne-code"><span class="ne-text">add(E e)</span></code></p><p class="ne-p" id="u031215c1"><span class="ne-text"> </span><span class="ne-text">添加元素</span></p></td></tr><tr><td width="250"><p class="ne-p" id="ub2c405ca"><span class="ne-text"> </span></p></td><td width="250"><p class="ne-p" id="uda2b3125"><strong><span class="ne-text">前一个元素</span></strong></p></td><td width="250"><p class="ne-p" id="ub16617ea"><span class="ne-text">❌</span><span class="ne-text"> 不支持</span></p></td><td width="250"><p class="ne-p" id="u8fefd841"><span class="ne-text">✅</span><span class="ne-text"> </span><code class="ne-code"><span class="ne-text">previous()</span></code></p><p class="ne-p" id="u7412d862"><span class="ne-text">、</span><code class="ne-code"><span class="ne-text">hasPrevious()</span></code></p></td></tr><tr><td width="250"></td><td width="250"><p class="ne-p" id="uf0c1eee5"><strong><span class="ne-text">适用范围</span></strong></p></td><td width="250"><p class="ne-p" id="ue0b485af"><span class="ne-text">所有Collection</span></p></td><td width="250"><p class="ne-p" id="u724023e4"><span class="ne-text">仅List及其子类</span></p></td></tr></tbody></table>
+
+<p>LisrtIterator&lt;String&gt; listIterator = list.listIterator() ;</p>
+<p>相当于创建了一个list的迭代器 :</p>
+<p>可以实现动态加法 ; listIterator.add(&quot; &quot;) ,每执行一次操作执行一次add操作 ;</p>
+<p>实现向前迭代 :( 使用的是ListIterator 创建迭代器)</p>
+<p>iterator.hasPrevious() [ while条件 ]</p>
+<p>String next = iterator.previous() ; 向前迭代取值 ;</p>
+<p>`</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-252875633","config":{"title":"Java List 与迭代器：集合操作和 ArrayList 扩容","tags":["JAVA","java学习路线"],"date":"2026-01-12T23:54:11.000Z","createdAt":"2026-01-12T23:54:11.000Z","updatedAt":"2026-01-15T04:28:26.000Z","contentUpdatedAt":"2026-01-15T04:28:25.000Z","firstPublishedAt":"2026-01-12T23:54:30.805Z","publishedAt":"2026-01-15T04:28:25.000Z","summary":"集合根接口 : 其他具体实现放十六天的不同集合中去了boolean containsAll( Collection c ) ; //判断所给是否为子集实际使用 : List1.containsAll(List2)default boolean removeIf( Predicate ...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":252875633,"slug":"euw5351kgk1603ku","directory":["java学习路线","基础语法学习","第十七天学习"],"status":1,"empty":false,"bodySha256":"999084d201985cffb398dbe4826c88d19793ebdf57d375a94cde3bba42820ee1","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-252875633","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

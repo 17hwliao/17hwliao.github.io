@@ -1,37 +1,62 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-275589455","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T1b30,<p>安装goctl</p>
+<pre data-code="go install github.com/zeromicro/go-zero/tools/goctl@latest" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/zeromicro/go-zero/tools/goctl@latest</span></span></code></pre><p>安装protoc全家桶</p>
+<pre data-code="goctl env check --install --verbose --force" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">goctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> env</span><span style="color:#50A14F;--shiki-dark:#98C379"> check</span><span style="color:#986801;--shiki-dark:#D19A66"> --install</span><span style="color:#986801;--shiki-dark:#D19A66"> --verbose</span><span style="color:#986801;--shiki-dark:#D19A66"> --force</span></span></code></pre><p>Vue复制代码</p>
+<p>项目中用来实现创建go_zero</p>
+<pre data-code="go get -u github.com/zeromicro/go-zero@latest" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#986801;--shiki-dark:#D19A66"> -u</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/zeromicro/go-zero@latest</span></span></code></pre><p>goland安装goctl插件</p>
+<p>快速创建一个api服务</p>
+<pre data-code="goctl api new api" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">goctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> api</span><span style="color:#50A14F;--shiki-dark:#98C379"> new</span><span style="color:#50A14F;--shiki-dark:#98C379"> api</span></span></code></pre><p>然后修改一下user/api/internal/logic/apilogic.go文件</p>
+<pre data-code="func (l *ApiLogic) Api(req *types.Request) (resp *types.Response, err error) {
+  // todo: add your logic here and delete this line
+
+  return &amp;types.Response{Message: &quot;枫枫&quot;}, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">ApiLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Api</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">req</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Request</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">resp</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">err</span><span style="color:#A626A4;--shiki-dark:#C678DD"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // todo: add your logic here and delete this line</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">Message</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>快速创建一个rpc服务</p>
+<pre data-code="goctl rpc new rpc" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">goctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc</span><span style="color:#50A14F;--shiki-dark:#98C379"> new</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc</span></span></code></pre><p>然后在user的api目录运行</p>
+<pre data-code="go run api.go" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> run</span><span style="color:#50A14F;--shiki-dark:#98C379"> api.go</span></span></code></pre><p>访问 127.0.0.1:8888/from/me 能看到数据就说明环境安装好了</p>
+<h2 id="参考文档">参考文档</h2><p>环境搭建 <a href="https://blog.csdn.net/xwh3165037789/article/details/131577365">https://blog.csdn.net/xwh3165037789/article/details/131577365</a></p>
+<p>官方文档 <a href="https://go-zero.dev/docs/tasks/installation/goctl">https://go-zero.dev/docs/tasks/installation/goctl</a></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275589455","config":{"title":"go-zero 环境：goctl 与 protoc","tags":["Goland","GO-zero"],"date":"2026-06-29T00:56:18.000Z","createdAt":"2026-06-29T00:56:18.000Z","updatedAt":"2026-06-30T08:38:21.000Z","contentUpdatedAt":"2026-06-30T08:38:20.000Z","firstPublishedAt":"2026-06-29T00:56:24.028Z","publishedAt":"2026-06-30T08:38:20.000Z","summary":"安装goctlVue复制代码go install github.com/zeromicro/go-zero/tools/goctl@latest安装protoc全家桶 Vue复制代码goctl env check --insta","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275589455,"slug":"xf4egurwv17seug0","directory":["GO-zero","环境构建"],"status":1,"empty":false,"bodySha256":"3e217c10260640ed98d9a9560b7b827390ce89056ddd0193ddbf0fbfe4d84d50","missingImageReferences":[]}},"html":"$17","toc":[{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-275589455","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

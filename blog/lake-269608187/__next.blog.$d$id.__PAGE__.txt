@@ -1,37 +1,181 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-269608187","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T4098,<p>go的异常处理可能是这门语言唯一的一个诟病了吧</p>
+<p>由于go语言没有捕获异常的机制，导致每调一个函数都要接一下这个函数的error</p>
+<p>网上有个梗，叫做error是go的一等公民</p>
+<h2 id="常见的异常处理">常见的异常处理</h2><h3 id="向上抛">向上抛</h3><p>将错误交给上一级处理</p>
+<p>一层调用接着一层调用 , 一层一层实现上抛异常处理异常</p>
+<p>一般是用于框架层，有些错误框架层面不能擅做决定，将错误向上抛不失为一个好的办法</p>
+<pre data-code="package main
+
+import (
+  &quot;errors&quot;
+  &quot;fmt&quot;
+)
+
+func Parent() error {
+  err := method() // 遇到错误向上抛
+  return err
+}
+func method() error {
+  return errors.New(&quot;出错了&quot;)
+}
+
+func main() {
+  fmt.Println(Parent())
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "errors"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "fmt"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Parent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> method</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 遇到错误向上抛</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> method</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"出错了"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Parent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h3 id="中断程序">中断程序</h3><p>遇到错误直接停止程序</p>
+<p>这种一般是用于<strong>初始化，一旦初始化出现错误，程序继续走下去也意义不大了，还不如中断掉</strong></p>
+<pre data-code="package main
+
+import (
+  &quot;fmt&quot;
+  &quot;os&quot;
+)
+
+func init() {
+  // 读取配置文件中，结果路径错了
+  _, err := os.ReadFile(&quot;xxx&quot;)
+  if err != nil {             打印失败信息(时间) , 内部会直接删除错误 --&gt; log.Fatal(err) 
+    panic(err.Error())  --=&gt; 栈信息
+  }
+}
+
+func main() {
+  fmt.Println(&quot;啦啦啦&quot;)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "fmt"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "os"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> init</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // 读取配置文件中，结果路径错了</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ReadFile</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"xxx"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {             </span><span style="color:#4078F2;--shiki-dark:#61AFEF">打印失败信息</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">时间</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) , </span><span style="color:#E45649;--shiki-dark:#E06C75">内部会直接删除错误</span><span style="color:#383A42;--shiki-dark:#56B6C2"> --></span><span style="color:#E45649;--shiki-dark:#E06C75"> log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    panic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())  </span><span style="color:#383A42;--shiki-dark:#56B6C2">--</span><span style="color:#383A42;--shiki-dark:#E5C07B">=</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#E45649;--shiki-dark:#E06C75"> 栈信息</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"啦啦啦"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h3 id="恢复程序">恢复程序</h3><p><strong>出现异常的时候 , 会直接结束程序 , 利用deter 的 特性实现 在程序结束前 恢复异常</strong></p>
+<p><strong>程序崩溃（panic） 会先执行 defer 代码</strong></p>
+<ul>
+<li><strong>recover () 必须写在 defer 里面才能抓到 panic</strong></li>
+<li><strong>recover () 抓到错误 → 程序恢复正常，不会崩</strong></li>
+</ul>
+<p>我们可以在一个函数里面，使用一个defer，可以实现对panic的捕获</p>
+<p>以至于出现错误不至于让程序直接崩溃</p>
+<p>这种一般也是框架层的异常处理所做的</p>
+<pre data-code="package main
+
+import (
+  &quot;fmt&quot;
+  &quot;runtime/debug&quot;
+)
+
+func read() {
+  defer func() {
+  err := recover();
+    if  err != nil {
+      fmt.Println(err) // 捕获异常，打印错误信息
+      // 打印错误的堆栈信息
+      s := string(debug.Stack())
+      fmt.Println(s)
+    }
+  }()
+  var list = []int{2, 3}
+  fmt.Println(list[2]) // 肯定会有一个panic , 访问控制--&gt; 直接炸
+}
+
+func main() {
+
+  read()  //
+  
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "fmt"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "runtime/debug"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  defer</span><span style="color:#A626A4;--shiki-dark:#C678DD"> func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> recover</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 捕获异常，打印错误信息</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      // 打印错误的堆栈信息</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      s</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">debug</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Stack</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }()</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> list</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]) </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 肯定会有一个panic , 访问控制--> 直接炸</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>当然，这个用于捕获异常的defer的延迟函数可以在调用链路上的任何一个函数上</p>
+<p>一般用于在最上层函数，捕获所有异常</p>
+<h2 id="参考文档">参考文档</h2><p>golang异常处理 <a href="https://www.cnblogs.com/ShineLeBlog/p/17648132.html">https://www.cnblogs.com/ShineLeBlog/p/17648132.html</a></p>
+<p>打印错误堆栈 <a href="https://blog.csdn.net/qq_41767116/article/details/128229430">https://blog.csdn.net/qq_41767116/article/details/128229430</a></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-269608187","config":{"title":"Go 错误处理：error 与 recover","tags":["Goland"],"date":"2026-05-13T07:07:45.000Z","createdAt":"2026-05-13T07:07:45.000Z","updatedAt":"2026-06-01T14:41:58.000Z","contentUpdatedAt":"2026-05-13T10:06:19.000Z","firstPublishedAt":"2026-05-13T07:08:06.324Z","publishedAt":"2026-05-13T10:06:19.000Z","summary":"go的异常处理可能是这门语言唯一的一个诟病了吧由于go语言没有捕获异常的机制，导致每调一个函数都要接一下这个函数的error网上有个梗，叫做error是go的一等公民常见的异常处理向上抛将错误交给上一级处理一层调用接着一层调用 , 一层一层实现上抛异常处理异常","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":269608187,"slug":"ax8onymv7dgl6n9x","directory":["Goland","Goland 语言入门","异常处理"],"status":1,"empty":false,"bodySha256":"321c6c8357151a3fc672226b6ced8877ec4e00ea0b270b0ee743c8dfbab52510","missingImageReferences":[]}},"html":"$17","toc":[{"id":"常见的异常处理","text":"常见的异常处理","level":2},{"id":"向上抛","text":"向上抛","level":3},{"id":"中断程序","text":"中断程序","level":3},{"id":"恢复程序","text":"恢复程序","level":3},{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-269608187","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

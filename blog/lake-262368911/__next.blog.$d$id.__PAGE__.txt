@@ -1,37 +1,1159 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-262368911","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T1e739,<h2 id="基于docker-desktop学习">基于Docker desktop学习</h2><p>开启容器 : C:\Users\17hwliao&gt;docker start linux-lab<br>进入容器 : C:\Users\17hwliao&gt;docker exec -it linux-lab /bin/bash</p>
+<h2 id="使用ssh远程连接">使用SSH远程连接</h2><p>SSH是一种网络协议，用于计算机之间的加密登录。如果一个用户从本地计算机，使用SSH协议登录另一台远程计算机，我们就可以认为，这种登录是安全的，即使被中途截获，密码也不会泄露。最早的时候，互联网通信都是明文通信，一旦被截获，内容就暴露无疑。1995年，芬兰学者Tatu Ylonen设计了SSH协议，将登录信息全部加密，成为互联网安全的一个基本解决方案，迅速在全世界获得推广，目前已经成为Linux系统的标准配置。</p>
+<p>云服务器上安装的Ubuntu默认都是自带了OpenSSH服务端的，我们可以直接连接，如果你的Ubuntu服务器上没有安装OpenSSH服务器端，那么可以输入命令进行安装：</p>
+<pre data-code="删除旧容器 : docker rm 旧容器 ; 
+创建一个端口映射的容器 : docker run -d --name linux-lab -p 2222:22 ubuntu sleep infinity
+检查端口映射的条件 : docker port linux-lab
+进入容器 : docker exec -it linux-lab /bin/bash
+apt update
+apt install -y openssh-server
+passwd root
+# 输入密码：ok
+# 配置 SSH
+sed -i &#39;s/#PermitRootLogin prohibit-password/PermitRootLogin yes/&#39; /etc/ssh/sshd_config
+# 启动 SSH
+service ssh start
+# 退出容器
+exit" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">删除旧容器</span><span style="color:#50A14F;--shiki-dark:#98C379"> :</span><span style="color:#50A14F;--shiki-dark:#98C379"> docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> rm</span><span style="color:#50A14F;--shiki-dark:#98C379"> 旧容器</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ; </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">创建一个端口映射的容器</span><span style="color:#50A14F;--shiki-dark:#98C379"> :</span><span style="color:#50A14F;--shiki-dark:#98C379"> docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> run</span><span style="color:#986801;--shiki-dark:#D19A66"> -d</span><span style="color:#986801;--shiki-dark:#D19A66"> --name</span><span style="color:#50A14F;--shiki-dark:#98C379"> linux-lab</span><span style="color:#986801;--shiki-dark:#D19A66"> -p</span><span style="color:#50A14F;--shiki-dark:#98C379"> 2222:22</span><span style="color:#50A14F;--shiki-dark:#98C379"> ubuntu</span><span style="color:#50A14F;--shiki-dark:#98C379"> sleep</span><span style="color:#50A14F;--shiki-dark:#98C379"> infinity</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">检查端口映射的条件</span><span style="color:#50A14F;--shiki-dark:#98C379"> :</span><span style="color:#50A14F;--shiki-dark:#98C379"> docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> port</span><span style="color:#50A14F;--shiki-dark:#98C379"> linux-lab</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">进入容器</span><span style="color:#50A14F;--shiki-dark:#98C379"> :</span><span style="color:#50A14F;--shiki-dark:#98C379"> docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#986801;--shiki-dark:#D19A66"> -it</span><span style="color:#50A14F;--shiki-dark:#98C379"> linux-lab</span><span style="color:#50A14F;--shiki-dark:#98C379"> /bin/bash</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">apt</span><span style="color:#50A14F;--shiki-dark:#98C379"> update</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">apt</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#986801;--shiki-dark:#D19A66"> -y</span><span style="color:#50A14F;--shiki-dark:#98C379"> openssh-server</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">passwd</span><span style="color:#50A14F;--shiki-dark:#98C379"> root</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 输入密码：ok</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 配置 SSH</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sed</span><span style="color:#986801;--shiki-dark:#D19A66"> -i</span><span style="color:#50A14F;--shiki-dark:#98C379"> 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/'</span><span style="color:#50A14F;--shiki-dark:#98C379"> /etc/ssh/sshd_config</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 启动 SSH</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">service</span><span style="color:#50A14F;--shiki-dark:#98C379"> ssh</span><span style="color:#50A14F;--shiki-dark:#98C379"> start</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 退出容器</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">exit</span></span></code></pre><pre data-code="# 1. 在 Windows PowerShell 中，连接到容器
+ssh root@localhost -p 2222   //-p命令不可以省略; 
+# 密码: ok
+# 2. 在容器内，测试连接宿主机
+ssh 17hwliao@host.docker.internal
+# 3. 如果 ping 通，尝试 SSH 连接
+# 假设你的 Windows 用户名是 17hwliao
+ssh 17hwliao@host.docker.internal
+# 输入 Windows 密码
+
+连接宿主机 : ssh 17hwliao@host.docker.internal   //开发中不需要实现,就不实现了
+连接容器 : ssh root@localhost -p 2222" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span># 1. 在 Windows PowerShell 中，连接到容器</span></span>
+<span class="line"><span>ssh root@localhost -p 2222   //-p命令不可以省略; </span></span>
+<span class="line"><span># 密码: ok</span></span>
+<span class="line"><span># 2. 在容器内，测试连接宿主机</span></span>
+<span class="line"><span>ssh 17hwliao@host.docker.internal</span></span>
+<span class="line"><span># 3. 如果 ping 通，尝试 SSH 连接</span></span>
+<span class="line"><span># 假设你的 Windows 用户名是 17hwliao</span></span>
+<span class="line"><span>ssh 17hwliao@host.docker.internal</span></span>
+<span class="line"><span># 输入 Windows 密码</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>连接宿主机 : ssh 17hwliao@host.docker.internal   //开发中不需要实现,就不实现了</span></span>
+<span class="line"><span>连接容器 : ssh root@localhost -p 2222</span></span></code></pre><pre data-code="docker exec -it linux-lab /bin/bash
+service ssh start //启动容器的ssh服务 ; 
+service ssh status  // 查看状态
+退出 重新连接; " data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#986801;--shiki-dark:#D19A66"> -it</span><span style="color:#50A14F;--shiki-dark:#98C379"> linux-lab</span><span style="color:#50A14F;--shiki-dark:#98C379"> /bin/bash</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">service</span><span style="color:#50A14F;--shiki-dark:#98C379"> ssh</span><span style="color:#50A14F;--shiki-dark:#98C379"> start</span><span style="color:#50A14F;--shiki-dark:#98C379"> //启动容器的ssh服务</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ; </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">service</span><span style="color:#50A14F;--shiki-dark:#98C379"> ssh</span><span style="color:#50A14F;--shiki-dark:#98C379"> status</span><span style="color:#50A14F;--shiki-dark:#98C379">  //</span><span style="color:#50A14F;--shiki-dark:#98C379"> 查看状态</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">退出</span><span style="color:#50A14F;--shiki-dark:#98C379"> 重新连接</span><span style="color:#383A42;--shiki-dark:#ABB2BF">; </span></span></code></pre><p>映射端口后, 直接使用XShell 访问本机的目标端口即可实现访问到目标容器 ;</p>
+<p>不使用端口映射 : 无法使用ssh从宿主机连接到容器 , 只提供虚拟网卡 ;</p>
+<h3 id="在-xshell-中正确连接">在 Xshell 中正确连接</h3><ol>
+<li>打开 Xshell</li>
+<li>新建会话</li>
+<li>主机名：<code>localhost</code></li>
+<li>端口：<code>2222</code></li>
+<li>连接</li>
+<li>用户名：<code>root</code></li>
+<li>密码：<code>ok</code></li>
+</ol>
+<h2 id="文件系统介绍">文件系统介绍</h2><p>ls / : 获取根目录 ;</p>
+<p>ll / : //查看详细信息 ;</p>
+<p>我们可以看到根目录下有很多个文件夹，它们都有着各自的划分：</p>
+<ul>
+<li>/bin 可执行二进制文件的目录，如常用的命令 ls、tar、mv、cat 等实际上都是一些小的应用程序</li>
+<li>/home 普通用户的主目录，对应Windows下的C:/Users/用户名/</li>
+<li>/root root用户的主目录（root用户是具有最高权限的用户，之后会讲）</li>
+<li>/boot 内核文件的引导目录, 放置 linux 系统启动时用到的一些文件</li>
+<li>/sbing 超级用户使用的指令文件</li>
+<li>/tmp 临时文件目录，一般用户或正在执行的程序临时存放文件的目录，任何人都可以访问，重要数据不可放置在此目录下。</li>
+<li>/dev 设备文件目录，在Linux中万物皆文件，实际上你插入的U盘等设备都会在dev目录下生成一个文件，我们可以很方便地通过文件IO方式去操作外设，对嵌入式开发极为友好。</li>
+<li>/lib 共享库，系统使用的函数库的目录，程序在执行过程中，需要调用一些额外的参数时需要函数库的协助。</li>
+<li>/usr 第三方 程序目录</li>
+<li>/etc 配置程序目录，系统配置文件存放的目录</li>
+<li>/var 可变文件，放置系统执行过程中经常变化的文件</li>
+<li>/opt 用户使用目录，给主机额外安装软件所摆放的目录。</li>
+</ul>
+<p>我们可以直接输入命令来查看目录下的所有文件：</p>
+<pre data-code="#只显示文件名称，且不显示隐藏文件
+ls
+#显示隐藏文件以及文件详细信息
+ll" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">#只显示文件名称，且不显示隐藏文件</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ls</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">#显示隐藏文件以及文件详细信息</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">ll</span></span></code></pre><p>ls -al : 查看全部文件 ,包含 .开头的隐藏文件 ;</p>
+<p>上传和删除文件 :</p>
+<p>使用Xtfp-8和Xshell配套使用 :</p>
+<p>pwd 显示当前工作的目标目录 ;</p>
+<p>ls : 目录下具体文件 ;</p>
+<p>使用图形化界面可以直接实现文件的转移和删除 ;</p>
+<p>删除文件 : rm 文件名 中间空格需要使用反斜杠实现 ;</p>
+<h2 id="用户和用户组">用户和用户组</h2><p>Linux系统是一个多用户多任务的分时操作系统，任何一个要使用系统的用户，都必须申请一个账号，然后以这个账号的身份进入系统。比如我们之前就是使用我们在创建服务器时申请的初始用户test，通过输入用户名和密码登录到系统中，之后才能使用各种命令进行操作。其实用户机制和我们的Windows比较类似。一般的普通用户只能做一些比较基本的操作，并且只能在自己的目录（如/home/test）中进行文件的创建和删除操作。</p>
+<p>我们可以看到，当前状态信息分为三段：</p>
+<pre data-code="test@ubuntu-server:~$" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$</span></span></code></pre><p><code>cd -</code> 用于<strong>切换到上一次所在的目录</strong></p>
+<p><code>cd ..</code> 用于<strong>切换到当前目录的上一级目录</strong></p>
+<p>cd~ 用于回到工作所用的目录 ;</p>
+<p><strong>pwd 显示当前所在的完整路径</strong>。</p>
+<p>格式为：用户名@服务器名称:当前所处的目录$，其中~代表用户目录，如果不是用户目录，会显示当前的绝对路径地址。我们也可以使用<code>pwd</code>命令来直接查看当前所处的目录。</p>
+<p>在Linux中默认存在一个超级用户root，而此用户拥有最高执行权限，它能够修改任何的内容，甚至可以删除整个Linux内核，正常情况下不会使用root用户进行登陆，只有在特殊情况下才会使用root用户来进行一些操作，root用户非常危险，哪怕一个小小的命令都能够毁掉整个Linux系统，比如<code>rm -rf /*</code>，感兴趣的话我们可以放在最后来演示（在以前老是听说安卓手机root，实际上就是获取安卓系统底层Linux系统的root权限，以实现修改系统文件的目的）</p>
+<p>我们可以使用<code>sudo -s</code>并输入当前用户的密码切换到root用户，可以看到出现了一些变化：</p>
+<p><strong>docker 容器为缩减体积 , 抹去了sudo的存在 , 默认用户就是root</strong></p>
+<p><strong>后续操作可以直接免去sudo ;</strong></p>
+<pre data-code="test@ubuntu-server:~$
+
+root@ubuntu-server:/home/test#" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">root@ubuntu-server:/home/test#</span></span></code></pre><p>们发现<code>$</code>符号变成了<code>#</code>符号，注意此符号表示当前的用户权限等级，并且test也变为了root，在此用户下，我们可以随意修改test用户文件夹以外的内容，而test用户下则无法修改。如果需要退出root用户，直接输入<code>exit</code>即可。</p>
+<p>接着我们来看一下，如何进行用户的管理操作，进行用户管理，包括添加用户和删除用户都需要root权限才可以执行，但是现在我们是test用户，我们可以在命令前面添加<code>sudo</code>来暂时以管理员身份执行此命令，比如说我们现在想要添加一个新的用户：</p>
+<pre data-code="sudo useradd study
+id 用户名 ; 查看用户是否创建成功; " data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sudo</span><span style="color:#50A14F;--shiki-dark:#98C379"> useradd</span><span style="color:#50A14F;--shiki-dark:#98C379"> study</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">id</span><span style="color:#50A14F;--shiki-dark:#98C379"> 用户名</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ; </span><span style="color:#4078F2;--shiki-dark:#61AFEF">查看用户是否创建成功</span><span style="color:#383A42;--shiki-dark:#ABB2BF">; </span></span></code></pre><p>其中<code>study</code>就是我们想要创建的新用户，<code>useradd</code>命令就是创建新用户的命令，同样的，删除用户：</p>
+<pre data-code="sudo userdel study" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>sudo userdel study</span></span></code></pre><p>Linux中的命令一般都可以携带一些参数来以更多特地的方式执行，我们可以在创建用户时，添加一些额外的参数来进行更多高级操作：</p>
+<ul>
+<li>-d&lt;登录目录&gt; 指定用户登录时的起始目录。</li>
+<li>-g&lt;群组&gt; 指定用户所属的群组。</li>
+<li>-G&lt;群组&gt; 指定用户所属的附加群组。</li>
+<li>-m 自动建立用户的登入目录。</li>
+<li>-M 不要自动建立用户的登入目录。</li>
+<li>-s 指定Shell，一般指定为/bin/bash</li>
+</ul>
+<p>如果还想查看更多命令，可以直接使用<code>man</code>来查看命令的详细参数列表，比如：</p>
+<pre data-code="man useradd" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">man</span><span style="color:#50A14F;--shiki-dark:#98C379"> useradd</span></span></code></pre><p>比如我们现在需要在用户创建时顺便创建用户的文件夹，并指定shell（任意一种命令解释程序，用于处理我们输入的命令）为bash：</p>
+<pre data-code="sudo useradd study -m -s /bin/bash" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sudo</span><span style="color:#50A14F;--shiki-dark:#98C379"> useradd</span><span style="color:#50A14F;--shiki-dark:#98C379"> study</span><span style="color:#986801;--shiki-dark:#D19A66"> -m</span><span style="color:#986801;--shiki-dark:#D19A66"> -s</span><span style="color:#50A14F;--shiki-dark:#98C379"> /bin/bash</span></span></code></pre><p><code>-m</code> <strong>= create home directory（创建家目录）</strong></p>
+<p>可以看到已经自动在home目录下创建了study文件夹（这里..表示上一级目录，.表示当前目录）：</p>
+<p>home存放的是用户的家目录 ;</p>
+<pre data-code="test@ubuntu-server:~$ ls ..
+study  test" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$ </span><span style="color:#50A14F;--shiki-dark:#98C379">ls</span><span style="color:#50A14F;--shiki-dark:#98C379"> ..</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study</span><span style="color:#50A14F;--shiki-dark:#98C379">  test</span></span></code></pre><p>用户创建完成之后，我们可以为此用户设定密码（如果不指定用户，那么会设置当前用户的密码）：</p>
+<pre data-code="sudo passwd study" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sudo</span><span style="color:#50A14F;--shiki-dark:#98C379"> passwd</span><span style="color:#50A14F;--shiki-dark:#98C379"> study</span></span></code></pre><p>输入密码之后，我们可以使用命令来切换用户：</p>
+<pre data-code="test@ubuntu-server:~$ su - study
+Password: 
+study@ubuntu-server:~$" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$ </span><span style="color:#50A14F;--shiki-dark:#98C379">su</span><span style="color:#50A14F;--shiki-dark:#98C379"> -</span><span style="color:#50A14F;--shiki-dark:#98C379"> study</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">Password:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study@ubuntu-server:~$</span></span></code></pre><p>可以看到，切换用户后名称已经修改为study了，我们使用<code>exit</code>即可退出当前用户回到test。</p>
+<p>输入<code>who</code>可以查看当前登录账号（注意是登录的账号）输入<code>whoami</code>可以查看当前的操作账号：</p>
+<pre data-code="test@ubuntu-server:~$ su study
+Password: 
+study@ubuntu-server:/home/test$ cd ~
+study@ubuntu-server:~$ who
+test     pts/0        2022-01-24 03:57 (192.168.10.3)
+study@ubuntu-server:~$ whoami
+study
+study@ubuntu-server:~$" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$ </span><span style="color:#50A14F;--shiki-dark:#98C379">su</span><span style="color:#50A14F;--shiki-dark:#98C379"> study</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">Password:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study@ubuntu-server:/home/test$</span><span style="color:#50A14F;--shiki-dark:#98C379"> cd</span><span style="color:#50A14F;--shiki-dark:#98C379"> ~</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study@ubuntu-server:~$</span><span style="color:#50A14F;--shiki-dark:#98C379"> who</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">     pts/0</span><span style="color:#50A14F;--shiki-dark:#98C379">        2022-01-24</span><span style="color:#50A14F;--shiki-dark:#98C379"> 03:57</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (192.168.10.3)</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study@ubuntu-server:~$</span><span style="color:#50A14F;--shiki-dark:#98C379"> whoami</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">study@ubuntu-server:~$</span></span></code></pre><p>接着我们来看用户组，每个用户都有一个用户组，系统可以对一个用户组中的所有用户进行集中管理。我们可以输入<code>groups</code>来查看当前用户所有的用户组：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ groups
+test adm cdrom sudo dip plugdev lxd" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ groups</span></span>
+<span class="line"><span>test adm cdrom sudo dip plugdev lxd</span></span></code></pre><p>我们可以输入<code>id</code>来查看用户所属的用户相关信息：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ id
+uid=1000(test) gid=1000(test) groups=1000(test),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),116(lxd)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ id</span></span>
+<span class="line"><span>uid=1000(test) gid=1000(test) groups=1000(test),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),116(lxd)</span></span></code></pre><p>我们可以看到test用户默认情况下主要用户组为同名的test用户组，并且还属于一些其他的用户组，其中sudo用户组就表示可以执行<code>sudo</code>命令，我们发现我们创建的study用户没有sudo的执行权限：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="study@ubuntu-server:~$ sudo -s
+[sudo] password for study: 
+study is not in the sudoers file.  This incident will be reported." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>study@ubuntu-server:~$ sudo -s</span></span>
+<span class="line"><span>[sudo] password for study: </span></span>
+<span class="line"><span>study is not in the sudoers file.  This incident will be reported.</span></span></code></pre><p>正是因为没有加入到sudo用户组，这里我们来尝试将其添加到sudo用户组：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ id study
+uid=1001(study) gid=1001(study) groups=1001(study)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ id study</span></span>
+<span class="line"><span>uid=1001(study) gid=1001(study) groups=1001(study)</span></span></code></pre><p>使用<code>usermod</code>命令来对用户的相关设置进行修改，参数与useradd大致相同：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ sudo usermod study -G sudo
+test@ubuntu-server:~$ id study
+uid=1001(study) gid=1001(study) groups=1001(study),27(sudo)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo usermod study -G sudo</span></span>
+<span class="line"><span>test@ubuntu-server:~$ id study</span></span>
+<span class="line"><span>uid=1001(study) gid=1001(study) groups=1001(study),27(sudo)</span></span></code></pre><p>接着切换到study用户就可以使用sudo命令了：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="To run a command as administrator (user &quot;root&quot;), use &quot;sudo &lt;command&gt;&quot;.
+See &quot;man sudo_root&quot; for details.
+
+study@ubuntu-server:/home/test$ sudo -s
+[sudo] password for study: 
+root@ubuntu-server:/home/test#" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>To run a command as administrator (user "root"), use "sudo &#x3C;command>".</span></span>
+<span class="line"><span>See "man sudo_root" for details.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>study@ubuntu-server:/home/test$ sudo -s</span></span>
+<span class="line"><span>[sudo] password for study: </span></span>
+<span class="line"><span>root@ubuntu-server:/home/test#</span></span></code></pre><p>实际上，我们的用户信息是存储在配置文件中的，我们之前说了，配置文件一般都放在etc目录下，而用户和用户组相关的配置文件，存放在<code>/etc/passwd</code>和<code>/etc/group</code>中，我们可以使用cat命令将文件内容打印到控制台：</p>
+<pre data-code="test@ubuntu-server:~$ cat /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync" data-language="bash" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$ </span><span style="color:#50A14F;--shiki-dark:#98C379">cat</span><span style="color:#50A14F;--shiki-dark:#98C379"> /etc/passwd</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">root:x:0:0:root:/root:/bin/bash</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">bin:x:2:2:bin:/bin:/usr/sbin/nologin</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sys:x:3:3:sys:/dev:/usr/sbin/nologin</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sync:x:4:65534:sync:/bin:/bin/sync</span></span></code></pre><p>格式为：<code>注册名:口令:用户标识号:组标识号:用户名:用户主目录:命令解释程序</code> ，而我们的密码则存放在<code>/etc/shadow</code>中，是以加密形式存储的，并且需要root权限才能查看。</p>
+<h2 id="常用命令">常用命令</h2><h3 id="文件操作">文件操作</h3><p>文件是最基本的内容，我们可以使用ls命令列出当前目录中所有的文件，参数-a表示包含所有的隐藏文件，-l表示列出详细信息：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ ls -al
+total 44
+drwxr-xr-x 4 test test 4096 Jan 24 08:55 .
+drwxr-xr-x 4 root root 4096 Jan 24 04:24 ..
+-rw------- 1 test test 2124 Jan 24 04:29 .bash_history
+-rw-r--r-- 1 test test  220 Feb 25  2020 .bash_logout
+-rw-r--r-- 1 test test 3771 Feb 25  2020 .bashrc
+drwx------ 2 test test 4096 Jan 21 15:48 .cache
+drwx------ 3 test test 4096 Jan 23 14:49 .config
+-rw-r--r-- 1 test test  807 Feb 25  2020 .profile
+-rw------- 1 test test   34 Jan 24 04:17 .python_history
+-rw-r--r-- 1 test test    0 Jan 21 15:52 .sudo_as_admin_successful
+-rw------- 1 test test 7201 Jan 24 08:55 .viminfo" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ ls -al</span></span>
+<span class="line"><span>total 44</span></span>
+<span class="line"><span>drwxr-xr-x 4 test test 4096 Jan 24 08:55 .</span></span>
+<span class="line"><span>drwxr-xr-x 4 root root 4096 Jan 24 04:24 ..</span></span>
+<span class="line"><span>-rw------- 1 test test 2124 Jan 24 04:29 .bash_history</span></span>
+<span class="line"><span>-rw-r--r-- 1 test test  220 Feb 25  2020 .bash_logout</span></span>
+<span class="line"><span>-rw-r--r-- 1 test test 3771 Feb 25  2020 .bashrc</span></span>
+<span class="line"><span>drwx------ 2 test test 4096 Jan 21 15:48 .cache</span></span>
+<span class="line"><span>drwx------ 3 test test 4096 Jan 23 14:49 .config</span></span>
+<span class="line"><span>-rw-r--r-- 1 test test  807 Feb 25  2020 .profile</span></span>
+<span class="line"><span>-rw------- 1 test test   34 Jan 24 04:17 .python_history</span></span>
+<span class="line"><span>-rw-r--r-- 1 test test    0 Jan 21 15:52 .sudo_as_admin_successful</span></span>
+<span class="line"><span>-rw------- 1 test test 7201 Jan 24 08:55 .viminfo</span></span></code></pre><p>可以看到当前目录下的整个文件列表，那么这些信息各种代表什么意思呢，尤其是最前面那一栏类似于<code>drwxr-xr-x</code>的字符串。</p>
+<p>它表示文件的属性，其中第1个字符表示此文件的类型：</p>
+<p><code>-</code>表示普通文件</p>
+<p><code>l</code>为链接文件</p>
+<p><code>d</code>表示目录（文件夹）</p>
+<p><code>c</code>表示字符设备</p>
+<p><code>b</code>表示块设备</p>
+<p><code>p</code>有名管道</p>
+<p><code>f</code>堆栈文件</p>
+<p><code>s</code>套接字等，这些一般都是用于进程之间通信使用的。</p>
+<p>第2-4个字符表示文件的拥有者（User）对该文件的权限</p>
+<p>第5-7个字符表示文件所属用户组（Group）内用户对该文件的权限</p>
+<p>最后8-10个字符表示其他用户（Other）对该文件的权限。其中<code>r</code>为读权限、<code>w</code>为写权限、<code>x</code>( execute )为执行权限，为了方便记忆，直接记UGO就行了。</p>
+<p>比如<code>drwxr-xr-x</code>就表示这是一个目录，文件的拥有者可以在目录中读、写和执行，而同一用户组的其他用户只能读和执行，其他用户也是一样。</p>
+<p>第二栏数据可以看到是一列数字，它表示文件创建的链接文件（快捷方式）数量，一般只有1表示只有当前文件 , &gt;= 2 存在链接文件 ，我们也可以尝试创建一个链接文件：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ ln .bash_logout kk" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ ln .bash_logout kk</span></span></code></pre><p>创建后，会生成一个名为kk的文件</p>
+<p>我们对此文件的操作相当于直接操作.bash_logout</p>
+<p>跟Windows中的快捷方式比较类似，了解一下即可。</p>
+<p>再次执行<code>ll</code>命令，可以看到.bash_logout的链接数变成了2。</p>
+<p>第三栏数据为该文件或是目录的拥有者。</p>
+<p>第四栏数据表示所属的组。</p>
+<p>第五栏数据表示文件大小，以字节为单位。</p>
+<p>第六栏数据为文件的最后一次修改时间</p>
+<p>最后一栏就是文件名称了，就不多说了，再次提及..表示上级目录，.表示当前目录，最前面有一个.开头的文件为隐藏文件。可以看到上级目录（也就是/home目录）所有者为root，并且非root用户无法进行写操作，只能执行读操作，而当前目录以及目录下所有文件则属于test用户，test用户可以随意进行修改。</p>
+<p>在了解了Linux的文件查看之后再去看Windows的文件管理，会觉得Windows的太拉了：</p>
+<p><img src="/blogs/_assets/lakebook/f05fa011ab020814598b184e.webp" alt=""></p>
+<p>那么，如果我们希望对文件的属性进行修改，比如我们现在希望将某个文件的写权限给关闭，可以使用<code>chmod</code>命令来进行文件属性修改，我们先创建一个test文件，使用<code>touch</code>命令来创建文件，使用<code>mkdir</code>命令来创建目录：</p>
+<pre data-code="test@ubuntu-server:~$ touch test
+test@ubuntu-server:~$ ll test
+-rw-rw-r-- 1 test test 0 Jan 24 09:32 test" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$ </span><span style="color:#50A14F;--shiki-dark:#98C379">touch</span><span style="color:#50A14F;--shiki-dark:#98C379"> test</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">test</span><span style="color:#50A14F;--shiki-dark:#98C379">@ubuntu-server:~</span><span style="color:#383A42;--shiki-dark:#ABB2BF">$ </span><span style="color:#50A14F;--shiki-dark:#98C379">ll</span><span style="color:#50A14F;--shiki-dark:#98C379"> test</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">-rw-rw-r--</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#50A14F;--shiki-dark:#98C379"> test</span><span style="color:#50A14F;--shiki-dark:#98C379"> test</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#50A14F;--shiki-dark:#98C379"> Jan</span><span style="color:#986801;--shiki-dark:#D19A66"> 24</span><span style="color:#50A14F;--shiki-dark:#98C379"> 09:32</span><span style="color:#50A14F;--shiki-dark:#98C379"> test</span></span></code></pre><p>可以看到文件创建之后的默认权限为可读可写，接着我们来将其修改为只读，chmod的使用方法如下：</p>
+<ul>
+<li>chmod (u/g/o/a)(+/-)(r/w/x) 文件名称</li>
+<li>chmod a-x-w-r xxx 可以实现对对应文件连续的加减,实现修改权限</li>
+</ul>
+<p>我们可以从ugo中选择或是直接a表示所有，+和-表示添加和删除权限，最后rwx不用我说了吧</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ chmod a-w test
+test@ubuntu-server:~$ ll test
+-r--r--r-- 1 test test 0 Jan 24 09:32 test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ chmod a-w test</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ll test</span></span>
+<span class="line"><span>-r--r--r-- 1 test test 0 Jan 24 09:32 test</span></span></code></pre><p>除了这种方式之外，我们也可以使用数字来代替，比如现在我要给前两个添加读权限，那么：</p>
+<p>约定：r=4，w=2，x=1，需要什么权限就让对应权限的数字相加，一个数字表示一个rwx的权限状态，比如我们想修改为<code>-rw-rw-r--</code>，那么对应的数字就是<code>664</code>，对应的命令为： 每个数字代表的是对应位置的组的权限状态 ;</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ chmod 664 test
+test@ubuntu-server:~$ ll test
+-rw-rw-r-- 1 test test 0 Jan 24 09:32 test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ chmod 664 test</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ll test</span></span>
+<span class="line"><span>-rw-rw-r-- 1 test test 0 Jan 24 09:32 test</span></span></code></pre><p>如果我们想修改文件的拥有者或是所属组，可以使用<code>chown</code>和<code>chgrp</code>命令：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ sudo chown root test 
+test@ubuntu-server:~$ ls -l
+total 0
+-rw-rw-r-- 1 root test 0 Jan 24 10:43 test
+test@ubuntu-server:~$ sudo chgrp root test 
+test@ubuntu-server:~$ ls -l
+total 0
+-rw-rw-r-- 1 root root 0 Jan 24 10:43 test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo chown root test </span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls -l</span></span>
+<span class="line"><span>total 0</span></span>
+<span class="line"><span>-rw-rw-r-- 1 root test 0 Jan 24 10:43 test</span></span>
+<span class="line"><span>test@ubuntu-server:~$ sudo chgrp root test </span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls -l</span></span>
+<span class="line"><span>total 0</span></span>
+<span class="line"><span>-rw-rw-r-- 1 root root 0 Jan 24 10:43 test</span></span></code></pre><p>再次操作该文件，会发现没权限：</p>
+<p>这种操作文件的方式比window人机操作舒服多了</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ chmod 777 test 
+chmod: changing permissions of &#39;test&#39;: Operation not permitted" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ chmod 777 test </span></span>
+<span class="line"><span>chmod: changing permissions of 'test': Operation not permitted</span></span></code></pre><p>接着我们来看文件的复制、移动和删除，这里我们先创建一个新的目录并进入到此目录用于操作：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ mkdir study
+test@ubuntu-server:~$ cd study
+test@ubuntu-server:~/study$" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ mkdir study</span></span>
+<span class="line"><span>test@ubuntu-server:~$ cd study</span></span>
+<span class="line"><span>test@ubuntu-server:~/study$</span></span></code></pre><p>首先我们演示文件的复制操作，文件的复制使用<code>cp</code>命令，比如现在我们想把上一级目录中的test文件复制到当前目录中：</p>
+<p><strong>注意 : 全部的复制后的操作都是复制到当前目录下</strong></p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~/study$ cp ../test 新的命名文件 ; 
+test@ubuntu-server:~/study$ ls
+test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~/study$ cp ../test 新的命名文件 ; </span></span>
+<span class="line"><span>test@ubuntu-server:~/study$ ls</span></span>
+<span class="line"><span>test</span></span></code></pre><p>那么如果我们想要将一整个目录进行复制呢？我们需要添加一个<code>-r</code>参数表示将目录中的文件递归复制：</p>
+<p><strong>只能实现目录复制目录到当前的路径下 ;</strong></p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~/study$ cd ~
+test@ubuntu-server:~$ cp -r study study_copied
+test@ubuntu-server:~$ ls -l
+total 8
+drwxrwxr-x 2 test test 4096 Jan 24 10:16 study
+drwxrwxr-x 2 test test 4096 Jan 24 10:20 study_copied
+-rw-rw-r-- 1 test test    0 Jan 24 09:32 test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~/study$ cd ~</span></span>
+<span class="line"><span>test@ubuntu-server:~$ cp -r study study_copied</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls -l</span></span>
+<span class="line"><span>total 8</span></span>
+<span class="line"><span>drwxrwxr-x 2 test test 4096 Jan 24 10:16 study</span></span>
+<span class="line"><span>drwxrwxr-x 2 test test 4096 Jan 24 10:20 study_copied</span></span>
+<span class="line"><span>-rw-rw-r-- 1 test test    0 Jan 24 09:32 test</span></span></code></pre><p>可以看到我们的整个目录中所有的文件也一起被复制了。</p>
+<p>接着我们来看看移动操作，相当于是直接将一个文件转移到另一个目录中了，我们再创建一个目录用于文件的移动，并将test文件移动到此目录中，我们使用<code>mv</code>命令进行文件的移动：</p>
+<p><strong>可以加上 -r 实现复制文件的效果;</strong></p>
+<p>是实现前面的文件转移到后面的文件夹中去的操作 ;</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ mkdir study2
+test@ubuntu-server:~$ mv test study2
+test@ubuntu-server:~$ ls
+study  study2  study_copied
+test@ubuntu-server:~$ cd study2
+test@ubuntu-server:~/study2$ ls
+test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ mkdir study2</span></span>
+<span class="line"><span>test@ubuntu-server:~$ mv test study2</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>study  study2  study_copied</span></span>
+<span class="line"><span>test@ubuntu-server:~$ cd study2</span></span>
+<span class="line"><span>test@ubuntu-server:~/study2$ ls</span></span>
+<span class="line"><span>test</span></span></code></pre><p>现在我们想要移动个目录到另一个目录中，比如我们想将study目录移动到study2目录中：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ mv study study2
+test@ubuntu-server:~$ ls
+study2  study_copied
+test@ubuntu-server:~$ cd study2
+test@ubuntu-server:~/study2$ ls
+study  test" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ mv study study2</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>study2  study_copied</span></span>
+<span class="line"><span>test@ubuntu-server:~$ cd study2</span></span>
+<span class="line"><span>test@ubuntu-server:~/study2$ ls</span></span>
+<span class="line"><span>study  test</span></span></code></pre><p><code>mv</code>命令不仅能实现文件的移动，还可以实现对文件重命名操作，比如我们想将文件test重命名为yyds，那么直接将其进行移动操作即可：</p>
+<p>mv <strong>study2 ../ 实现移动到上一级目录中去 ;</strong></p>
+<p><strong>mv 源文件夹 目标路径/在这里可以实现重命名 ;</strong></p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~/study2$ ls
+study  test
+test@ubuntu-server:~/study2$ mv test yyds
+test@ubuntu-server:~/study2$ ls
+study  yyds" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~/study2$ ls</span></span>
+<span class="line"><span>study  test</span></span>
+<span class="line"><span>test@ubuntu-server:~/study2$ mv test yyds</span></span>
+<span class="line"><span>test@ubuntu-server:~/study2$ ls</span></span>
+<span class="line"><span>study  yyds</span></span></code></pre><p>最后就是删除命令了，使用<code>rm</code>进行删除操作，比如现在我们想删除study2目录（注意需要添加-r参数表示递归删除文件夹中的内容）：</p>
+<p><strong>rm -r 文件夹名 实现递归删除 ;</strong></p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ rm -r study2
+test@ubuntu-server:~$ ls
+study_copied" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ rm -r study2</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>study_copied</span></span></code></pre><p>而最常提到的<code>rm -rf /*</code>正是删除根目录下所有的文件（非常危险的操作），-f表示忽略不存在的文件，不进行任何提示，*是一个通配符，表示任意文件。这里我们演示一下删除所有.txt结尾的文件：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ touch 1.txt 2.txt 3.txt
+test@ubuntu-server:~$ ls
+1.txt  2.txt  3.txt
+test@ubuntu-server:~$ rm *.txt
+test@ubuntu-server:~$ ls
+test@ubuntu-server:~$" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ touch 1.txt 2.txt 3.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>1.txt  2.txt  3.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ rm *.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>test@ubuntu-server:~$</span></span></code></pre><p>最后我们再来看文件的搜索，我们使用find命令来进行搜索，比如我想搜索/etc目录下名为passwd的文件：</p>
+<p>检索操作 ;</p>
+<p>首字母检索 find 目标路径下 -name 检索文件字母* ;</p>
+<p>直接检索文件find /root -type f 检索路径下的全部文件 ; （包括隐藏文件）</p>
+<p>find /路径 -n 按名字检索; -type实现按类型检索;</p>
+<pre data-code="test@ubuntu-server:~$ sudo find /etc -name passwd
+[sudo] password for test: 
+/etc/pam.d/passwd
+/etc/passwd" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo find /etc -name passwd</span></span>
+<span class="line"><span>[sudo] password for test: </span></span>
+<span class="line"><span>/etc/pam.d/passwd</span></span>
+<span class="line"><span>/etc/passwd</span></span></code></pre><p>它还支持通配符，比如搜索以s开头的文件：</p>
+<pre data-code="test@ubuntu-server:~$ sudo find /etc -name s*
+/etc/subuid
+/etc/screenrc
+/etc/sensors3.conf
+/etc/sysctl.conf
+/etc/sudoers
+/etc/shadow
+/etc/skel
+/etc/pam.d/su
+/etc/pam.d/sshd
+/etc/pam.d/sudo
+..." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo find /etc -name s*</span></span>
+<span class="line"><span>/etc/subuid</span></span>
+<span class="line"><span>/etc/screenrc</span></span>
+<span class="line"><span>/etc/sensors3.conf</span></span>
+<span class="line"><span>/etc/sysctl.conf</span></span>
+<span class="line"><span>/etc/sudoers</span></span>
+<span class="line"><span>/etc/shadow</span></span>
+<span class="line"><span>/etc/skel</span></span>
+<span class="line"><span>/etc/pam.d/su</span></span>
+<span class="line"><span>/etc/pam.d/sshd</span></span>
+<span class="line"><span>/etc/pam.d/sudo</span></span>
+<span class="line"><span>...</span></span></code></pre><h3 id="系统管理">系统管理</h3><p>接着我们来查看一些系统管理相关的命令，比如我们Windows中的任务管理器，我们可以使用<code>top</code>命令来打开：</p>
+<pre data-code="top - 10:48:46 up  5:52,  1 user,  load average: 0.00, 0.00, 0.00
+Tasks: 191 total,   2 running, 189 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.2 sy,  0.0 ni, 99.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3919.1 total,   2704.2 free,    215.0 used,    999.9 buff/cache
+MiB Swap:   3923.0 total,   3923.0 free,      0.0 used.   3521.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                       
+  10528 test      20   0    8944   3072   2652 R   0.7   0.1   0:00.07 top                           
+   9847 root      20   0       0      0      0 I   0.3   0.0   0:00.87 kworker/0:0-events            
+      1 root      20   0  102760  10456   7120 S   0.0   0.3   0:02.02 systemd                       
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                      
+      3 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp                        
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp                    
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-kblockd          
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mm_percpu_wq                  
+      9 root      20   0       0      0      0 S   0.0   0.0   0:00.15 ksoftirqd/0                   
+     10 root      20   0       0      0      0 R   0.0   0.0   0:01.49 rcu_sched                     
+     11 root      rt   0       0      0      0 S   0.0   0.0   0:00.24 migration/0                   
+     12 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                 
+     14 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                       
+     15 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                       
+     16 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                 
+     17 root      rt   0       0      0      0 S   0.0   0.0   0:00.30 migration/1                   
+     18 root      20   0       0      0      0 S   0.0   0.0   0:00.07 ksoftirqd/1                   
+     20 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-kblockd" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>top - 10:48:46 up  5:52,  1 user,  load average: 0.00, 0.00, 0.00</span></span>
+<span class="line"><span>Tasks: 191 total,   2 running, 189 sleeping,   0 stopped,   0 zombie</span></span>
+<span class="line"><span>%Cpu(s):  0.0 us,  0.2 sy,  0.0 ni, 99.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st</span></span>
+<span class="line"><span>MiB Mem :   3919.1 total,   2704.2 free,    215.0 used,    999.9 buff/cache</span></span>
+<span class="line"><span>MiB Swap:   3923.0 total,   3923.0 free,      0.0 used.   3521.4 avail Mem </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                       </span></span>
+<span class="line"><span>  10528 test      20   0    8944   3072   2652 R   0.7   0.1   0:00.07 top                           </span></span>
+<span class="line"><span>   9847 root      20   0       0      0      0 I   0.3   0.0   0:00.87 kworker/0:0-events            </span></span>
+<span class="line"><span>      1 root      20   0  102760  10456   7120 S   0.0   0.3   0:02.02 systemd                       </span></span>
+<span class="line"><span>      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                      </span></span>
+<span class="line"><span>      3 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp                        </span></span>
+<span class="line"><span>      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp                    </span></span>
+<span class="line"><span>      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-kblockd          </span></span>
+<span class="line"><span>      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mm_percpu_wq                  </span></span>
+<span class="line"><span>      9 root      20   0       0      0      0 S   0.0   0.0   0:00.15 ksoftirqd/0                   </span></span>
+<span class="line"><span>     10 root      20   0       0      0      0 R   0.0   0.0   0:01.49 rcu_sched                     </span></span>
+<span class="line"><span>     11 root      rt   0       0      0      0 S   0.0   0.0   0:00.24 migration/0                   </span></span>
+<span class="line"><span>     12 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                 </span></span>
+<span class="line"><span>     14 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                       </span></span>
+<span class="line"><span>     15 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                       </span></span>
+<span class="line"><span>     16 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                 </span></span>
+<span class="line"><span>     17 root      rt   0       0      0      0 S   0.0   0.0   0:00.30 migration/1                   </span></span>
+<span class="line"><span>     18 root      20   0       0      0      0 S   0.0   0.0   0:00.07 ksoftirqd/1                   </span></span>
+<span class="line"><span>     20 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-kblockd</span></span></code></pre><p>可以很清楚地看到当前CPU的使用情况以及内存的占用情况。</p>
+<p>按下数字键1，可以展示所有CPU核心的使用情况</p>
+<p><strong>按下f 进入设置界面, 按到按&lt;space&gt; or &lt;D键&gt;实现可视化项的增加和减少 ;</strong></p>
+<pre data-code="%Cpu0  :  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+%Cpu1  :  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>%Cpu0  :  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st</span></span>
+<span class="line"><span>%Cpu1  :  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st</span></span></code></pre><pre data-code="Fields Management for window 1:Def, whose current sort field is %MEM
+   Navigate with Up/Dn, Right selects for move then &lt;Enter&gt; or Left commits,
+   &#39;d&#39; or &lt;Space&gt; toggles display, &#39;s&#39; sets sort.  Use &#39;q&#39; or &lt;Esc&gt; to end!" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Fields Management for window 1:Def, whose current sort field is %MEM</span></span>
+<span class="line"><span>   Navigate with Up/Dn, Right selects for move then &#x3C;Enter> or Left commits,</span></span>
+<span class="line"><span>   'd' or &#x3C;Space> toggles display, 's' sets sort.  Use 'q' or &#x3C;Esc> to end!</span></span></code></pre><p>按下q键即可退出监控界面。</p>
+<p>我们可以直接输入free命令来查看当前系统的内存使用情况：</p>
+<pre data-code="test@ubuntu-server:~$ free -m
+              total        used        free      shared  buff/cache   available
+Mem:           3919         212        2706           1         999        3523
+Swap:          3922           0        3922" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">test@ubuntu-server:~$ free -m</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">              total        used        free      shared  buff/cache   available</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Mem</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:           </span><span style="color:#50A14F;--shiki-dark:#98C379">3919         212        2706           1         999        3523</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Swap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:          </span><span style="color:#50A14F;--shiki-dark:#98C379">3922           0        3922</span></span></code></pre><p>其中-m表示以M为单位，也可以-g表示以G为单位，默认是kb为单位。</p>
+<p>最后就是磁盘容量，我们可以使用<code>lsblk</code>来查看所有块设备的信息，其中就包括我们的硬盘、光驱等：</p>
+<pre data-code="test@ubuntu-server:~$ lsblk
+NAME                      MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+loop0                       7:0    0 48.9M  1 loop /snap/core18/2127
+loop1                       7:1    0 28.1M  1 loop /snap/snapd/12707
+loop2                       7:2    0   62M  1 loop /snap/lxd/21032
+sr0                        11:0    1 1024M  0 rom  
+nvme0n1                   259:0    0   20G  0 disk 
+├─nvme0n1p1               259:1    0  512M  0 part /boot/efi
+├─nvme0n1p2               259:2    0    1G  0 part /boot
+└─nvme0n1p3               259:3    0 18.5G  0 part 
+  └─ubuntu--vg-ubuntu--lv 253:0    0 18.5G  0 lvm  /" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ lsblk</span></span>
+<span class="line"><span>NAME                      MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT</span></span>
+<span class="line"><span>loop0                       7:0    0 48.9M  1 loop /snap/core18/2127</span></span>
+<span class="line"><span>loop1                       7:1    0 28.1M  1 loop /snap/snapd/12707</span></span>
+<span class="line"><span>loop2                       7:2    0   62M  1 loop /snap/lxd/21032</span></span>
+<span class="line"><span>sr0                        11:0    1 1024M  0 rom  </span></span>
+<span class="line"><span>nvme0n1                   259:0    0   20G  0 disk </span></span>
+<span class="line"><span>├─nvme0n1p1               259:1    0  512M  0 part /boot/efi</span></span>
+<span class="line"><span>├─nvme0n1p2               259:2    0    1G  0 part /boot</span></span>
+<span class="line"><span>└─nvme0n1p3               259:3    0 18.5G  0 part </span></span>
+<span class="line"><span>  └─ubuntu--vg-ubuntu--lv 253:0    0 18.5G  0 lvm  /</span></span></code></pre><p>可以看到nvme开头的就是我们的硬盘（这个因人而异，可能你们的是sda，磁盘类型不同名称就不同）可以看到<code>nvme0n1</code> 容量为20G，并且512M用作存放EFI文件，1G存放启动文件，剩余容量就是存放系统文件和我们的用户目录。</p>
+<p>这里要提到一个挂载的概念：</p>
+<p>挂载，指的就是将设备文件中的顶级目录连接到 Linux 根目录下的某一目录（最好是空目录），访问此目录就等同于访问设备文件。</p>
+<p>比如我们的主硬盘，挂载点就被设定为<code>/</code>根目录，而我们所有保存的文件都会存储在硬盘中，如果你有U盘（最好将U盘的文件格式改为ExFat，可以直接在Windows中进行格式化，然后随便放入一些文件即可）之类的东西，我们可以演示一下对U盘进行挂载：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ sudo fdisk -l
+...
+Disk /dev/sda: 60 GiB, 64424509440 bytes, 125829120 sectors
+Disk model: USB DISK        
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0x4a416279
+
+Device     Boot     Start       End   Sectors  Size Id Type
+/dev/sda1  *       614400 125214719 124600320 59.4G  7 HPFS/NTFS/exFAT
+/dev/sda2       125214720 125825022    610303  298M  6 FAT16" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo fdisk -l</span></span>
+<span class="line"><span>...</span></span>
+<span class="line"><span>Disk /dev/sda: 60 GiB, 64424509440 bytes, 125829120 sectors</span></span>
+<span class="line"><span>Disk model: USB DISK        </span></span>
+<span class="line"><span>Units: sectors of 1 * 512 = 512 bytes</span></span>
+<span class="line"><span>Sector size (logical/physical): 512 bytes / 512 bytes</span></span>
+<span class="line"><span>I/O size (minimum/optimal): 512 bytes / 512 bytes</span></span>
+<span class="line"><span>Disklabel type: dos</span></span>
+<span class="line"><span>Disk identifier: 0x4a416279</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Device     Boot     Start       End   Sectors  Size Id Type</span></span>
+<span class="line"><span>/dev/sda1  *       614400 125214719 124600320 59.4G  7 HPFS/NTFS/exFAT</span></span>
+<span class="line"><span>/dev/sda2       125214720 125825022    610303  298M  6 FAT16</span></span></code></pre><p>将U盘插入电脑，选择连接到Linux，输入<code>sudo fdisk -l</code>命令来查看硬盘实体情况，可以看到有一个USB DISK设备，注意观察一下是不是和自己的U盘容量一致，可以看到设备名称为<code>/dev/sda1</code>。</p>
+<p>接着我们设备挂载到一个目录下：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ mkdir u-test
+test@ubuntu-server:~$ sudo mount /dev/sda1 u-test/
+test@ubuntu-server:~$ cd u-test/
+test@ubuntu-server:~/u-test$ ls
+ CGI
+ cn_windows_10_enterprise_ltsc_2019_x64_dvd_9c09ff24.iso
+ cn_windows_7_professional_x64_dvd_x15-65791.iso
+ cn_windows_8.1_enterprise_with_update_x64_dvd_6050374.iso
+ cn_windows_8.1_professional_vl_with_update_x64_dvd_4050293.iso
+ cn_windows_server_2019_updated_july_2020_x64_dvd_2c9b67da.iso
+&#39;System Volume Information&#39;
+ zh-cn_windows_10_consumer_editions_version_21h1_updated_sep_2021_x64_dvd_991b822f.iso
+ zh-cn_windows_11_consumer_editions_x64_dvd_904f13e4.iso" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ mkdir u-test</span></span>
+<span class="line"><span>test@ubuntu-server:~$ sudo mount /dev/sda1 u-test/</span></span>
+<span class="line"><span>test@ubuntu-server:~$ cd u-test/</span></span>
+<span class="line"><span>test@ubuntu-server:~/u-test$ ls</span></span>
+<span class="line"><span> CGI</span></span>
+<span class="line"><span> cn_windows_10_enterprise_ltsc_2019_x64_dvd_9c09ff24.iso</span></span>
+<span class="line"><span> cn_windows_7_professional_x64_dvd_x15-65791.iso</span></span>
+<span class="line"><span> cn_windows_8.1_enterprise_with_update_x64_dvd_6050374.iso</span></span>
+<span class="line"><span> cn_windows_8.1_professional_vl_with_update_x64_dvd_4050293.iso</span></span>
+<span class="line"><span> cn_windows_server_2019_updated_july_2020_x64_dvd_2c9b67da.iso</span></span>
+<span class="line"><span>'System Volume Information'</span></span>
+<span class="line"><span> zh-cn_windows_10_consumer_editions_version_21h1_updated_sep_2021_x64_dvd_991b822f.iso</span></span>
+<span class="line"><span> zh-cn_windows_11_consumer_editions_x64_dvd_904f13e4.iso</span></span></code></pre><p>最后进入到此目录中，就能看到你U盘中的文件了，如果你不想使用U盘了，可以直接取消挂载：</p>
+<pre data-code="test@ubuntu-server:~/u-test$ cd ..
+test@ubuntu-server:~$ sudo umount /dev/sda1" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~/u-test$ cd ..</span></span>
+<span class="line"><span>test@ubuntu-server:~$ sudo umount /dev/sda1</span></span></code></pre><p>最后我们可以通过<code>df</code>命令查看当前磁盘使用情况：</p>
+<pre data-code="test@ubuntu-server:~$ df -m
+Filesystem                        1M-blocks  Used Available Use% Mounted on
+udev                                   1900     0      1900   0% /dev
+tmpfs                                   392     2       391   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv     18515  6544     11009  38% /
+tmpfs                                  1960     0      1960   0% /dev/shm
+tmpfs                                     5     0         5   0% /run/lock
+tmpfs                                  1960     0      1960   0% /sys/fs/cgroup
+/dev/nvme0n1p2                          976   109       800  12% /boot
+/dev/nvme0n1p1                          511     4       508   1% /boot/efi
+/dev/loop0                               49    49         0 100% /snap/core18/2127
+/dev/loop1                               29    29         0 100% /snap/snapd/12707
+/dev/loop2                               62    62         0 100% /snap/lxd/21032
+tmpfs                                   392     0       392   0% /run/user/1000" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ df -m</span></span>
+<span class="line"><span>Filesystem                        1M-blocks  Used Available Use% Mounted on</span></span>
+<span class="line"><span>udev                                   1900     0      1900   0% /dev</span></span>
+<span class="line"><span>tmpfs                                   392     2       391   1% /run</span></span>
+<span class="line"><span>/dev/mapper/ubuntu--vg-ubuntu--lv     18515  6544     11009  38% /</span></span>
+<span class="line"><span>tmpfs                                  1960     0      1960   0% /dev/shm</span></span>
+<span class="line"><span>tmpfs                                     5     0         5   0% /run/lock</span></span>
+<span class="line"><span>tmpfs                                  1960     0      1960   0% /sys/fs/cgroup</span></span>
+<span class="line"><span>/dev/nvme0n1p2                          976   109       800  12% /boot</span></span>
+<span class="line"><span>/dev/nvme0n1p1                          511     4       508   1% /boot/efi</span></span>
+<span class="line"><span>/dev/loop0                               49    49         0 100% /snap/core18/2127</span></span>
+<span class="line"><span>/dev/loop1                               29    29         0 100% /snap/snapd/12707</span></span>
+<span class="line"><span>/dev/loop2                               62    62         0 100% /snap/lxd/21032</span></span>
+<span class="line"><span>tmpfs                                   392     0       392   0% /run/user/1000</span></span></code></pre><p>输入<code>ps</code>可以查看当前运行的一些进程，其实和top有点类似，但是没有监控功能，只能显示当前的。</p>
+<pre data-code="test@ubuntu-server:~$ ps
+    PID TTY          TIME CMD
+  11438 pts/0    00:00:00 bash
+  11453 pts/0    00:00:00 ps" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ ps</span></span>
+<span class="line"><span>    PID TTY          TIME CMD</span></span>
+<span class="line"><span>  11438 pts/0    00:00:00 bash</span></span>
+<span class="line"><span>  11453 pts/0    00:00:00 ps</span></span></code></pre><p>添加-ef查看所有的进程：</p>
+<pre data-code="test@ubuntu-server:~$ ps -ef
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 04:55 ?        00:00:02 /sbin/init
+root           2       0  0 04:55 ?        00:00:00 [kthreadd]
+root           3       2  0 04:55 ?        00:00:00 [rcu_gp]
+root           4       2  0 04:55 ?        00:00:00 [rcu_par_gp]
+root           6       2  0 04:55 ?        00:00:00 [kworker/0:0H-kblockd]
+..." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ ps -ef</span></span>
+<span class="line"><span>UID          PID    PPID  C STIME TTY          TIME CMD</span></span>
+<span class="line"><span>root           1       0  0 04:55 ?        00:00:02 /sbin/init</span></span>
+<span class="line"><span>root           2       0  0 04:55 ?        00:00:00 [kthreadd]</span></span>
+<span class="line"><span>root           3       2  0 04:55 ?        00:00:00 [rcu_gp]</span></span>
+<span class="line"><span>root           4       2  0 04:55 ?        00:00:00 [rcu_par_gp]</span></span>
+<span class="line"><span>root           6       2  0 04:55 ?        00:00:00 [kworker/0:0H-kblockd]</span></span>
+<span class="line"><span>...</span></span></code></pre><p>我们可以找到对应的进程ID（PID），使用kill命令将其强制终止：</p>
+<pre data-code="test@ubuntu-server:~$ ps
+    PID TTY          TIME CMD
+  11438 pts/0    00:00:00 bash
+  11455 pts/0    00:00:00 ps
+test@ubuntu-server:~$ kill -9 11438
+Connection to 192.168.10.6 closed." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ ps</span></span>
+<span class="line"><span>    PID TTY          TIME CMD</span></span>
+<span class="line"><span>  11438 pts/0    00:00:00 bash</span></span>
+<span class="line"><span>  11455 pts/0    00:00:00 ps</span></span>
+<span class="line"><span>test@ubuntu-server:~$ kill -9 11438</span></span>
+<span class="line"><span>Connection to 192.168.10.6 closed.</span></span></code></pre><p>比如我们可以将当前会话的bash给杀死，那么会导致我们的连接直接断开，其中-9是一个信号，表示杀死进程：</p>
+<ul>
+<li>1 (HUP)：重新加载进程。</li>
+<li>9 (KILL)：杀死一个进程。</li>
+<li>15 (TERM)：正常停止一个进程。</li>
+</ul>
+<p>最后如果我们想要正常关机，只需要输入shutdown即可，系统会创建一个关机计划，并在指定时间关机，或是添加now表示立即关机：</p>
+<pre data-code="test@ubuntu-server:~$ sudo shutdown
+[sudo] password for test: 
+Shutdown scheduled for Mon 2022-01-24 11:46:18 UTC, use &#39;shutdown -c&#39; to cancel.
+test@ubuntu-server:~$ sudo shutdown now
+Connection to 192.168.10.6 closed by remote host.
+Connection to 192.168.10.6 closed." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo shutdown</span></span>
+<span class="line"><span>[sudo] password for test: </span></span>
+<span class="line"><span>Shutdown scheduled for Mon 2022-01-24 11:46:18 UTC, use 'shutdown -c' to cancel.</span></span>
+<span class="line"><span>test@ubuntu-server:~$ sudo shutdown now</span></span>
+<span class="line"><span>Connection to 192.168.10.6 closed by remote host.</span></span>
+<span class="line"><span>Connection to 192.168.10.6 closed.</span></span></code></pre><h3 id="压缩解压">压缩解压</h3><p>比较常用的压缩和解压也是重点，我们在Windows中经常需要下载一些压缩包，并且将压缩包解压才能获得里面的文件，而Linux中也支持文件的压缩和解压。</p>
+<p>这里我们使用<code>tar</code>命令来完成文件亚索和解压操作，在Linux中比较常用的是gzip格式，后缀名一般为.gz，tar命令的参数-c表示对文件进行压缩，创建新的压缩文件，-x表示进行解压操作，-z表示以gzip格式进行操作，-v可以在处理过程中输出一些日志信息，-f表示对普通文件进行操作，这里我们创建三个文件并对这三个文件进行打包：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ tar -zcvf test.tar.gz)打包后的文件夹 *.txt
+1.txt
+2.txt
+3.txt
+test@ubuntu-server:~$ ls
+1.txt  2.txt  3.txt  test.tar.gz
+test@ubuntu-server:~$" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ tar -zcvf test.tar.gz)打包后的文件夹 *.txt</span></span>
+<span class="line"><span>1.txt</span></span>
+<span class="line"><span>2.txt</span></span>
+<span class="line"><span>3.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>1.txt  2.txt  3.txt  test.tar.gz</span></span>
+<span class="line"><span>test@ubuntu-server:~$</span></span></code></pre><p>接着我们删除刚刚三个文件，再执行解压操作，得到压缩包中文件：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ rm *.txt
+test@ubuntu-server:~$ ls
+test.tar.gz
+test@ubuntu-server:~$ tar -zxvf test.tar.gz 
+1.txt
+2.txt
+3.txt
+test@ubuntu-server:~$ ls
+1.txt  2.txt  3.txt  test.tar.gz" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ rm *.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>test.tar.gz</span></span>
+<span class="line"><span>test@ubuntu-server:~$ tar -zxvf test.tar.gz </span></span>
+<span class="line"><span>1.txt</span></span>
+<span class="line"><span>2.txt</span></span>
+<span class="line"><span>3.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>1.txt  2.txt  3.txt  test.tar.gz</span></span></code></pre><p>同样的，我们也可以对一个文件夹进行打包：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ mv *.txt test
+test@ubuntu-server:~$ tar -zcvf test.tar.gz test/
+test/
+test/1.txt
+test/2.txt
+test/3.txt
+test@ubuntu-server:~$ rm -r test
+test@ubuntu-server:~$ ls
+test.tar.gz 
+test@ubuntu-server:~$ tar -zxvf test.tar.gz 
+test/
+test/1.txt
+test/2.txt
+test/3.txt
+test@ubuntu-server:~$ ls
+test  test.tar.gz
+test@ubuntu-server:~$ ls test
+1.txt  2.txt  3.txt" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ mv *.txt test</span></span>
+<span class="line"><span>test@ubuntu-server:~$ tar -zcvf test.tar.gz test/</span></span>
+<span class="line"><span>test/</span></span>
+<span class="line"><span>test/1.txt</span></span>
+<span class="line"><span>test/2.txt</span></span>
+<span class="line"><span>test/3.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ rm -r test</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>test.tar.gz </span></span>
+<span class="line"><span>test@ubuntu-server:~$ tar -zxvf test.tar.gz </span></span>
+<span class="line"><span>test/</span></span>
+<span class="line"><span>test/1.txt</span></span>
+<span class="line"><span>test/2.txt</span></span>
+<span class="line"><span>test/3.txt</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>test  test.tar.gz</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls test</span></span>
+<span class="line"><span>1.txt  2.txt  3.txt</span></span></code></pre><p>到此，Linux的一些基本命令就讲解为止。</p>
+<h2 id="vim文本编辑器">vim文本编辑器</h2><p>和Windows中的记事本一样，Linux中也有文本编辑器，叫做Vi编辑器，Ubuntu中内置了Vi编辑器的升级版Vim，我们这里就讲解Vim编辑器的使用。</p>
+<p>我们可以直接输入<code>vim 文件名称</code>来使用Vim编辑器对文本文件进行编辑：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ vim hello.txt" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ vim hello.txt</span></span></code></pre><p>进入编辑器之后，我们发现界面变成了：</p>
+<pre data-code="~                                                                                                                                                                                         
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+&quot;hello.txt&quot; [New File]                                                            0,0-1         All" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>~                                                                                                                                                                                         </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>"hello.txt" [New File]                                                            0,0-1         All</span></span></code></pre><p>这时我们直接输入内容是无法完成的，因为默认进入之后为<code>命令模式</code>，Vim编辑器默认有三种模式：</p>
+<p><img src="/blogs/_assets/lakebook/ac9aedad5951ff5238e5fade.webp" alt=""></p>
+<ul>
+<li>命令模式：此模式下可以输入任意的命令进行操作，所有的输入都被看做是命令输入，而不是文本编辑输入。</li>
+<li>编辑模式：此模式下输入的任何内容都会以文本编辑方式写入到文件中，就像我们直接在Windows的记事本中写内容一样。</li>
+<li>末行模式：此模式下用于输入一些复杂命令，会在最后一行进行复杂命令的输入。</li>
+</ul>
+<p>在命令模式下，我们可以直接按下键盘上的<code>i</code>，此命令表示进行插入操作，会自动切换到编辑模式，这时可以看到最下方变为：</p>
+<pre data-code="~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+-- INSERT --                                                                      1,1           All" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>~                                                                                                   </span></span>
+<span class="line"><span>-- INSERT --                                                                      1,1           All</span></span></code></pre><p>而这时我们所有的输入内容都可以直接写到文件中了，如果我们想回到命令模式，按下<code>Esc</code>键即可。</p>
+<p>除了<code>i</code>以外，我们也可以</p>
+<p>按下<code>a</code>表示从当前光标所在位置之后继续写，与<code>i</code>不同的是，<code>i</code>会在光标之前继续写，</p>
+<p><code>o</code>会直接跳到下一行，而</p>
+<p><code>A</code>表示在当前行的最后继续写入( 在命令形势下输入 )，</p>
+<p><code>I</code>表示在当前行的最前面继续写入。</p>
+<p>这里我们随便粘贴一段文本信息进去（不要用Ctrl+V，Linux中没这操作，XShell右键点粘贴）：</p>
+<pre data-code="I was hard on people sometimes, probably harder than I needed to be. 
+I remember the time when Reed was six years old, coming home, and I had just fired somebody that day.
+And I imagined what it was like for that person to tell his family and his young son that he had lost his job. 
+It was hard. 
+But　somebody’s got to do it. 
+I figured that it was always my job to make sure that the team was excellent, and if I didn’t do it, nobody was going to do it.
+You always have to keep pushing to innovate.
+Dylan could have sung protest songs forever and probably made a lot of money, but he didn’t. 
+He had to move on, and when he did, by going electric in 1965, he alienated a lot of people." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>I was hard on people sometimes, probably harder than I needed to be. </span></span>
+<span class="line"><span>I remember the time when Reed was six years old, coming home, and I had just fired somebody that day.</span></span>
+<span class="line"><span>And I imagined what it was like for that person to tell his family and his young son that he had lost his job. </span></span>
+<span class="line"><span>It was hard. </span></span>
+<span class="line"><span>But　somebody’s got to do it. </span></span>
+<span class="line"><span>I figured that it was always my job to make sure that the team was excellent, and if I didn’t do it, nobody was going to do it.</span></span>
+<span class="line"><span>You always have to keep pushing to innovate.</span></span>
+<span class="line"><span>Dylan could have sung protest songs forever and probably made a lot of money, but he didn’t. </span></span>
+<span class="line"><span>He had to move on, and when he did, by going electric in 1965, he alienated a lot of people.</span></span></code></pre><p>在我们编辑完成之后，需要进入到末行模式进行文件的保存并退出，按下<code>:</code>进入末行模式，再输入wq即可保存退出。</p>
+<p>接着我们来看一些比较常用的命令，首先是命令模式下的光标移动命令：</p>
+<ul>
+<li>^ 直接调到本行最前面</li>
+<li>$ 直接跳到本行最后面</li>
+<li>gg 直接跳到第一行</li>
+<li>[N]G 跳转到第N行</li>
+<li>[N]方向键 向一个方向跳转N个字符</li>
+</ul>
+<p>在末行模式下，常用的复杂命令有：</p>
+<ul>
+<li>:set number 开启行号</li>
+<li>:w 保存</li>
+<li>:wq或:x 保存并关闭</li>
+<li>:q 关闭</li>
+<li>:q! 强制关闭</li>
+</ul>
+<p>我们可以输入<code>/</code>或是<code>?</code>在末行模式中使用搜索功能，比如我们要搜索单词<code>it</code>：</p>
+<pre data-code="/it" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/it</span></span></code></pre><p>接着会在文本中出现高亮，按<code>n</code>跳转到下一个搜索结果，?是从后向前搜索，/是从前向后搜索。</p>
+<p>它还支持替换功能，但是使用起来稍微比较复杂，语法如下：</p>
+<pre data-code=":[addr]s/源字符串/目的字符串/[option]" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>:[addr]s/源字符串/目的字符串/[option]</span></span></code></pre><p>addr表示第几行或是一个范围，option表示操作类型：</p>
+<ul>
+<li>g: globe,表示全局替换</li>
+<li>c: confirm,表示进行确认</li>
+<li>p: 表示替代结果逐行显示(Ctrl + L恢复屏幕)</li>
+<li>i: ignore,不区分大小写</li>
+</ul>
+<p>比如我们要将<strong>当前行</strong>中的<code>it</code>全部替换为<code>he</code>，那么可以这样写：</p>
+<pre data-code=":s/it/he/g" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>:s/it/he/g</span></span></code></pre><p>实际上除了以上三种模式外，还有一种模式叫做可视化模式，按下键盘上的<code>v</code>即可进入，它能够支持选取一段文本，选取后，我们可以对指定段落的文本内容快速进行复制、剪切、删除、插入等操作，非常方便。在此模式下，我们可以通过上下左右键进行选取，以进入可视化模式时的位置作为基本位置，通过移动另一端来进行选取。</p>
+<p>我们可以使用以下命令来对选中区域进行各种操作：</p>
+<ul>
+<li>y 复制选中区域</li>
+<li>d/x 剪切（删除）选中区域</li>
+<li>p 粘贴</li>
+<li>u 撤销上一步</li>
+</ul>
+<p>当然，这些命令在命令模式下也可以使用，但是可视化模式下使用更适合一些。各部分详解<br><strong>实现使用下载编辑器实现程序 :</strong></p>
+<ol>
+<li>python3 - Python 解释器<br>作用：指定使用 Python 3 来执行脚本</li>
+</ol>
+<p>说明：系统会调用 Python 3 解释器来运行后面的程序</p>
+<p>相当于告诉系统：&quot;用 Python 3 来运行这个文件&quot;</p>
+<ol start="2">
+<li>ws.py - 脚本文件<br>作用：要执行的 Python 脚本文件名</li>
+</ol>
+<p>说明：ws.py 是程序代码所在的文件</p>
+<p>通常 ws 可能代表 &quot;web server&quot;、&quot;websocket&quot; 或 &quot;workspace&quot;</p>
+<ol start="3">
+<li>-o - 选项/参数名<br>作用：传递给程序的命令行选项</li>
+</ol>
+<p>说明：-o 通常表示 &quot;output&quot;（输出）</p>
+<p>常见的单字母选项格式：</p>
+<p>-o = output</p>
+<p>-i = input</p>
+<p>-f = file</p>
+<p>-d = directory</p>
+<ol start="4">
+<li>ws - 参数值<br>作用：-o 选项的值</li>
+</ol>
+<p>说明：告诉程序输出文件名或路径为 ws</p>
+<p>可能表示输出文件名为 ws 或输出到 ws 目</p>
+<hr>
+<h2 id="环境安装和项目部署">环境安装和项目部署</h2><p>这个环境配置和实现docker 互相访问连接 , 链接到idea , 实现本地控制 , 后期学完全部的基础项之后回来补把 ;</p>
+<p>在学习完了Linux操作系统的一些基本操作之后，我们接着来看如何进行项目的环境安装和部署，包括安装JDK、Nginx服务器，以及上传我们的SpringBoot项目并运行。</p>
+<p>我们可以直接使用apt进行软件的安装，它是一个高级的安装包管理工具，我们可以直接寻找对应的软件进行安装，无需再去官网进行下载，非常方便，软件仓库中默认已经帮助我们存放了大量实用软件的安装包，只需要一个安装命令就可以进行安装了。</p>
+<p>实际上Ubuntu系统已经为我们自带了一些环境了，比如Python3：</p>
+<pre data-code="test@ubuntu-server:~$ python3
+Python 3.8.10 (default, Nov 26 2021, 20:14:08) 
+[GCC 9.3.0] on linux
+Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.
+&gt;&gt;&gt; print(&quot;HelloWorld！&quot;)
+HelloWorld！
+&gt;&gt;&gt; exit()" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ python3</span></span>
+<span class="line"><span>Python 3.8.10 (default, Nov 26 2021, 20:14:08) </span></span>
+<span class="line"><span>[GCC 9.3.0] on linux</span></span>
+<span class="line"><span>Type "help", "copyright", "credits" or "license" for more information.</span></span>
+<span class="line"><span>>>> print("HelloWorld！")</span></span>
+<span class="line"><span>HelloWorld！</span></span>
+<span class="line"><span>>>> exit()</span></span></code></pre><p>C语言的编译工具GCC可以通过APT进行安装：</p>
+<p>apt-get update 先更新一下安装环境 ;</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="sudo apt install gcc" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sudo</span><span style="color:#50A14F;--shiki-dark:#98C379"> apt</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> gcc</span></span></code></pre><p>安装后，可以编写一个简单的C语言程序并且编译为可执行文件：</p>
+<pre data-code="#include&lt;stdio.h&gt;
+
+int main(){
+        printf(&quot;Hello World!\n&quot;);
+}" data-language="c" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">#include</span><span style="color:#50A14F;--shiki-dark:#98C379">&#x3C;stdio.h></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">        printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"Hello World!</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ vim hello.c
+test@ubuntu-server:~$ gcc hello.c -o hello
+test@ubuntu-server:~$ ./hello 
+Hello World!" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ vim hello.c</span></span>
+<span class="line"><span>test@ubuntu-server:~$ gcc hello.c -o hello</span></span>
+<span class="line"><span>test@ubuntu-server:~$ ./hello </span></span>
+<span class="line"><span>Hello World!</span></span></code></pre><p>而JDK实际上安装也非常简单，通过APT即可：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ sudo apt install openjdk-8-j
+openjdk-8-jdk           openjdk-8-jre           openjdk-8-jre-zero      
+openjdk-8-jdk-headless  openjdk-8-jre-headless  
+test@ubuntu-server:~$ sudo apt install openjdk-8-jdk" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo apt install openjdk-8-j</span></span>
+<span class="line"><span>openjdk-8-jdk           openjdk-8-jre           openjdk-8-jre-zero      </span></span>
+<span class="line"><span>openjdk-8-jdk-headless  openjdk-8-jre-headless  </span></span>
+<span class="line"><span>test@ubuntu-server:~$ sudo apt install openjdk-8-jdk</span></span></code></pre><p>接着我们来测试一下编译和运行，首先编写一个Java程序：</p>
+<pre data-code="test@ubuntu-server:~$ vim Main.java" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ vim Main.java</span></span></code></pre><pre data-code="public class Main{
+        public static void main(String[] args){
+                System.out.println(&quot;Hello World！&quot;);
+        }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[] </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">args</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">                System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"Hello World！"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><pre data-code="test@ubuntu-server:~$ javac Main.java 
+test@ubuntu-server:~$ ls
+Main.class  Main.java
+test@ubuntu-server:~$ java Main 
+Hello World！" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ javac Main.java </span></span>
+<span class="line"><span>test@ubuntu-server:~$ ls</span></span>
+<span class="line"><span>Main.class  Main.java</span></span>
+<span class="line"><span>test@ubuntu-server:~$ java Main </span></span>
+<span class="line"><span>Hello World！</span></span></code></pre><p>接着我们来部署一下Redis服务器：</p>
+<pre data-code="test@ubuntu-server:~$ sudo apt install redis" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo apt install redis</span></span></code></pre><p>安装完成后，</p>
+<p>先启动使用redis , redis-server --daemonize yes</p>
+<p>启动后才可以实现redist 连接 ;</p>
+<p>可以直接使用<code>redis-cli</code>命令打开Redis客户端连接本地的服务器：</p>
+<pre data-code="test@ubuntu-server:~$ redis-cli
+127.0.0.1:6379&gt; keys *
+(empty list or set)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ redis-cli</span></span>
+<span class="line"><span>127.0.0.1:6379> keys *</span></span>
+<span class="line"><span>(empty list or set)</span></span></code></pre><p>使用和之前Windows下没有区别。</p>
+<p>接着我们安装一下MySQL服务器，同样的，直接使用apt即可：</p>
+<pre data-code="sudo apt install mysql-server-8.0" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sudo</span><span style="color:#50A14F;--shiki-dark:#98C379"> apt</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> mysql-server-8.0</span></span></code></pre><p>我们直接直接登录MySQL服务器，注意要在root权限下使用，这样就不用输入密码了：</p>
+<p>service mysql start 在使用内部的mysql 前需要使用命令启动mysql ;</p>
+<p><strong>vim mysql.conf.d/mysqld.cnf 外部执行 : 查看配置文件</strong></p>
+<p><strong>修改配置后, 需要调用systemctl命令 : 实现系统管理 ;</strong></p>
+<pre data-code="systemctl restart mysql.service
+   │          │       │
+   │          │       └── 服务名称（MySQL服务）
+   │          └────────── 操作（重启）
+   └───────────────────── 系统服务管理工具" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">systemctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> restart</span><span style="color:#50A14F;--shiki-dark:#98C379"> mysql.service</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">   │</span><span style="color:#50A14F;--shiki-dark:#98C379">          │</span><span style="color:#50A14F;--shiki-dark:#98C379">       │</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">   │</span><span style="color:#50A14F;--shiki-dark:#98C379">          │</span><span style="color:#50A14F;--shiki-dark:#98C379">       └──</span><span style="color:#50A14F;--shiki-dark:#98C379"> 服务名称（MySQL服务）</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">   │</span><span style="color:#50A14F;--shiki-dark:#98C379">          └──────────</span><span style="color:#50A14F;--shiki-dark:#98C379"> 操作（重启）</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">   └─────────────────────</span><span style="color:#50A14F;--shiki-dark:#98C379"> 系统服务管理工具</span></span></code></pre><pre data-code="sudo mysql -u root -p
+Enter password: 
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 11
+Server version: 8.0.27-0ubuntu0.20.04.1 (Ubuntu)
+
+Copyright (c) 2000, 2021, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type &#39;help;&#39; or &#39;\h&#39; for help. Type &#39;\c&#39; to clear the current input statement.
+
+mysql&gt; exit" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>sudo mysql -u root -p</span></span>
+<span class="line"><span>Enter password: </span></span>
+<span class="line"><span>Welcome to the MySQL monitor.  Commands end with ; or \g.</span></span>
+<span class="line"><span>Your MySQL connection id is 11</span></span>
+<span class="line"><span>Server version: 8.0.27-0ubuntu0.20.04.1 (Ubuntu)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Copyright (c) 2000, 2021, Oracle and/or its affiliates.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Oracle is a registered trademark of Oracle Corporation and/or its</span></span>
+<span class="line"><span>affiliates. Other names may be trademarks of their respective</span></span>
+<span class="line"><span>owners.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>mysql> exit</span></span></code></pre><p>可以发现实际上就是我们之前在Windows的CMD中使用的样子，接着我们就创建一个生产环境下使用的数据库：</p>
+<pre data-code="mysql&gt; create database book_manage;
+mysql&gt; show databases;
++--------------------+
+| Database           |
++--------------------+
+| book_manage        |
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+5 rows in set (0.01 sec)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>mysql> create database book_manage;</span></span>
+<span class="line"><span>mysql> show databases;</span></span>
+<span class="line"><span>+--------------------+</span></span>
+<span class="line"><span>| Database           |</span></span>
+<span class="line"><span>+--------------------+</span></span>
+<span class="line"><span>| book_manage        |</span></span>
+<span class="line"><span>| information_schema |</span></span>
+<span class="line"><span>| mysql              |</span></span>
+<span class="line"><span>| performance_schema |</span></span>
+<span class="line"><span>| sys                |</span></span>
+<span class="line"><span>+--------------------+</span></span>
+<span class="line"><span>5 rows in set (0.01 sec)</span></span></code></pre><p>接着我们创建一个用户来使用这个数据，一会我们就可以将SpringBoot配置文件进行修改并直接放到此服务器上进行部署。</p>
+<pre data-code="mysql&gt; create user test identified by &#39;123456&#39;;
+Query OK, 0 rows affected (0.01 sec)
+
+mysql&gt; grant all on book_manage.* to test;
+Query OK, 0 rows affected (0.00 sec)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>mysql> create user test identified by '123456';</span></span>
+<span class="line"><span>Query OK, 0 rows affected (0.01 sec)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>mysql> grant all on book_manage.* to test;</span></span>
+<span class="line"><span>Query OK, 0 rows affected (0.00 sec)</span></span></code></pre><p>如果觉得这样很麻烦不是可视化的，可以使用Navicat连接进行操作，注意开启一下MySQL的外网访问。</p>
+<pre data-code="test@ubuntu-server:~$ mysql -u test -p
+Enter password: 
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 13
+Server version: 8.0.27-0ubuntu0.20.04.1 (Ubuntu)
+
+Copyright (c) 2000, 2021, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type &#39;help;&#39; or &#39;\h&#39; for help. Type &#39;\c&#39; to clear the current input statement.
+
+mysql&gt; show databases;
++--------------------+
+| Database           |
++--------------------+
+| book_manage        |
+| information_schema |
++--------------------+
+2 rows in set (0.01 sec)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ mysql -u test -p</span></span>
+<span class="line"><span>Enter password: </span></span>
+<span class="line"><span>Welcome to the MySQL monitor.  Commands end with ; or \g.</span></span>
+<span class="line"><span>Your MySQL connection id is 13</span></span>
+<span class="line"><span>Server version: 8.0.27-0ubuntu0.20.04.1 (Ubuntu)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Copyright (c) 2000, 2021, Oracle and/or its affiliates.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Oracle is a registered trademark of Oracle Corporation and/or its</span></span>
+<span class="line"><span>affiliates. Other names may be trademarks of their respective</span></span>
+<span class="line"><span>owners.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>mysql> show databases;</span></span>
+<span class="line"><span>+--------------------+</span></span>
+<span class="line"><span>| Database           |</span></span>
+<span class="line"><span>+--------------------+</span></span>
+<span class="line"><span>| book_manage        |</span></span>
+<span class="line"><span>| information_schema |</span></span>
+<span class="line"><span>+--------------------+</span></span>
+<span class="line"><span>2 rows in set (0.01 sec)</span></span></code></pre><p>使用test用户登录之后，查看数据库列表，有book_manage就OK了。</p>
+<p>最后我们修改一下SpringBoot项目的生产环境配置即可：</p>
+<pre data-code="spring:
+  mail:
+    host: smtp.163.com
+    username: javastudy111@163.com
+    password: TKPGLAPDSWKGJOWK
+  datasource:
+    url: jdbc:mysql://localhost:3306/book_manage
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: test
+    password: 123456
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+springfox:
+  documentation:
+    enabled: false" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">spring</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  mail</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    host</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">smtp.163.com</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">javastudy111@163.com</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">TKPGLAPDSWKGJOWK</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  datasource</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    url</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">jdbc:mysql://localhost:3306/book_manage</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    driver-class-name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">com.mysql.cj.jdbc.Driver</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">test</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">123456</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  jpa</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    show-sql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    hibernate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      ddl-auto</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">update</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">springfox</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  documentation</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    enabled</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span></span></code></pre><p>然后启动我们的项目：</p>
+<p><strong>sh****复制代码</strong></p>
+<pre data-code="test@ubuntu-server:~$ java -jar springboot-project-0.0.1-SNAPSHOT.jar" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ java -jar springboot-project-0.0.1-SNAPSHOT.jar</span></span></code></pre><p>现在我们将前端页面的API访问地址修改为我们的SpringBoot服务器地址，即可正常使用了。</p>
+<p>我们也可以将我们的静态资源使用Nginx服务器进行代理：</p>
+<p>Nginx(&quot;engine x&quot;)是一款是由俄罗斯的程序设计师Igor Sysoev所开发高性能的 Web和 反向代理 服务器，也是一个 IMAP/POP3/SMTP 代理服务器。 在高连接并发的情况下，Nginx是Apache服务器不错的替代品。</p>
+<p>Nginx非常强大，它能够通提供非常方便的反向代理服务，并且支持负载均衡，不过我们这里用一下反向代理就可以了，实际上就是代理我们的前端页面，然后我们访问Nginx服务器即可访问到静态资源，这样我们前后端都放在了服务器上（你也可以搞两台服务器，一台挂静态资源一台挂SpringBoot服务器，实现真正意义上的分离，有条件的还能上个域名和证书啥的）。</p>
+<p>安装如下：</p>
+<pre data-code="test@ubuntu-server:~$ sudo apt install nginx" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ sudo apt install nginx</span></span></code></pre><p>安装完成后，我们可以直接访问：<a href="http://192.168.10.4/%EF%BC%8C%E8%83%BD%E5%A4%9F%E5%87%BA%E7%8E%B0Nginx%E9%A1%B5%E9%9D%A2%E8%A1%A8%E7%A4%BA%E5%AE%89%E8%A3%85%E6%88%90%E5%8A%9F%EF%BC%81">http://192.168.10.4/，能够出现Nginx页面表示安装成功！</a></p>
+<p>接着我们将静态资源上传到Linux服务器中，然后对Nginx进行反向代理配置：</p>
+<pre data-code="test@ubuntu-server:~$ cd /etc/nginx/
+test@ubuntu-server:/etc/nginx$ ls
+conf.d		koi-utf     modules-available  proxy_params	sites-enabled  win-utf
+fastcgi.conf	koi-win     modules-enabled    scgi_params	snippets
+fastcgi_params	mime.types  nginx.conf	       sites-available	uwsgi_params
+test@ubuntu-server:/etc/nginx$ sudo vim nginx.conf" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>test@ubuntu-server:~$ cd /etc/nginx/</span></span>
+<span class="line"><span>test@ubuntu-server:/etc/nginx$ ls</span></span>
+<span class="line"><span>conf.d		koi-utf     modules-available  proxy_params	sites-enabled  win-utf</span></span>
+<span class="line"><span>fastcgi.conf	koi-win     modules-enabled    scgi_params	snippets</span></span>
+<span class="line"><span>fastcgi_params	mime.types  nginx.conf	       sites-available	uwsgi_params</span></span>
+<span class="line"><span>test@ubuntu-server:/etc/nginx$ sudo vim nginx.conf</span></span></code></pre><pre data-code="server {
+                listen       80;
+                server_name  192.168.10.4;
+                add_header Access-Control-Allow-Origin *;
+                location / {
+                        root /home/test/static;
+                        charset utf-8;
+                        add_header &#39;Access-Control-Allow-Origin&#39; &#39;*&#39;;
+                        add_header &#39;Access-Control-Allow-Credentials&#39; &#39;true&#39;;
+                        add_header &#39;Access-Control-Allow-Methods&#39; &#39;*&#39;;
+                        add_header &#39;Access-Control-Allow-Headers&#39; &#39;Content-Type,*&#39;;
+                }
+        }" data-language="nginx" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">server</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                listen </span><span style="color:#986801;--shiki-dark:#D19A66">      80</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                server_name </span><span style="color:#986801;--shiki-dark:#D19A66"> 192.168.10.4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                add_header </span><span style="color:#383A42;--shiki-dark:#ABB2BF">Access-Control-Allow-Origin *;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                location</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> / {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        root </span><span style="color:#383A42;--shiki-dark:#ABB2BF">/home/test/static;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        charset </span><span style="color:#383A42;--shiki-dark:#ABB2BF">utf-8;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        add_header </span><span style="color:#50A14F;--shiki-dark:#98C379">'Access-Control-Allow-Origin'</span><span style="color:#50A14F;--shiki-dark:#98C379"> '*'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        add_header </span><span style="color:#50A14F;--shiki-dark:#98C379">'Access-Control-Allow-Credentials'</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'true'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        add_header </span><span style="color:#50A14F;--shiki-dark:#98C379">'Access-Control-Allow-Methods'</span><span style="color:#50A14F;--shiki-dark:#98C379"> '*'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        add_header </span><span style="color:#50A14F;--shiki-dark:#98C379">'Access-Control-Allow-Headers'</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'Content-Type,*'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span></code></pre><p>然后就可以直接访问到我们的前端页面了，这时再开启SpringBoot服务器即可，可以在最后添加&amp;符号表示后台启动。</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-262368911","config":{"title":"Linux：容器环境与 SSH","tags":["JAVA","必要的相关技术"],"date":"2026-03-22T12:42:12.000Z","createdAt":"2026-03-22T12:42:12.000Z","updatedAt":"2026-10-14T13:09:04.000Z","contentUpdatedAt":"2026-05-04T11:25:24.000Z","firstPublishedAt":"2026-03-22T12:42:25.195Z","publishedAt":"2026-05-04T11:25:24.000Z","summary":"基于Docker desktop学习 开启容器 : C:\\Users\\17hwliao&gt;docker start linux-lab进入容器 : C:\\Users\\17hwliao&gt;docker exec -it linux-lab /bin/bash使用SSH远程连接SSH是一种网络协","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":262368911,"slug":"yo2qbl6v3br9axwz","directory":["必要的相关技术","Linux基础学习"],"status":1,"empty":false,"bodySha256":"962be1b65a96c58a3beb3b4b374d153780b02e76000bd41d1f095f400b5e37cd","missingImageReferences":[]}},"html":"$17","toc":[{"id":"基于docker-desktop学习","text":"基于Docker desktop学习","level":2},{"id":"使用ssh远程连接","text":"使用SSH远程连接","level":2},{"id":"在-xshell-中正确连接","text":"在 Xshell 中正确连接","level":3},{"id":"文件系统介绍","text":"文件系统介绍","level":2},{"id":"用户和用户组","text":"用户和用户组","level":2},{"id":"常用命令","text":"常用命令","level":2},{"id":"文件操作","text":"文件操作","level":3},{"id":"系统管理","text":"系统管理","level":3},{"id":"压缩解压","text":"压缩解压","level":3},{"id":"vim文本编辑器","text":"vim文本编辑器","level":2},{"id":"环境安装和项目部署","text":"环境安装和项目部署","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-262368911","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

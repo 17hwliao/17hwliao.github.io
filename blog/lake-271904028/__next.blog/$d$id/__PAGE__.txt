@@ -1,37 +1,111 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-271904028","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T3444,<p>使用binding可以很好的完成参数的绑定</p>
+<p>先创建结构体 , 然后实例化, 使用 ShouldBind方法实现判断参数绑定是否完善 ;</p>
+<p>参数都 拼接到了 url 中去了可以直接使用 ;</p>
+<h3 id="查询参数">查询参数</h3><pre data-code="type User struct {
+  Name string `form:&quot;name&quot;`
+  Age  int    `form:&quot;age&quot;`
+}
+var user User
+err := c.ShouldBindQuery(&amp;user)
+fmt.Println(user, err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `form:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `form:"age"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ShouldBindQuery</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h3 id="路径参数">路径参数</h3><pre data-code="type User struct {
+  Name string `uri:&quot;name&quot;`
+  ID   int    `uri:&quot;id&quot;`
+}  
+var user User
+err := c.ShouldBindUri(&amp;user)
+fmt.Println(user, err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `uri:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">   int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `uri:"id"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}  </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ShouldBindUri</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>参数 全部都存放到了 Request Body 参数中去了</p>
+<h3 id="表单参数">表单参数</h3><pre data-code="type User struct {
+  Name string `form:&quot;name&quot;`
+  Age  int    `form:&quot;age&quot;`
+}
+var user User
+err := c.ShouldBind(&amp;user)
+fmt.Println(user, err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `form:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `form:"age"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ShouldBind</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>注意：不能解析 x-www-form-urlencoded的格式</p>
+<h3 id="json参数">json参数</h3><pre data-code="type User struct {
+  Name string `json:&quot;name&quot;`
+  Age  int    `json:&quot;age&quot;`
+}
+var user User
+err := c.ShouldBindJSON(&amp;user)
+fmt.Println(user, err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `json:"age"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ShouldBindJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h3 id="header参数">header参数</h3><pre data-code="type User struct {
+  Name        string `header:&quot;Name&quot;`
+  Age         int    `header:&quot;Age&quot;`
+  UserAgent   string `header:&quot;User-Agent\&quot;`
+  ContentType string `header:&quot;Content-Type&quot;`
+}
+var user User
+err := c.ShouldBindHeader(&amp;user)
+fmt.Println(user, err)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">        string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `header:"Name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">         int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `header:"Age"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserAgent</span><span style="color:#A626A4;--shiki-dark:#C678DD">   string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `header:"User-Agent\"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ContentType</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `header:"Content-Type"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ShouldBindHeader</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-271904028","config":{"title":"Gin：请求参数绑定","tags":["Goland","Gin-Web框架"],"date":"2026-05-30T05:15:40.000Z","createdAt":"2026-05-30T05:15:40.000Z","updatedAt":"2026-05-31T02:34:17.000Z","contentUpdatedAt":"2026-05-31T01:27:07.000Z","firstPublishedAt":"2026-05-30T05:16:21.486Z","publishedAt":"2026-05-31T01:27:07.000Z","summary":"使用binding可以很好的完成参数的绑定先创建结构体 , 然后实例化, 使用 ShouldBind方法实现判断参数绑定是否完善 ; 参数都 拼接到了 url 中去了可以直接使用 ; 查询参数Go复制代码type User struct { Name st","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":271904028,"slug":"gx422uwfe21vbz17","directory":["Gin-Web框架","bind 绑定器","参数绑定"],"status":1,"empty":false,"bodySha256":"8f4bf3d891dfcf2d067975911993133f9cb803d75d06f4ee9f53df87228992e5","missingImageReferences":[]}},"html":"$17","toc":[{"id":"查询参数","text":"查询参数","level":3},{"id":"路径参数","text":"路径参数","level":3},{"id":"表单参数","text":"表单参数","level":3},{"id":"json参数","text":"json参数","level":3},{"id":"header参数","text":"header参数","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-271904028","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

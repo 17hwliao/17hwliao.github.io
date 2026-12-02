@@ -1,37 +1,83 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-268797834","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T16df,<h1 id="conda-常用命令速查">Conda 常用命令速查</h1><h2 id="1-搜索可用的包例如搜索-numpy">1. 搜索可用的包（例如搜索 numpy）</h2><p>conda search numpy</p>
+<h2 id="2-安装包默认安装最新版">2. 安装包（默认安装最新版）</h2><p>conda install numpy</p>
+<h2 id="3-安装指定版本的包">3. 安装指定版本的包</h2><p>conda install numpy=1.24.3</p>
+<h2 id="4-更新包到最新版">4. 更新包到最新版</h2><p>conda update numpy</p>
+<h2 id="5-卸载包">5. 卸载包</h2><p>conda remove numpy</p>
+<h2 id="6-列出当前环境中所有已安装的包">6. 列出当前环境中所有已安装的包</h2><p>conda list</p>
+<h1 id="环境管理">🌍 环境管理</h1><h2 id="1-创建一个名为-myenv-的-python-311-环境">1. 创建一个名为 myenv 的 Python 3.11 环境</h2><p>conda create -n myenv python=3.11</p>
+<h2 id="2-克隆一个已有的环境例如克隆-base-环境到-myclone">2. 克隆一个已有的环境（例如克隆 base 环境到 myclone）</h2><p>conda create --clone base -n myclone</p>
+<h2 id="3-查看所有环境及其路径">3. 查看所有环境及其路径</h2><p>conda env list # 或 conda info --envs</p>
+<h2 id="4-激活环境windows-macos-linux-通用">4. 激活环境（Windows / macOS / Linux 通用）</h2><p>conda activate myenv</p>
+<h2 id="5-退出当前环境">5. 退出当前环境</h2><p>conda deactivate</p>
+<h2 id="6-删除一个环境彻底移除">6. 删除一个环境（彻底移除）</h2><p>conda remove -n myenv --all</p>
+<h2 id="7-重命名环境conda-2311-支持">7. 重命名环境（Conda 23.11+ 支持）</h2><p>conda rename -n old_name new_name</p>
+<h2 id="1-8-导出当前环境的完整配置用于复现">1. 8. 导出当前环境的完整配置（用于复现）</h2><p>conda env export &gt; environment.yml</p>
+<h2 id="2-9-从-environmentyml-文件创建环境">2. 9. 从 environment.yml 文件创建环境</h2><p>conda env create -f environment.yml</p>
+<h1 id="环境回滚查看并恢复到历史版本-bash">⏪ 环境回滚（查看并恢复到历史版本） bash</h1><h2 id="1-查看当前环境的修改历史每次安装卸载更新都会记录">1. 查看当前环境的修改历史（每次安装/卸载/更新都会记录）</h2><p>conda list --revisions</p>
+<h2 id="2-回滚到指定的历史版本例如-revision-3">2. 回滚到指定的历史版本（例如 revision 3）</h2><p>conda install --revision 3</p>
+<h1 id="清理与瘦身-bash">🧹 清理与瘦身 bash</h1><h2 id="1-预览可清理的缓存大小不实际删除">1. 预览可清理的缓存大小（不实际删除）</h2><p>conda clean --all --dry-run</p>
+<h2 id="2-彻底清理所有缓存包缓存索引缓存日志等">2. 彻底清理所有缓存（包缓存、索引缓存、日志等）</h2><p>conda clean --all</p>
+<h2 id="3-仅清理未使用的包文件不影响当前使用的环境">3. 仅清理未使用的包文件（不影响当前使用的环境）</h2><p>conda clean --packages</p>
+<h1 id="频道channel与配置-bash">⚙️ 频道（Channel）与配置 bash</h1><h2 id="1-添加频道例如-conda-forge">1. 添加频道（例如 conda-forge）</h2><p>conda config --add channels conda-forge</p>
+<h2 id="2-设置频道优先级为严格避免混合频道导致依赖冲突">2. 设置频道优先级为严格（避免混合频道导致依赖冲突）</h2><p>conda config --set channel_priority strict</p>
+<h2 id="3-查看所有已配置的频道">3. 查看所有已配置的频道</h2><p>conda config --show channels</p>
+<h2 id="4-查看完整的-conda-配置">4. 查看完整的 Conda 配置</h2><p>conda config --show</p>
+<h2 id="5-移除一个频道">5. 移除一个频道</h2><p>conda config --remove channels conda-forge<br>🧪 常用进阶命令<br>bash</p>
+<h2 id="查看-conda-版本">查看 Conda 版本</h2><p>conda --version</p>
+<h2 id="更新-conda-自身到最新版">更新 Conda 自身到最新版</h2><p>conda update conda</p>
+<h2 id="查看当前使用的-python-解释器路径在激活环境下">查看当前使用的 Python 解释器路径（在激活环境下）</h2><p>where python # Windows<br>which python # macOS / Linux</p>
+<h2 id="查看当前环境的信息包括路径使用的-python-版本等">查看当前环境的信息（包括路径、使用的 Python 版本等）</h2><h3 id="conda-info">conda info</h3><h2 id="环境变量配置windows-示例">🗺️ 环境变量配置（Windows 示例）</h2><p>说明：Conda 在安装时会自动将以下路径添加至系统 PATH，一般不需要手动配置。<br>如果因特殊原因需要手动添加，可参考下面的步骤（类似 pyenv 的配置方式）。</p>
+<p>第 1 步：找到 Conda 安装路径<br>Miniconda / Anaconda 默认安装位置（以用户安装为例）：</p>
+<p>text<br>C:\Users\你的用户名\miniconda3<br>或</p>
+<p>text<br>C:\Users\你的用户名\anaconda3<br>第 2 步：添加 CONDA_HOME 变量（用户变量）<br>打开 系统属性 → 环境变量。</p>
+<p>在 用户变量 区域点击 新建。</p>
+<p>输入：</p>
+<p>text<br>变量名：CONDA_HOME<br>变量值：C:\Users\你的用户名\miniconda3 （改成你的实际路径）<br>点击 确定。</p>
+<p>第 3 步：编辑 Path 变量（用户变量）<br>在 用户变量 区域找到 Path，选中并点击 编辑。</p>
+<p>点击 新建，依次添加以下两条：</p>
+<p>text<br>%CONDA_HOME%<br>%CONDA_HOME%\Scripts<br>点击 确定 保存。</p>
+<p>第 4 步：验证配置<br>打开 新的命令提示符 或 PowerShell，运行：</p>
+<p>bash<br>conda --version<br>若能正常显示版本号（如 conda 24.9.2），说明环境变量已生效。</p>
+<p>💡 提示：以上命令在 Windows、macOS、Linux 下通用（路径风格除外）。<br>如果你主要使用 Windows，建议配合 Anaconda Prompt 或 PowerShell 使用，体验更好。</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268797834","config":{"title":"Conda：环境与依赖管理","tags":["JAVA","必要的相关技术"],"date":"2026-05-08T01:50:00.000Z","createdAt":"2026-05-08T01:50:00.000Z","updatedAt":"2026-05-08T01:55:51.000Z","contentUpdatedAt":"2026-05-08T01:55:51.000Z","firstPublishedAt":"2026-05-08T01:51:52.451Z","publishedAt":"2026-05-08T01:55:51.000Z","summary":"Conda 常用命令速查1. 搜索可用的包（例如搜索 numpy）conda search numpy2. 安装包（默认安装最新版）conda install numpy3. 安装指定版本的包conda install numpy=1.24.34. 更新包到最新版conda update nu...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268797834,"slug":"cemzgwec0aw0w7py","directory":["必要的相关技术","Conda 实现多环境控制"],"status":1,"empty":false,"bodySha256":"21e23d117f7f78104b4b4d8fb60978b6e32aba502eedb960ee798995a614ecf4","missingImageReferences":[]}},"html":"$17","toc":[{"id":"conda-常用命令速查","text":"Conda 常用命令速查","level":1},{"id":"1-搜索可用的包例如搜索-numpy","text":"1\\. 搜索可用的包（例如搜索 numpy）","level":2},{"id":"2-安装包默认安装最新版","text":"2\\. 安装包（默认安装最新版）","level":2},{"id":"3-安装指定版本的包","text":"3\\. 安装指定版本的包","level":2},{"id":"4-更新包到最新版","text":"4\\. 更新包到最新版","level":2},{"id":"5-卸载包","text":"5\\. 卸载包","level":2},{"id":"6-列出当前环境中所有已安装的包","text":"6\\. 列出当前环境中所有已安装的包","level":2},{"id":"环境管理","text":"🌍 环境管理","level":1},{"id":"1-创建一个名为-myenv-的-python-311-环境","text":"1\\. 创建一个名为 myenv 的 Python 3\\.11 环境","level":2},{"id":"2-克隆一个已有的环境例如克隆-base-环境到-myclone","text":"2\\. 克隆一个已有的环境（例如克隆 base 环境到 myclone）","level":2},{"id":"3-查看所有环境及其路径","text":"3\\. 查看所有环境及其路径","level":2},{"id":"4-激活环境windows-macos-linux-通用","text":"4\\. 激活环境（Windows / macOS / Linux 通用）","level":2},{"id":"5-退出当前环境","text":"5\\. 退出当前环境","level":2},{"id":"6-删除一个环境彻底移除","text":"6\\. 删除一个环境（彻底移除）","level":2},{"id":"7-重命名环境conda-2311-支持","text":"7\\. 重命名环境（Conda 23\\.11\\+ 支持）","level":2},{"id":"1-8-导出当前环境的完整配置用于复现","text":"1\\. 8\\. 导出当前环境的完整配置（用于复现）","level":2},{"id":"2-9-从-environmentyml-文件创建环境","text":"2\\. 9\\. 从 environment\\.yml 文件创建环境","level":2},{"id":"环境回滚查看并恢复到历史版本-bash","text":"⏪ 环境回滚（查看并恢复到历史版本） bash","level":1},{"id":"1-查看当前环境的修改历史每次安装卸载更新都会记录","text":"1\\. 查看当前环境的修改历史（每次安装/卸载/更新都会记录）","level":2},{"id":"2-回滚到指定的历史版本例如-revision-3","text":"2\\. 回滚到指定的历史版本（例如 revision 3）","level":2},{"id":"清理与瘦身-bash","text":"🧹 清理与瘦身 bash","level":1},{"id":"1-预览可清理的缓存大小不实际删除","text":"1\\. 预览可清理的缓存大小（不实际删除）","level":2},{"id":"2-彻底清理所有缓存包缓存索引缓存日志等","text":"2\\. 彻底清理所有缓存（包缓存、索引缓存、日志等）","level":2},{"id":"3-仅清理未使用的包文件不影响当前使用的环境","text":"3\\. 仅清理未使用的包文件（不影响当前使用的环境）","level":2},{"id":"频道channel与配置-bash","text":"⚙️ 频道（Channel）与配置 bash","level":1},{"id":"1-添加频道例如-conda-forge","text":"1\\. 添加频道（例如 conda\\-forge）","level":2},{"id":"2-设置频道优先级为严格避免混合频道导致依赖冲突","text":"2\\. 设置频道优先级为严格（避免混合频道导致依赖冲突）","level":2},{"id":"3-查看所有已配置的频道","text":"3\\. 查看所有已配置的频道","level":2},{"id":"4-查看完整的-conda-配置","text":"4\\. 查看完整的 Conda 配置","level":2},{"id":"5-移除一个频道","text":"5\\. 移除一个频道","level":2},{"id":"查看-conda-版本","text":"查看 Conda 版本","level":2},{"id":"更新-conda-自身到最新版","text":"更新 Conda 自身到最新版","level":2},{"id":"查看当前使用的-python-解释器路径在激活环境下","text":"查看当前使用的 Python 解释器路径（在激活环境下）","level":2},{"id":"查看当前环境的信息包括路径使用的-python-版本等","text":"查看当前环境的信息（包括路径、使用的 Python 版本等）","level":2},{"id":"conda-info","text":"conda info","level":3},{"id":"环境变量配置windows-示例","text":"🗺️ 环境变量配置（Windows 示例）","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-268797834","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

@@ -1,37 +1,114 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-250647562","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T1c5c,<ul>
+<li>异常</li>
+</ul>
+<p>在Java中异常已经被封装为类 :</p>
+<p>第一种异常 : 运行时异常 :</p>
+<ol>
+<li>算数中出现 / 0;</li>
+<li>对 null 执行 toString() 操作</li>
+<li>没在类中实现接口但调用方法的</li>
+</ol>
+<p>第二种异常 : 编译时异常 ( 必须进行手动处理 )</p>
+<p>第三种异常 : 错误 , 致命的问题 :</p>
+<p>创建为 Integer . MAX_VALUE大小的数组</p>
+<p>在main中调用main 会不断调用 , 会爆栈</p>
+<ul>
+<li>自定义异常</li>
+</ul>
+<p>编译时异常 : extends Exception 所有异常都要继承自Exception类</p>
+<p>运行时异常 : extends RuntimeException ( 直接创建异常类时会自动变为Runtime类 )</p>
+<ul>
+<li>抛出异常</li>
+</ul>
+<pre data-code="private static int div(int a , int b ){
+    if(b == 0){
+        throw new Exercise1(&quot;发现除0&quot;) ;
+    }
+    return a / b ;
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">private</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> div</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#E06C75"> a </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#383A42;--shiki-dark:#E06C75"> b ){</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#383A42;--shiki-dark:#E06C75">(b </span><span style="color:#383A42;--shiki-dark:#56B6C2">==</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        throw</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Exercise1</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"发现除0"</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#383A42;--shiki-dark:#E06C75"> a </span><span style="color:#383A42;--shiki-dark:#56B6C2">/</span><span style="color:#383A42;--shiki-dark:#E06C75"> b </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>栈追踪 问题 : at Today.Main.div(Main.java: 异常所在行数)</p>
+<p>实现抛出编译型异常 : 在实现函数 标清楚 throws TestExecption , 实现方法的类必须标明throws 编译时异常</p>
+<p>父类中被标记会抛出某异常 : 但子类中不会出现该异常时可以去除throw操作</p>
+<ul>
+<li>try - catch 语句 :</li>
+</ul>
+<p>实现捕获异常 , 错误 :</p>
+<pre data-code="try{
+    Object obj = null ;
+    obj.toString();
+} catch(NullPointerException ws){
+    System.out.println(&quot;发生异常&quot; );
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">try</span><span style="color:#383A42;--shiki-dark:#E06C75">{</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    Object</span><span style="color:#E45649;--shiki-dark:#E06C75"> obj </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#986801;--shiki-dark:#D19A66"> null</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    obj</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">toString</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">} </span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">NullPointerException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> ws</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"发生异常"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> );</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>catch中表明出现的异常并且表明出 代表异常的变量</p>
+<p>ws.printStackTrace() ; 通过变量调用追踪函数实现栈异常路径 : 虽然会抛出异常但不会中止运行</p>
+<p>ws.getmessage() 实现输出异常的原因 ;</p>
+<p>catch 和 try 中出现的异常必须一致 , 否则还会出现程序被掐断</p>
+<p>catch( Exception ws ) 可以直接写这个( 所有异常全部继承自Exception )</p>
+<p>注意在捕获异常时 :</p>
+<ol>
+<li>一个try 下可以追加很多catch( 类型 变量 ) ; 实现识别不同的异常 并抛出对应异常中的内容</li>
+<li>可以在一个catch( 异常类型1 | 异常类型2 变量 ) 实现输出对应的异常</li>
+</ol>
+<p>message类的异常设置String提示 ,可以通过使用getmessage实现输出String</p>
+<p>运行时异常可以不明确标注 , 但编译时异常在定义方法时就要实现抛出可能出现的异常类型</p>
+<p>也可以在方法后不抛出异常：可以在方法中就实现try-catch 处理掉异常</p>
+<p>主方法 , 异常再继续上抛的话 , JVM默认处理 : 中止程序运行 + 打印出栈追踪信息</p>
+<p>不论是否发生异常 , 最后都要加上收尾操作 : finally{} 不论 是否有异常, 是否被捕获 , 程序是否被中止, 都会执行finally语句</p>
+<ul>
+<li>断言表达式</li>
+</ul>
+<p>默认状态下不会自动开启断言操作 , 要实现断言操作 必须手动在虚拟机设置中去手动开启 :</p>
+<p>在文件的运行与设置中 对当前的主文件 进行配置</p>
+<p>在配置中选择实行虚拟机选项 : Alt + V ;</p>
+<p>再VM配置中写入 -enableassertions ;</p>
+<p>assert关键字 : + 判断语句 出现false 就会报出异常</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-250647562","config":{"title":"Java 异常处理：自定义异常、try-catch 与断言","tags":["JAVA","java学习路线"],"date":"2025-12-27T06:19:07.000Z","createdAt":"2025-12-27T06:19:07.000Z","updatedAt":"2026-01-31T17:18:56.000Z","contentUpdatedAt":"2025-12-27T08:18:58.000Z","firstPublishedAt":"2025-12-27T06:19:29.900Z","publishedAt":"2025-12-27T08:18:58.000Z","summary":"异常在Java中异常已经被封装为类 : 第一种异常 : 运行时异常 : 算数中出现 / 0;对 null 执行 toString() 操作没在类中实现接口但调用方法的第二种异常 : 编译时异常 ( 必须进行手动处理 )第三种异常 : 错误 , 致命的问题 :创建为 Integer . MAX_...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":250647562,"slug":"eiv6ebnhg8whz1gy","directory":["java学习路线","基础语法学习","第九天学习"],"status":1,"empty":false,"bodySha256":"4c42ec4fa73973ac94539e675638daa5802191074b276a9bb2137ecb34a0ab92","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-250647562","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

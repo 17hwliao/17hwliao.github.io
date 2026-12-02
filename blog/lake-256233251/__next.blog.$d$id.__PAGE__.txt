@@ -1,37 +1,231 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-256233251","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:Tb60a,<h2 id="java-io">Java I/O</h2><p>I/O简而言之，就是输入输出,读取硬盘上的文件，网络文件传输，鼠标键盘输入，也可以是接受单片机发回的数据，而能够支持这些操作的设备就是I/O设备。</p>
+<p><img src="/blogs/_assets/lakebook/8373b3067a244f82b656f760.png" alt=""></p>
+<p>常见的I/O设备一般是鼠标、键盘这类通过USB进行传输的外设或者是通过Sata接口或是M.2连接的硬盘。一般情况下，这些设备是由CPU发出指令通过南桥芯片间接进行控制，而不是由CPU直接操作。</p>
+<p>硬盘只能存储一个个0和1这样的二进制数据，至于0和1如何排列，各自又代表什么意思，就是由操作系统的文件系统来决定的。</p>
+<p>JDK提供了一套用于IO操作的框架，为了方便我们开发者使用，就定义了一个像水流一样，根据流的传输方向和读取单位，分为字节流InputStream和OutputStream以及字符流Reader和Writer的IO框架</p>
+<p>这里的流指的是数据流，通过流，我们就可以一直从流中读取数据，直到读取到尽头，或是不断向其中写入数据，直到我们写入完成，而这类IO就是我们所说的BIO，</p>
+<h3 id="文件字节流">文件字节流</h3><p>FileInputStream，我们可以通过它来获取文件的输入流：</p>
+<p>public static void main(String[] args) {</p>
+<p>try { <em>//注意，IO相关操作会有很多影响因素，有可能出现异常，所以需要明确进行处理</em> FileInputStreaminputStream=newFileInputStream(&quot;路径&quot;); <em>//路径支持相对路径和绝对路径</em></p>
+<p>} catch (FileNotFoundException e) {</p>
+<p>e.printStackTrace();</p>
+<p>}</p>
+<p>}</p>
+<p>相对路径是在当前运行目录（就是你在哪个目录运行java命令启动Java程序的）的路径下寻找文件，而绝对路径，是从根目录开始寻找。路径分割符支持使用<code>/</code>或是<code>\\</code>，但是不能写为<code>\</code>因为它是转义字符！比如在Windows下：</p>
+<pre data-code="C://User/lbw/nb    这个就是一个绝对路径，因为是从盘符开始的
+test/test          这个就是一个相对路径，因为并不是从盘符开始的，而是一个直接的路径" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>C://User/lbw/nb    这个就是一个绝对路径，因为是从盘符开始的</span></span>
+<span class="line"><span>test/test          这个就是一个相对路径，因为并不是从盘符开始的，而是一个直接的路径</span></span></code></pre><p>在Linux和MacOS下：无盘符只有目录</p>
+<pre data-code="/root/tmp       这个就是一个绝对路径，绝对路径以/开头
+test/test       这个就是一个相对路径，不是以/开头的" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/root/tmp       这个就是一个绝对路径，绝对路径以/开头</span></span>
+<span class="line"><span>test/test       这个就是一个相对路径，不是以/开头的</span></span></code></pre><p>在JDK1.7新增了try-with-resource语法，用于简化这样的写法（本质上还是和这样的操作一致，只是换了个写法）</p>
+<pre data-code="public static void main(String[] args) {
+    //注意，这种语法只支持实现了AutoCloseable接口的类！
+    try(FileInputStream inputStream = new FileInputStream(&quot;路径&quot;)) {   //直接在try()中定义要在完成之后释放的资源
+
+    } catch (IOException e) {   //这里变成IOException是因为调用close()可能会出现，而FileNotFoundException是继承自IOException的
+        e.printStackTrace();
+    }
+    //无需再编写finally语句块，因为在最后自动帮我们调用了close()
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //注意，这种语法只支持实现了AutoCloseable接口的类！</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileInputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> inputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileInputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"路径"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//直接在try()中定义要在完成之后释放的资源</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    } </span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">) {   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//这里变成IOException是因为调用close()可能会出现，而FileNotFoundException是继承自IOException的</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //无需再编写finally语句块，因为在最后自动帮我们调用了close()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>我们可以使用<code>read</code>方法：</p>
+<p>Unicode 和 多字节不同的一点 , 可以利用</p>
+<ul>
+<li>ASCII 字符（字母、数字、标点）在 UTF-8 中仍是单字节。</li>
+<li>Unicode 码点 0~127 与 ASCII 完全一致。</li>
+<li>强制转换 <code>(char)65</code> 相当于 <code>&#39;\u0041&#39;</code>（即 &#39;A&#39;）。</li>
+<li>中文多字节无法实现 ; (2 - 3 字节)</li>
+</ul>
+<pre data-code="public static void main(String[] args) {
+    //test.txt：a
+    try(FileInputStream inputStream = new FileInputStream(&quot;test.txt&quot;)) {
+        //使用read()方法进行字符读取
+        //转化char之前是ASCII数字 ; 
+        System.out.println((char) inputStream.read());  //读取一个字节的数据（英文字母只占1字节，中文占2字节）
+        System.out.println(inputStream.read());   //唯一一个字节的内容已经读完了，再次读取返回-1表示没有内容了
+    }catch (IOException e){
+        e.printStackTrace();
+    }
+}
+//    while ((tmp = inputStream.read()) != -1){   //通过while循环来一次性读完内容
+            System.out.println((char)tmp);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //test.txt：a</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileInputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> inputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileInputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"test.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //使用read()方法进行字符读取</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //转化char之前是ASCII数字 ; </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">((</span><span style="color:#A626A4;--shiki-dark:#C678DD">char</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //读取一个字节的数据（英文字母只占1字节，中文占2字节）</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //唯一一个字节的内容已经读完了，再次读取返回-1表示没有内容了</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//    while ((tmp = inputStream.read()) != -1){   //通过while循环来一次性读完内容</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">            System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">((</span><span style="color:#A626A4;--shiki-dark:#C678DD">char</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)tmp);</span></span></code></pre><p>使用<code>available</code>方法能查看当前可读的剩余字节数量（注意：并不一定真实的数据量就是这么多，尤其是在网络I/O操作时，这个方法只能进行一个预估也可以说是暂时能一次性可以读取的数量，当然在磁盘IO下，一般情况都是真实的数据量）[网络会存在延迟]</p>
+<pre data-code="try(FileInputStream inputStream = new FileInputStream(&quot;test.txt&quot;)) {
+    System.out.println(inputStream.available());  //查看剩余数量
+}catch (IOException e){
+    e.printStackTrace();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileInputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> inputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileInputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"test.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">available</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //查看剩余数量</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>我们可以预置一个合适容量的byte[]数组来存放：[本地靠谱, 网络就算了]</p>
+<pre data-code="public static void main(String[] args) {
+    //test.txt：abcd
+    try(FileInputStream inputStream = new FileInputStream(&quot;test.txt&quot;)) {
+        byte[] bytes = new byte[inputStream.available()];   //我们可以提前准备好合适容量的byte数组来存放,开大了的话会出现乱码
+        System.out.println(inputStream.read(bytes));   //一次性读取全部内容（返回值是读取的字节数）
+        System.out.println(new String(bytes));   //通过String(byte[])构造方法得到字符串
+    }catch (IOException e){
+        e.printStackTrace();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //test.txt：abcd</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileInputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> inputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileInputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"test.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#C678DD">        byte</span><span style="color:#E45649;--shiki-dark:#E06C75">[] bytes </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#C678DD"> byte</span><span style="color:#383A42;--shiki-dark:#E06C75">[</span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">available</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#E06C75">]</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //我们可以提前准备好合适容量的byte数组来存放,开大了的话会出现乱码</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(bytes));</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //一次性读取全部内容（返回值是读取的字节数）</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> String</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(bytes));</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //通过String(byte[])构造方法得到字符串</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>控制读取数量 : <strong>注意</strong>：一次性读取同单个读取一样，当没有任何数据可读时，依然会返回-1</p>
+<p>System.out.println(inputStream.read(bytes, 1, 2)); <em>//第二个参数是从给定数组的哪个位置开始放入内容，第三个参数是读取流中的字节数</em></p>
+<p>通过<code>skip()</code>方法可以跳过指定数量的字节，返回值为实际跳过的字节：</p>
+<pre data-code="public static void main(String[] args) {
+    //test.txt：abcd
+    try(FileInputStream inputStream = new FileInputStream(&quot;test.txt&quot;)) {
+        System.out.println(inputStream.skip(n));  跳过 n 个字节
+        System.out.println((char) inputStream.read());   //跳过了一个字节
+    }catch (IOException e){
+        e.printStackTrace();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //test.txt：abcd</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileInputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> inputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileInputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"test.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">skip</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(n));</span><span style="color:#383A42;--shiki-dark:#E06C75">  跳过 n 个字节</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">((</span><span style="color:#A626A4;--shiki-dark:#C678DD">char</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#E45649;--shiki-dark:#E5C07B">inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //跳过了一个字节</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>既然有输入流，那么文件输出流也是必不可少的：</p>
+<pre data-code="public static void main(String[] args) {
+    //输出流也需要在最后调用close()方法，并且同样支持try-with-resource
+    try(FileOutputStream outputStream = new FileOutputStream(&quot;output.txt&quot;)) {
+        //注意：若此文件不存在，会直接创建这个文件！
+    }catch (IOException e){
+        e.printStackTrace();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //输出流也需要在最后调用close()方法，并且同样支持try-with-resource</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileOutputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> outputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileOutputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"output.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //注意：若此文件不存在，会直接创建这个文件！</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>输出流没有<code>read()</code>操作而是<code>write()</code>操作，使用方法同输入流一样，只不过现在的方向变为我们向文件里写入内容：</p>
+<pre data-code="public static void main(String[] args) {
+    try(FileOutputStream outputStream = new FileOutputStream(&quot;output.txt&quot;)) {
+        outputStream.write(&#39;c&#39;);   //同read一样，可以直接写入内容
+      	outputStream.write(&quot;lbwnb&quot;.getBytes());   //也可以直接写入byte[]
+      	outputStream.write(&quot;lbwnb&quot;.getBytes(), 0, 1);  //同上输入流
+      	outputStream.flush();  //建议在最后执行一次刷新操作（强制写入）来保证数据正确写入到硬盘文件中
+        //实际上在close也会执行一次 ; 
+    }catch (IOException e){
+        e.printStackTrace(); 
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileOutputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> outputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileOutputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"output.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'c'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //同read一样，可以直接写入内容</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">      	outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"lbwnb"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getBytes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //也可以直接写入byte[]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">      	outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"lbwnb"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getBytes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(), </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //同上输入流</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">      	outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">flush</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //建议在最后执行一次刷新操作（强制写入）来保证数据正确写入到硬盘文件中</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //实际上在close也会执行一次 ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>在文件尾部进行追加写入数据,我们可以调用另一个构造方法来实现：</p>
+<pre data-code="public static void main(String[] args) {
+    try(FileOutputStream outputStream = new FileOutputStream(&quot;output.txt&quot;, true)) {  //true表示开启追加模式
+        outputStream.write(&quot;lb&quot;.getBytes());   //现在只会进行追加写入，而不是直接替换原文件内容
+        outputStream.flush();
+    }catch (IOException e){
+        e.printStackTrace();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileOutputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> outputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileOutputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"output.txt"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66"> true</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//true表示开启追加模式</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"lb"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getBytes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //现在只会进行追加写入，而不是直接替换原文件内容</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">flush</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>利用输入流和输出流，就可以轻松实现文件的拷贝了：</p>
+<pre data-code="public static void main(String[] args) {
+    try(FileOutputStream outputStream = new FileOutputStream(&quot;output.txt&quot;);
+        FileInputStream inputStream = new FileInputStream(&quot;test.txt&quot;)) {   //可以写入多个
+        byte[] bytes = new byte[1024 * 1024];    //使用长度为10的byte[]做传输媒介
+        int tmp;   //存储本地读取字节数
+        while ((tmp = inputStream.read(bytes)) != -1){   //直到读取完成为止
+            outputStream.write(bytes, 0, tmp);    //写入对应长度的数据到输出流
+        }
+    }catch (IOException e){
+        e.printStackTrace();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    try</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">FileOutputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> outputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileOutputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"output.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        FileInputStream</span><span style="color:#E45649;--shiki-dark:#E06C75"> inputStream </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> FileInputStream</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"test.txt"</span><span style="color:#383A42;--shiki-dark:#E06C75">)) {   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//可以写入多个</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#C678DD">        byte</span><span style="color:#E45649;--shiki-dark:#E06C75">[] bytes </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#C678DD"> byte</span><span style="color:#383A42;--shiki-dark:#E06C75">[</span><span style="color:#986801;--shiki-dark:#D19A66">1024</span><span style="color:#383A42;--shiki-dark:#56B6C2"> *</span><span style="color:#986801;--shiki-dark:#D19A66"> 1024</span><span style="color:#383A42;--shiki-dark:#E06C75">]</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //使用长度为10的byte[]做传输媒介</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        int</span><span style="color:#E45649;--shiki-dark:#E06C75"> tmp</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //存储本地读取字节数</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        while</span><span style="color:#383A42;--shiki-dark:#E06C75"> ((tmp </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> inputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">read</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(bytes)</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#56B6C2">!=</span><span style="color:#383A42;--shiki-dark:#56B6C2"> -</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#E06C75">){   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//直到读取完成为止</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">            outputStream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">write</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(bytes, </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, tmp);</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //写入对应长度的数据到输出流</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">        }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span><span style="color:#A626A4;--shiki-dark:#C678DD">catch</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">IOException</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> e</span><span style="color:#383A42;--shiki-dark:#E06C75">){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        e</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">printStackTrace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-256233251","config":{"title":"Java I/O 入门：文件字节流的读写与关闭","tags":["JAVA","java学习路线"],"date":"2026-02-06T09:33:13.000Z","createdAt":"2026-02-06T09:33:13.000Z","updatedAt":"2026-02-07T03:09:48.000Z","contentUpdatedAt":"2026-02-07T03:03:47.000Z","firstPublishedAt":"2026-02-06T09:35:21.908Z","publishedAt":"2026-02-07T03:03:47.000Z","summary":"Java I/OI/O简而言之，就是输入输出,读取硬盘上的文件，网络文件传输，鼠标键盘输入，也可以是接受单片机发回的数据，而能够支持这些操作的设备就是I/O设备。常见的I/O设备一般是鼠标、键盘这类通过USB进行传输的外设或者是通过Sata接口或是M.2连接的硬盘。一般情况下，这些设备是由CP...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":256233251,"slug":"dig0cg72zp1c9itg","directory":["java学习路线","基础语法学习","第二十一天学习"],"status":1,"empty":false,"bodySha256":"4be09fe87d321047b75b42909bd0adcd295aba7de773f87786b2b45a29a2f492","missingImageReferences":[]}},"html":"$17","toc":[{"id":"java-io","text":"Java I/O","level":2},{"id":"文件字节流","text":"文件字节流","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-256233251","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

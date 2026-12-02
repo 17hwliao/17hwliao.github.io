@@ -1,37 +1,211 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-269622025","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T6735,<p>从1.18版本开始，Go添加了对泛型的支持，即类型参数</p>
+<h2 id="泛型函数">泛型函数</h2><p>如果我们要实现一个对int类型的求和函数</p>
+<pre data-code="func add(a, b int) int {
+  return a + b
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> add</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">b</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> a</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> b</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>但是这样写了之后，如果参数是float类型，int32类型这些，就没办法使用了</p>
+<p>难道要为每个类型都写一个这样的函数吗？</p>
+<p>显然这就不合理</p>
+<p>这个时候，泛型就上场了</p>
+<p>具体规定 T 的数据类型, 可赋值 无数种类型</p>
+<p>建议直接放 any 类型 == interface , 可以接收任何类型 ;</p>
+<pre data-code="func add[T int | float64 | int32](a, b T) T {
+  return a + b
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> add</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">T</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#383A42;--shiki-dark:#56B6C2"> |</span><span style="color:#A626A4;--shiki-dark:#C678DD"> float64</span><span style="color:#383A42;--shiki-dark:#56B6C2"> |</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int32</span><span style="color:#383A42;--shiki-dark:#ABB2BF">](</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">b</span><span style="color:#C18401;--shiki-dark:#E5C07B"> T</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#C18401;--shiki-dark:#E5C07B">T</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> a</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> b</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><pre data-code="func dunc[K int | uint, V string | int](a K, b V) {
+    println(a, b)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> dunc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">K</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#383A42;--shiki-dark:#56B6C2"> |</span><span style="color:#A626A4;--shiki-dark:#C678DD"> uint</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">V</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#56B6C2"> |</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#383A42;--shiki-dark:#ABB2BF">](</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">a</span><span style="color:#C18401;--shiki-dark:#E5C07B"> K</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">b</span><span style="color:#C18401;--shiki-dark:#E5C07B"> V</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">b</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="泛型结构体">泛型结构体</h2><p><strong>使用泛型定义一个结构体中数据</strong></p>
+<p><strong>获取到数据后</strong></p>
+<p><strong>实现调用直接传 结构体 + 类型就行</strong></p>
+<pre data-code="package main
+
+import (
+  &quot;encoding/json&quot;
+  &quot;fmt&quot;
+)
+
+type Response[T any] struct {
+  Code int    `json:&quot;code&quot;`
+  Msg  string `json:&quot;msg&quot;`
+  Data T      `json:&quot;data&quot;`
+}
+ 
+func main() {
+  type User struct {
+    Name string `json:&quot;name&quot;`
+  }
+
+  type UserInfo struct {
+    Name string `json:&quot;name&quot;`
+    Age  int    `json:&quot;age&quot;`
+  }
+
+  //user := Response{
+  //  Code: 0,
+  //  Msg:  &quot;成功&quot;,
+  //  Data: User{
+  //    Name: &quot;枫枫&quot;,
+  //  },
+  //}
+  //byteData, _ := json.Marshal(user)
+  //fmt.Println(string(byteData))
+  //userInfo := Response{
+  //  Code: 0,
+  //  Msg:  &quot;成功&quot;,
+  //  Data: UserInfo{
+  //    Name: &quot;枫枫&quot;,
+  //    Age:  24,
+  //  },
+  //}
+  //byteData, _ = json.Marshal(userInfo)
+  //fmt.Println(string(byteData))
+  获取对象传入调用类型
+  var userResponse Response[User]
+  使用 json 反序列化自动填充到 User 中
+  json.Unmarshal([]byte(`{&quot;code&quot;:0,&quot;msg&quot;:&quot;成功&quot;,&quot;data&quot;:{&quot;name&quot;:&quot;枫枫&quot;}}`), &amp;userResponse)
+  可以使用泛型实现调用子属性
+  fmt.Println(userResponse.Data.Name)
+  
+  var userInfoResponse Response[UserInfo]
+  json.Unmarshal([]byte(`{&quot;code&quot;:0,&quot;msg&quot;:&quot;成功&quot;,&quot;data&quot;:{&quot;name&quot;:&quot;枫枫&quot;,&quot;age&quot;:24}}`), &amp;userInfoResponse)
+  fmt.Println(userInfoResponse.Data.Name, userInfoResponse.Data.Age)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "encoding/json"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "fmt"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">T</span><span style="color:#C18401;--shiki-dark:#E5C07B"> any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">] </span><span style="color:#A626A4;--shiki-dark:#C678DD">struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Code</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `json:"code"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Msg</span><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"msg"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Data</span><span style="color:#C18401;--shiki-dark:#E5C07B"> T</span><span style="color:#50A14F;--shiki-dark:#98C379">      `json:"data"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"name"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfo</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `json:"age"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //user := Response{</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  Code: 0,</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  Msg:  "成功",</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  Data: User{</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //    Name: "枫枫",</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  },</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //byteData, _ := json.Marshal(user)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //fmt.Println(string(byteData))</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //userInfo := Response{</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  Code: 0,</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  Msg:  "成功",</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  Data: UserInfo{</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //    Name: "枫枫",</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //    Age:  24,</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //  },</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //byteData, _ = json.Marshal(userInfo)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //fmt.Println(string(byteData))</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  获取对象传入调用类型</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> userResponse</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#C18401;--shiki-dark:#E5C07B">User</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  使用</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#E45649;--shiki-dark:#E06C75"> 反序列化自动填充到</span><span style="color:#E45649;--shiki-dark:#E06C75"> User</span><span style="color:#E45649;--shiki-dark:#E06C75"> 中</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Unmarshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">`{"code":0,"msg":"成功","data":{"name":"枫枫"}}`</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">userResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  可以使用泛型实现调用子属性</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">userResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> userInfoResponse</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Unmarshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">`{"code":0,"msg":"成功","data":{"name":"枫枫","age":24}}`</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">userInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">userInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">userInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Age</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="泛型切片">泛型切片</h2><pre data-code="package main
+
+type MySlice[T any] []T
+
+func main() {
+  var mySlice MySlice[string]
+  mySlice = append(mySlice, &quot;枫枫&quot;)
+
+  var intSlice MySlice[int]
+  intSlice = append(intSlice, 2)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> MySlice</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">T</span><span style="color:#C18401;--shiki-dark:#E5C07B"> any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">] []</span><span style="color:#C18401;--shiki-dark:#E5C07B">T</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> mySlice</span><span style="color:#C18401;--shiki-dark:#E5C07B"> MySlice</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  mySlice</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> append</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">mySlice</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> intSlice</span><span style="color:#C18401;--shiki-dark:#E5C07B"> MySlice</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  intSlice</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> append</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">intSlice</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="泛型map">泛型map</h2><p>Go复制代码</p>
+<p><strong>创建泛型的 map 的时候 : 创建出的 map 的 键 类型只能使用 基本数据类型 ;</strong></p>
+<pre data-code="package main
+
+import &quot;fmt&quot;
+
+type MyMap[K string | int, V any] map[K]V
+
+func main() {
+  var myMap = make(MyMap[string, string])
+  myMap[&quot;name&quot;] = &quot;枫枫&quot;
+  fmt.Println(myMap)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> "fmt"</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> MyMap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">K</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#56B6C2"> |</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">V</span><span style="color:#C18401;--shiki-dark:#E5C07B"> any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">] </span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#C18401;--shiki-dark:#E5C07B">K</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">V</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> myMap</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> make</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">MyMap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">])</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  myMap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"name"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">] </span><span style="color:#383A42;--shiki-dark:#E5C07B">=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "枫枫"</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">myMap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-269622025","config":{"title":"Go 泛型：类型参数与约束","tags":["Goland"],"date":"2026-05-13T08:13:37.000Z","createdAt":"2026-05-13T08:13:37.000Z","updatedAt":"2026-05-13T11:30:20.000Z","contentUpdatedAt":"2026-05-13T09:49:36.000Z","firstPublishedAt":"2026-05-13T08:13:46.237Z","publishedAt":"2026-05-13T09:49:36.000Z","summary":"从1.18版本开始，Go添加了对泛型的支持，即类型参数泛型函数如果我们要实现一个对int类型的求和函数Go复制代码func add(a, b int) int { return a + b }","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":269622025,"slug":"eisq0sa5l0lg2a9b","directory":["Goland","Goland 语言入门","泛型"],"status":1,"empty":false,"bodySha256":"63de33b71932a67565158f912a5528e43575e0f067cfea9c2b9d010f6c21c1e2","missingImageReferences":[]}},"html":"$17","toc":[{"id":"泛型函数","text":"泛型函数","level":2},{"id":"泛型结构体","text":"泛型结构体","level":2},{"id":"泛型切片","text":"泛型切片","level":2},{"id":"泛型map","text":"泛型map","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-269622025","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

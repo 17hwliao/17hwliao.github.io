@@ -1,37 +1,149 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-280042163","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T4adf,<h3 id="核心特性">核心特性</h3><ul>
+<li>组件化设计：提供 ChatModel、Embedding、Retriever、Tool 等丰富的原子组件</li>
+<li>灵活编排：支持 Chain（链式）和 Graph（图式）两种编排方式</li>
+<li>生态集成：支持 OpenAI、ARK、Ollama、Qwen 等多种大模型</li>
+<li>高性能：基于 Go 语言，天然支持高并发场景</li>
+<li>易扩展：清晰的接口设计，方便自定义组件</li>
+</ul>
+<p>Eino 架构 :</p>
+<pre data-code="AI Application Layer
+(React Agent, RAG, Multi-Agent)
+
+Orchestration Layer
+(Chain, Graph, Workflow)
+
+Component Layer
+(ChatModel, Tool, Retriever, etc.)
+
+Integration Layer
+(OpenAI, ARK, Milvus, Redis, etc.)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>AI Application Layer</span></span>
+<span class="line"><span>(React Agent, RAG, Multi-Agent)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Orchestration Layer</span></span>
+<span class="line"><span>(Chain, Graph, Workflow)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Component Layer</span></span>
+<span class="line"><span>(ChatModel, Tool, Retriever, etc.)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Integration Layer</span></span>
+<span class="line"><span>(OpenAI, ARK, Milvus, Redis, etc.)</span></span></code></pre><h3 id="环境搭建">环境搭建</h3><h4 id="前制要求">前制要求</h4><p>Go , Git , API key</p>
+<h4 id="安装-eino">安装 Eino</h4><pre data-code="- 创建项目目录
+mkdir eino-tutorial
+cd eino-tutorial
+- 初始化 Go 模板
+go mod init eino-tutorial
+-安装 Eino 核心库
+go get github.com/cloudwego/eino
+- 安装 Eino 扩展组件库
+go get github.com/cloudwego/eino-ext" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">-</span><span style="color:#50A14F;--shiki-dark:#98C379"> 创建项目目录</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">mkdir</span><span style="color:#50A14F;--shiki-dark:#98C379"> eino-tutorial</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">cd</span><span style="color:#50A14F;--shiki-dark:#98C379"> eino-tutorial</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">-</span><span style="color:#50A14F;--shiki-dark:#98C379"> 初始化</span><span style="color:#50A14F;--shiki-dark:#98C379"> Go</span><span style="color:#50A14F;--shiki-dark:#98C379"> 模板</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> mod</span><span style="color:#50A14F;--shiki-dark:#98C379"> init</span><span style="color:#50A14F;--shiki-dark:#98C379"> eino-tutorial</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">-安装</span><span style="color:#50A14F;--shiki-dark:#98C379"> Eino</span><span style="color:#50A14F;--shiki-dark:#98C379"> 核心库</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/cloudwego/eino</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">-</span><span style="color:#50A14F;--shiki-dark:#98C379"> 安装</span><span style="color:#50A14F;--shiki-dark:#98C379"> Eino</span><span style="color:#50A14F;--shiki-dark:#98C379"> 扩展组件库</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/cloudwego/eino-ext</span></span></code></pre><h4 id="hello-eino">Hello Eino</h4><pre data-code="func main() {
+	ctx := context.Background()
+	apiKey := &quot;sk-mimi&quot;
+  //创建对话模型对象 Apikey , Model , BaseURL 
+	ChatModel, err := deepseek.NewChatModel(ctx, &amp;deepseek.ChatModelConfig{
+		APIKey:  apiKey,
+		Model:   &quot;deepseek-chat&quot;,
+		BaseURL: &quot;https://api.deepseek.com&quot;,
+	})
+	if err != nil {
+		log.Fatalf(&quot;创建Model失败 : %v&quot;, err)
+	}
+  //使用schema.Message 拼凑 System 和 User的 message ; 
+	messages := []*schema.Message{
+		schema.SystemMessage(&quot;简短回复中文回答的小Ai助手&quot;),
+		schema.UserMessage(&quot;你好,简介一下Eino框架&quot;),
+	}
+	//使用 Generate产出回答; 
+  response, err := ChatModel.Generate(ctx, messages)
+	if err != nil {
+		log.Fatalf(&quot;消息未成功转发 : %v&quot;, err)
+	}
+
+	fmt.Printf(&quot;AI响应 : %s&quot;, response.Content)
+//最后只用 response.ResponseMeta 中的信息查看本次请求实现后携带的模型终端的信息
+	if response.ResponseMeta != nil &amp;&amp; response.ResponseMeta.Usage != nil {
+		fmt.Printf(&quot;\nToken 使用统计 : \n&quot;)
+		fmt.Printf(&quot;输入token : %d\n&quot;, response.ResponseMeta.Usage.PromptTokens)
+		fmt.Printf(&quot;输出token : %d\n&quot;, response.ResponseMeta.Usage.CompletionTokensDetails)
+		fmt.Printf(&quot;总计token : %d\n&quot;, response.ResponseMeta.Usage.TotalTokens)
+	}
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	ctx</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Background</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	apiKey</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "sk-mimi"</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //创建对话模型对象 Apikey , Model , BaseURL </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	ChatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> deepseek</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewChatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">deepseek</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ChatModelConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		APIKey</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span><span style="color:#E45649;--shiki-dark:#E06C75">apiKey</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#50A14F;--shiki-dark:#98C379">"deepseek-chat"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		BaseURL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"https://api.deepseek.com"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatalf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"创建Model失败 : </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //使用schema.Message 拼凑 System 和 User的 message ; </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	messages</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Message</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">SystemMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"简短回复中文回答的小Ai助手"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"你好,简介一下Eino框架"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">	//使用 Generate产出回答; </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> ChatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Generate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">messages</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatalf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"消息未成功转发 : </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"AI响应 : </span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Content</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//最后只用 response.ResponseMeta 中的信息查看本次请求实现后携带的模型终端的信息</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	if</span><span style="color:#E45649;--shiki-dark:#E06C75"> response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ResponseMeta</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#56B6C2"> &#x26;&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75"> response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ResponseMeta</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Usage</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">Token 使用统计 : </span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"输入token : </span><span style="color:#986801;--shiki-dark:#D19A66">%d</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ResponseMeta</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Usage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">PromptTokens</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"输出token : </span><span style="color:#986801;--shiki-dark:#D19A66">%d</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ResponseMeta</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Usage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">CompletionTokensDetails</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"总计token : </span><span style="color:#986801;--shiki-dark:#D19A66">%d</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ResponseMeta</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Usage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">TotalTokens</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-280042163","config":{"title":"Eino 入门：组件与环境搭建","tags":["Goland","GO-Agent"],"date":"2026-08-03T12:25:39.000Z","createdAt":"2026-08-03T12:25:39.000Z","updatedAt":"2026-08-03T13:18:19.000Z","contentUpdatedAt":"2026-08-03T13:18:19.000Z","firstPublishedAt":"2026-08-03T12:43:51.887Z","publishedAt":"2026-08-03T13:18:19.000Z","summary":"核心特性组件化设计：提供 ChatModel、Embedding、Retriever、Tool 等丰富的原子组件 灵活编排：支持 Chain（链式）和 Graph（图式）两种编排方式 生态集成：支持 OpenAI、ARK、Ollama、Qwen 等多种大模型 高性能：基于 Go 语言，天然支持...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":280042163,"slug":"uam9c3nm8hxb9w76","directory":["GO-Agent","简介和环境搭建"],"status":1,"empty":false,"bodySha256":"aa4c7bbbcecdd2a86186010211121090bef35bf3cc548c6f53881df6d7974ae7","missingImageReferences":[]}},"html":"$17","toc":[{"id":"核心特性","text":"核心特性","level":3},{"id":"环境搭建","text":"环境搭建","level":3},{"id":"前制要求","text":"前制要求","level":4},{"id":"安装-eino","text":"安装 Eino","level":4},{"id":"hello-eino","text":"Hello Eino","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-280042163","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

@@ -1,37 +1,528 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-274697655","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T12562,<p>很多情况下，我们有存json的需求</p>
+<p>那么就需要使用到gorm中的自定义数据类型了</p>
+<p>自定义的数据类型必须实现 Scanner 和 Valuer 接口</p>
+<p>简单说就是，在入库的时候转换一下，变成普通字符串进行存储，查询的时候，映射为结构体</p>
+<h2 id="json自定义数据类型">JSON自定义数据类型</h2><p>json数据用的比较多</p>
+<pre data-code="依赖接口：sql.Scanner
+go
+运行
+type Scanner interface {
+    Scan(src interface{}) error
+}
+只要实现这个唯一方法，该结构体就可以直接映射数据库 JSONB 字段，gorm/sqlx 自动调用 Scan 完成自动解析。" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">依赖接口</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">sql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Scanner</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Scanner</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">src</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">只要实现这个唯一方法</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">该结构体就可以直接映射数据库</span><span style="color:#E45649;--shiki-dark:#E06C75"> JSONB</span><span style="color:#E45649;--shiki-dark:#E06C75"> 字段</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">gorm</span><span style="color:#383A42;--shiki-dark:#C678DD">/</span><span style="color:#E45649;--shiki-dark:#E06C75">sqlx</span><span style="color:#E45649;--shiki-dark:#E06C75"> 自动调用</span><span style="color:#E45649;--shiki-dark:#E06C75"> Scan</span><span style="color:#E45649;--shiki-dark:#E06C75"> 完成自动解析</span><span style="color:#383A42;--shiki-dark:#ABB2BF">。</span></span></code></pre><p>实现 <code>sql.Scanner</code> <strong>接口</strong> 作用：<strong>数据库查询读到 JSONB 字段时，自动把数据库二进制 JSON 数据，解析赋值到</strong> <code>Info</code> <strong>结构体</strong></p>
+<pre data-code="json.Unmarshal() 核心反序列化
+go
+运行
+err := json.Unmarshal(bytes, &amp;result)
+● 包：encoding/json
+● 作用：把 JSON 字节数组 []byte 反序列化为 Go 结构体
+● 参数： 
+  a. 第一个参数：JSON 原始字节
+  b. 第二个参数：结构体指针，接收解析后数据
+● 对应：json.Marshal 是结构体转 JSON 字节，这里是反向解析" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Unmarshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#E45649;--shiki-dark:#E06C75">核心反序列化</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Unmarshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">bytes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">包</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">encoding</span><span style="color:#383A42;--shiki-dark:#C678DD">/</span><span style="color:#E45649;--shiki-dark:#E06C75">json</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">作用</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">把</span><span style="color:#E45649;--shiki-dark:#E06C75"> JSON</span><span style="color:#E45649;--shiki-dark:#E06C75"> 字节数组</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#E45649;--shiki-dark:#E06C75"> 反序列化为</span><span style="color:#E45649;--shiki-dark:#E06C75"> Go</span><span style="color:#E45649;--shiki-dark:#E06C75"> 结构体</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">参数</span><span style="color:#383A42;--shiki-dark:#ABB2BF">： </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">. </span><span style="color:#E45649;--shiki-dark:#E06C75">第一个参数</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">JSON</span><span style="color:#E45649;--shiki-dark:#E06C75"> 原始字节</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  b</span><span style="color:#383A42;--shiki-dark:#ABB2BF">. </span><span style="color:#E45649;--shiki-dark:#E06C75">第二个参数</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">结构体指针</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">接收解析后数据</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">对应</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Marshal</span><span style="color:#E45649;--shiki-dark:#E06C75"> 是结构体转</span><span style="color:#E45649;--shiki-dark:#E06C75"> JSON</span><span style="color:#E45649;--shiki-dark:#E06C75"> 字节</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">这里是反向解析</span></span></code></pre><pre data-code="type Info struct {
+  Like []string `json:&quot;like&quot;`
+  Addr string   `json:&quot;addr&quot;`
+  Age  int      `json:&quot;age&quot;`
+}
+
+// Scan 实现 sql.Scanner 接口，Scan 将 value 扫描至 Jsonb
+func (j *Info) Scan(value interface{}) error {
+  bytes, ok := value.([]byte)    //断言(json.Marshal返回值为byte)
+  if !ok {
+    return errors.New(fmt.Sprint(&quot;Failed to unmarshal JSONB value:&quot;, value))
+  }
+
+  result := Info{}
+  err := json.Unmarshal(bytes, &amp;result)
+  *j = result
+  return err
+}
+
+// Value 实现 driver.Valuer 接口，Value 返回 json value   
+下面的方法如果修改为指针方法会直接报运行时红错
+func (j Info) Value() (driver.Value, error) {
+  return json.Marshal(j)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Info</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Like</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"like"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Addr</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379">   `json:"addr"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span><span style="color:#50A14F;--shiki-dark:#98C379">      `json:"age"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// Scan 实现 sql.Scanner 接口，Scan 将 value 扫描至 Jsonb</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">j </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">value</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  bytes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">ok</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.([]</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)    </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//断言(json.Marshal返回值为byte)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !</span><span style="color:#E45649;--shiki-dark:#E06C75">ok</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Sprint</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"Failed to unmarshal JSONB value:"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  result</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Unmarshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">bytes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">  *</span><span style="color:#E45649;--shiki-dark:#E06C75">j</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> result</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// Value 实现 driver.Valuer 接口，Value 返回 json value   </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">下面的方法如果修改为指针方法会直接报运行时红错</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">j </span><span style="color:#C18401;--shiki-dark:#E5C07B">Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() (</span><span style="color:#C18401;--shiki-dark:#E5C07B">driver</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">j</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>注意：这里千万不要自作聪明，去改指针方法或者接受者方法，Scan是指针方法，Value是接受者方法</p>
+<p>插入数据</p>
+<pre data-code="type User struct {
+  ID   int64
+  Name string `gorm:&quot;size:32&quot;`
+  Info Info   `gorm:&quot;type:longtext&quot; json:&quot;info&quot;`
+}
+DB.Create(&amp;User{
+  Name: &quot;枫枫&quot;,
+  Info: Info{
+    Age:  21,
+    Addr: &quot;湖南长沙&quot;,
+    Like: []string{&quot;唱&quot;, &quot;跳&quot;, &quot;rap&quot;},
+  },
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">   int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Info</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Info</span><span style="color:#50A14F;--shiki-dark:#98C379">   `gorm:"type:longtext" json:"info"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">User</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#C18401;--shiki-dark:#E5C07B">Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Age</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span><span style="color:#986801;--shiki-dark:#D19A66">21</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Addr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"湖南长沙"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Like</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#50A14F;--shiki-dark:#98C379">"唱"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"跳"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"rap"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><p>查询数据</p>
+<pre data-code="var user User
+DB.Take(&amp;user, 1)
+fmt.Println(user.Name, user.Info.Like)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Like</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h2 id="序列化">序列化</h2><p>如果只是存储json数据，完全可以使用gorm的序列化，自带json</p>
+<pre data-code="type User struct {
+  ID   int64
+  Name string `gorm:&quot;size:32&quot;`
+  Info Info   `gorm:&quot;type:longtext;serializer:json&quot; json:&quot;info&quot;`
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">   int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Info</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Info</span><span style="color:#50A14F;--shiki-dark:#98C379">   `gorm:"type:longtext;serializer:json" json:"info"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>当然也可以自定义序列化器，参考如下：</p>
+<p><a href="https://gorm.io/zh_CN/docs/serializer.html">https://gorm.io/zh_CN/docs/serializer.html</a></p>
+<p>拓展 :</p>
+<pre data-code="业务常用场景汇总
+表格
+序列化类型	存储形式	使用场景
+时间格式化	日期字符串	报表、前台展示时间
+逗号分割数组	varchar	多选标签、爱好、权限 ID
+枚举文案	tinyint	状态、性别、类型
+加密字段	text	隐私信息、账号密钥
+时间戳	bigint	高并发排序、时间筛选
+经纬度	字符串	地址定位、同城筛选
+进制转换	十六进制串	流水号、唯一编码" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>业务常用场景汇总</span></span>
+<span class="line"><span>表格</span></span>
+<span class="line"><span>序列化类型	存储形式	使用场景</span></span>
+<span class="line"><span>时间格式化	日期字符串	报表、前台展示时间</span></span>
+<span class="line"><span>逗号分割数组	varchar	多选标签、爱好、权限 ID</span></span>
+<span class="line"><span>枚举文案	tinyint	状态、性别、类型</span></span>
+<span class="line"><span>加密字段	text	隐私信息、账号密钥</span></span>
+<span class="line"><span>时间戳	bigint	高并发排序、时间筛选</span></span>
+<span class="line"><span>经纬度	字符串	地址定位、同城筛选</span></span>
+<span class="line"><span>进制转换	十六进制串	流水号、唯一编码</span></span></code></pre><pre data-code="GORM 自定义序列化器（Serializer）完整实现
+GORM 序列化基于 gorm.io/datatypes + 实现 serializer.Serializer 接口，自定义类型序列化分两步：定义类型 + 实现序列化接口
+一、核心接口
+go
+运行
+// serializer 必须实现的接口
+type Serializer interface {
+    Scan(dst interface{}) error    // 从数据库读取反序列化
+    Value() (driver.Value, error)  // 存入数据库序列化
+}
+二、实战：自定义序列化类型示例
+1. 定义自定义结构体类型
+go
+运行
+package main
+
+import (
+    &quot;database/sql/driver&quot;
+    &quot;encoding/json&quot;
+    &quot;errors&quot;
+    &quot;gorm.io/gorm/schema&quot;
+)
+
+// 自定义用户拓展信息类型
+type UserExtInfo struct {
+    Nickname string `json:&quot;nickname&quot;`
+    Age      int    `json:&quot;age&quot;`
+    Sex      string `json:&quot;sex&quot;`
+}
+2. 实现序列化 Value () 方法（存库）
+go
+运行
+// 序列化为 json 字符串存入数据库
+func (u UserExtInfo) Value() (driver.Value, error) {
+    return json.Marshal(u)
+}
+3. 实现反序列化 Scan () 方法（读库）
+go
+运行
+// 从数据库 json 字符串解析为结构体
+func (u *UserExtInfo) Scan(val interface{}) error {
+    data, ok := val.([]byte)
+    if !ok {
+        return errors.New(&quot;类型断言失败，非字节数组&quot;)
+    }
+    return json.Unmarshal(data, u)
+}
+三、注册为 GORM 全局序列化器
+go
+运行
+func init() {
+    // 注册自定义类型为 GORM 序列化器
+    schema.RegisterSerializer(UserExtInfo{}, &amp;UserExtInfo{})
+}
+四、在模型中直接使用
+go
+运行
+type User struct {
+    gorm.Model
+    Name     string
+    UserInfo UserExtInfo // 直接使用自定义序列化类型
+}
+五、使用效果
+创建保存：自动序列化为 JSON 字符串存数据库
+go
+运行
+db.Create(&amp;User{
+    Name: &quot;张三&quot;,
+    UserInfo: UserExtInfo{
+        Nickname: &quot;小帅&quot;,
+        Age: 20,
+        Sex: &quot;男&quot;,
+    },
+})
+查询读取：自动反序列化为结构体
+go
+运行
+var u User
+db.First(&amp;u, 1)
+// u.UserInfo 直接读取结构体字段
+六、进阶：自定义时间 / 加密 / 特殊格式序列化
+示例：自定义加密字符串序列化
+go
+运行
+type SecretStr string
+
+func (s SecretStr) Value() (driver.Value, error) {
+    // 自定义加密逻辑
+    return &quot;加密:&quot;+string(s), nil
+}
+
+func (s *SecretStr) Scan(val interface{}) error {
+    str, _ := val.(string)
+    // 自定义解密逻辑
+    *s = SecretStr(str[3:])
+    return nil
+}
+
+func init(){
+    schema.RegisterSerializer(SecretStr(&quot;&quot;), new(SecretStr))
+}
+七、关键注意点
+Scan 必须是指针接收者，否则无法赋值
+schema.RegisterSerializer 全局只注册一次，放 init()
+数据库字段类型建议设为 text / varchar / json
+支持嵌套结构体、切片、Map 自定义序列化" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">GORM</span><span style="color:#E45649;--shiki-dark:#E06C75"> 自定义序列化器</span><span style="color:#383A42;--shiki-dark:#ABB2BF">（</span><span style="color:#E45649;--shiki-dark:#E06C75">Serializer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">）</span><span style="color:#E45649;--shiki-dark:#E06C75">完整实现</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">GORM</span><span style="color:#E45649;--shiki-dark:#E06C75"> 序列化基于</span><span style="color:#E45649;--shiki-dark:#E06C75"> gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">io</span><span style="color:#383A42;--shiki-dark:#C678DD">/</span><span style="color:#E45649;--shiki-dark:#E06C75">datatypes</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> 实现</span><span style="color:#E45649;--shiki-dark:#E06C75"> serializer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Serializer</span><span style="color:#E45649;--shiki-dark:#E06C75"> 接口</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">自定义类型序列化分两步</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">定义类型</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> 实现序列化接口</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">一</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">核心接口</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// serializer 必须实现的接口</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Serializer</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">dst</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // 从数据库读取反序列化</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() (</span><span style="color:#C18401;--shiki-dark:#E5C07B">driver</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 存入数据库序列化</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">二</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">实战</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">自定义序列化类型示例</span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">1.</span><span style="color:#E45649;--shiki-dark:#E06C75"> 定义自定义结构体类型</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">    "database/sql/driver"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">    "encoding/json"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">    "errors"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">    "gorm.io/gorm/schema"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 自定义用户拓展信息类型</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserExtInfo</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Nickname</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"nickname"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">      int</span><span style="color:#50A14F;--shiki-dark:#98C379">    `json:"age"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Sex</span><span style="color:#A626A4;--shiki-dark:#C678DD">      string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"sex"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">2.</span><span style="color:#E45649;--shiki-dark:#E06C75"> 实现序列化</span><span style="color:#E45649;--shiki-dark:#E06C75"> Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () </span><span style="color:#E45649;--shiki-dark:#E06C75">方法</span><span style="color:#383A42;--shiki-dark:#ABB2BF">（</span><span style="color:#E45649;--shiki-dark:#E06C75">存库</span><span style="color:#383A42;--shiki-dark:#ABB2BF">）</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 序列化为 json 字符串存入数据库</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">u </span><span style="color:#C18401;--shiki-dark:#E5C07B">UserExtInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() (</span><span style="color:#C18401;--shiki-dark:#E5C07B">driver</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">u</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">3.</span><span style="color:#E45649;--shiki-dark:#E06C75"> 实现反序列化</span><span style="color:#E45649;--shiki-dark:#E06C75"> Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () </span><span style="color:#E45649;--shiki-dark:#E06C75">方法</span><span style="color:#383A42;--shiki-dark:#ABB2BF">（</span><span style="color:#E45649;--shiki-dark:#E06C75">读库</span><span style="color:#383A42;--shiki-dark:#ABB2BF">）</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 从数据库 json 字符串解析为结构体</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">u </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserExtInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">val</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">ok</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> val</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.([]</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !</span><span style="color:#E45649;--shiki-dark:#E06C75">ok</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E06C75"> errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"类型断言失败，非字节数组"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Unmarshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">u</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">三</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">注册为</span><span style="color:#E45649;--shiki-dark:#E06C75"> GORM</span><span style="color:#E45649;--shiki-dark:#E06C75"> 全局序列化器</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> init</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // 注册自定义类型为 GORM 序列化器</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">RegisterSerializer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserExtInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserExtInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{})</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">四</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">在模型中直接使用</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Model</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">     string</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserInfo</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserExtInfo</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> // 直接使用自定义序列化类型</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">五</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">使用效果</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">创建保存</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">自动序列化为</span><span style="color:#E45649;--shiki-dark:#E06C75"> JSON</span><span style="color:#E45649;--shiki-dark:#E06C75"> 字符串存数据库</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">User</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"张三"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#C18401;--shiki-dark:#E5C07B">UserExtInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Nickname</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"小帅"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Age</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">20</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Sex</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"男"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">查询读取</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">自动反序列化为结构体</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> u</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">First</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">u</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// u.UserInfo 直接读取结构体字段</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">六</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">进阶</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">自定义时间</span><span style="color:#383A42;--shiki-dark:#C678DD"> /</span><span style="color:#E45649;--shiki-dark:#E06C75"> 加密</span><span style="color:#383A42;--shiki-dark:#C678DD"> /</span><span style="color:#E45649;--shiki-dark:#E06C75"> 特殊格式序列化</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">示例</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">自定义加密字符串序列化</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> SecretStr</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">s </span><span style="color:#C18401;--shiki-dark:#E5C07B">SecretStr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() (</span><span style="color:#C18401;--shiki-dark:#E5C07B">driver</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // 自定义加密逻辑</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#50A14F;--shiki-dark:#98C379"> "加密:"</span><span style="color:#383A42;--shiki-dark:#C678DD">+</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">s </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">SecretStr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">val</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    str</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> val</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // 自定义解密逻辑</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">    *</span><span style="color:#E45649;--shiki-dark:#E06C75">s</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> SecretStr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">str</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:])</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> init</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">RegisterSerializer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">SecretStr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">""</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#4078F2;--shiki-dark:#61AFEF">new</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">SecretStr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">七</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">关键注意点</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Scan</span><span style="color:#E45649;--shiki-dark:#E06C75"> 必须是指针接收者</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">否则无法赋值</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">RegisterSerializer</span><span style="color:#E45649;--shiki-dark:#E06C75"> 全局只注册一次</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">放</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> init</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">数据库字段类型建议设为</span><span style="color:#E45649;--shiki-dark:#E06C75"> text</span><span style="color:#383A42;--shiki-dark:#C678DD"> /</span><span style="color:#E45649;--shiki-dark:#E06C75"> varchar</span><span style="color:#383A42;--shiki-dark:#C678DD"> /</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">支持嵌套结构体</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">切片</span><span style="color:#383A42;--shiki-dark:#ABB2BF">、</span><span style="color:#E45649;--shiki-dark:#E06C75">Map</span><span style="color:#E45649;--shiki-dark:#E06C75"> 自定义序列化</span></span></code></pre><h2 id="日志">日志</h2><pre data-code="package Models
+
+type Level int8
+
+//使用这种方法定义等级 可以有效防止魔法值  
+const{
+	InfoLevel Level = 1
+	WaringLevel Level = 2
+	ErrorLevel Level = 3
+}
+
+type LogModel struct {
+	ID uint `json:&quot;id&quot;`
+	Title string `gorm:&quot;size:32&quot;`
+	Level Level `json:&quot;level&quot;`
+}
+
+/enter.go
+func Loglist() {
+	Global.DB.Create(&amp;Models.LogModel{
+		Title: &quot;用户登陆&quot;,
+		Level: Models.InfoLevel,
+	})
+
+	var log Models.LogModel
+	Global.DB.Take(&amp;log)
+	byteData, _ := json.Marshal(log)
+	fmt.Println(string(byteData))
+}
+" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Models</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Level</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int8</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//使用这种方法定义等级 可以有效防止魔法值  </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	InfoLevel</span><span style="color:#E45649;--shiki-dark:#E06C75"> Level</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	WaringLevel</span><span style="color:#E45649;--shiki-dark:#E06C75"> Level</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	ErrorLevel</span><span style="color:#E45649;--shiki-dark:#E06C75"> Level</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 3</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> LogModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	ID</span><span style="color:#A626A4;--shiki-dark:#C678DD"> uint</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"id"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	Title</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	Level</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Level</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"level"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">/</span><span style="color:#E45649;--shiki-dark:#E06C75">enter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Loglist</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	Global</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">LogModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"用户登陆"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		Level</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">Models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">InfoLevel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	})</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	var</span><span style="color:#E45649;--shiki-dark:#E06C75"> log</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">LogModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	Global</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	byteData</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">byteData</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span></code></pre><h2 id="枚举类型">枚举类型</h2><p>有些情况下，在数据库里面需要存储一些标识状态的内容</p>
+<p>比如描述日志的等级，通常有固定的那么几个值，例如info、warning、error</p>
+<p>如果直接存储字符串，很明显是浪费空间</p>
+<p>所以可以使用自定义类型</p>
+<p>下面的方法中的status 可以直接替换为 Level 使用到log日志的枚举方法中 ;</p>
+<pre data-code="type Status int8
+
+const (
+  Running Status = 1
+  Warning Status = 2
+)
+
+func (s Status) MarshalJSON() (data []byte, err error) {
+  var str string
+  switch s {
+  case Running:
+    str = &quot;运行中&quot;
+  case Warning:
+    str = &quot;警告&quot;
+  }
+  return json.Marshal(str)
+}
+
+type User struct {
+  ID     int64
+  Name   string `gorm:&quot;size:32&quot;`
+  Status Status `json:&quot;status&quot;`
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Status</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int8</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">  Running</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Status</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">  Warning</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Status</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">s </span><span style="color:#C18401;--shiki-dark:#E5C07B">Status</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">MarshalJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">data</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">err</span><span style="color:#A626A4;--shiki-dark:#C678DD"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> str</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  switch</span><span style="color:#E45649;--shiki-dark:#E06C75"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  case</span><span style="color:#E45649;--shiki-dark:#E06C75"> Running</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    str</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "运行中"</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  case</span><span style="color:#E45649;--shiki-dark:#E06C75"> Warning</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    str</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "警告"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">str</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">     int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">   string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Status</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Status</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"status"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>因为返回前端的时候，肯定会走json序列化，所以返回给前端的时候就是对应的中文</p>
+<p>不过也可以再优化一下，只返回中文又太少了，还需要把它本身的数字也给返回出来，怎么做呢</p>
+<pre data-code="func (s Status) MarshalJSON() (data []byte, err error) {
+  var str string
+  switch s {
+  case Running:
+    str = &quot;运行中&quot; 
+  case Warning:
+    str = &quot;警告&quot;
+  }
+  return json.Marshal(map[string]any{
+    &quot;status&quot;:      int8(s),  //实现返回对应状态的数字
+    &quot;statusTitle&quot;: str,
+  })
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">s </span><span style="color:#C18401;--shiki-dark:#E5C07B">Status</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">MarshalJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">data</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#A626A4;--shiki-dark:#C678DD">byte</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">err</span><span style="color:#A626A4;--shiki-dark:#C678DD"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> str</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  switch</span><span style="color:#E45649;--shiki-dark:#E06C75"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  case</span><span style="color:#E45649;--shiki-dark:#E06C75"> Running</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    str</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "运行中"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  case</span><span style="color:#E45649;--shiki-dark:#E06C75"> Warning</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    str</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "警告"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">    "status"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:      </span><span style="color:#A626A4;--shiki-dark:#C678DD">int8</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//实现返回对应状态的数字</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">    "statusTitle"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">str</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-274697655","config":{"title":"GORM：JSON 与自定义类型","tags":["Goland","GORM"],"date":"2026-06-22T00:42:58.000Z","createdAt":"2026-06-22T00:42:58.000Z","updatedAt":"2026-06-22T03:43:46.000Z","contentUpdatedAt":"2026-06-22T03:43:45.000Z","firstPublishedAt":"2026-06-22T00:43:10.505Z","publishedAt":"2026-06-22T03:43:45.000Z","summary":"很多情况下，我们有存json的需求那么就需要使用到gorm中的自定义数据类型了自定义的数据类型必须实现 Scanner 和 Valuer 接口简单说就是，在入库的时候转换一下，变成普通字符串进行存储，查询的时候，映射为结构体JSON自定义数据类型json数据用的比较多","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":274697655,"slug":"vtb094qdg1c78aqx","directory":["GORM","自定义数据类型"],"status":1,"empty":false,"bodySha256":"a44fc296505318ad99950cf2e633bdbcfc7762b4834c888d14819308084c7ed9","missingImageReferences":[]}},"html":"$17","toc":[{"id":"json自定义数据类型","text":"JSON自定义数据类型","level":2},{"id":"序列化","text":"序列化","level":2},{"id":"日志","text":"日志","level":2},{"id":"枚举类型","text":"枚举类型","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-274697655","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

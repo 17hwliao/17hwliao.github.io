@@ -1,37 +1,124 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-250830361","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T4f19,<p>新版本的时间类 :</p>
+<p><img src="/blogs/_assets/lakebook/205d68953890a94b6f455db3.png" alt=""></p>
+<pre data-code="LocalDate date = LocalDate.now();
+LocalDate date1 = LocalDate.of(2023,12 , 21) ;
+LocalDate date2 = LocalDate.ofYearDay(2025,365) ;   //查讯年的第几天" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>LocalDate date = LocalDate.now();</span></span>
+<span class="line"><span>LocalDate date1 = LocalDate.of(2023,12 , 21) ;</span></span>
+<span class="line"><span>LocalDate date2 = LocalDate.ofYearDay(2025,365) ;   //查讯年的第几天</span></span></code></pre><pre data-code="System.out.println(date.getDayOfWeek());   //一周的第几天
+System.out.println(date.getMonth());			//获取月份
+System.out.println(date.getMonthValue());    //获取月份数字
+System.out.println(date.getDayOfMonth());			//获取月的第几天
+System.out.println(date.getDayOfYear());			//年的第几天
+System.out.println(date.getYear());						//获取年份
+date = date.plusDays / Months / Years(1) ;  //实现在原本日期基础上++ ; 
+sout(date.withYear(2026)) ;   //在date基础上直接修改年份 " data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getDayOfWeek</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //一周的第几天</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getMonth</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">			//获取月份</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getMonthValue</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //获取月份数字</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getDayOfMonth</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">			//获取月的第几天</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getDayOfYear</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">			//年的第几天</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getYear</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">						//获取年份</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">date </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">plusDays</span><span style="color:#383A42;--shiki-dark:#56B6C2"> /</span><span style="color:#383A42;--shiki-dark:#E06C75"> Months </span><span style="color:#383A42;--shiki-dark:#56B6C2">/</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Years</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //实现在原本日期基础上++ ; </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sout</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">withYear</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">2026</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //在date基础上直接修改年份 </span></span></code></pre><pre data-code="LocalDate today1 = LocalDate.MAX;
+LocalDate today2 = LocalDate.MIN;
+LocalTime today2 = LocalTime.MAX;
+LocalTime today2 = LocalTime.MIN;
+LocalTime today3 = LocalTime.MIDNIGHT;
+LocalTime today4 = LocalTime.NOON();
+totay1.实例方法调用  //获取具体的年月日秒" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>LocalDate today1 = LocalDate.MAX;</span></span>
+<span class="line"><span>LocalDate today2 = LocalDate.MIN;</span></span>
+<span class="line"><span>LocalTime today2 = LocalTime.MAX;</span></span>
+<span class="line"><span>LocalTime today2 = LocalTime.MIN;</span></span>
+<span class="line"><span>LocalTime today3 = LocalTime.MIDNIGHT;</span></span>
+<span class="line"><span>LocalTime today4 = LocalTime.NOON();</span></span>
+<span class="line"><span>totay1.实例方法调用  //获取具体的年月日秒</span></span></code></pre><p>LocalDateTime today7 = LocalDateTime.of(1232, 11 , 2 , 2 , 21);</p>
+<p>LocalDateTime today8 = LocalTime.now().atDate(LocalDate.now()) ; //实现自动补全( atTime )</p>
+<p>结合体两种类的实例方法和静态方法都可以实现调用</p>
+<pre data-code="创建工具　：　
+DateTimeFormatter dtf = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm:ss&quot;);
+使用ｐａｒｓｅ : 实现将日期格式进行转换为字符串 ( 按照自定义的形式实现转化 )
+LocalDateTime now = LocalDateTime.parse( &quot;2025-09-09 07:12:34&quot; , formatter ) ; 
+sout( now ) ; 
+使用format 将字符串再转换回日期类 : 
+LocalDateTime time = LocalDateTime.now() ;
+System.out.println(dtf3.format(time));
+通过parse直接转化也是可以的 : 
+LocalDateTime from = LocalDateTime.from( fornatter.parse(&quot;2025-01-01 01:22:21&quot;)) ; 
+sout(from) ; 
+" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">创建工具　：　</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">DateTimeFormatter</span><span style="color:#E45649;--shiki-dark:#E06C75"> dtf </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> DateTimeFormatter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ofPattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"yyyy-MM-dd HH:mm:ss"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">使用ｐａｒｓｅ </span><span style="color:#A626A4;--shiki-dark:#C678DD">:</span><span style="color:#383A42;--shiki-dark:#E06C75"> 实现将日期格式进行转换为字符串 ( 按照自定义的形式实现转化 )</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> now </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">parse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">( </span><span style="color:#50A14F;--shiki-dark:#98C379">"2025-09-09 07:12:34"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , formatter )</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sout</span><span style="color:#383A42;--shiki-dark:#E06C75">( now ) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">使用format 将字符串再转换回日期类 </span><span style="color:#A626A4;--shiki-dark:#C678DD">:</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> time </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">dtf3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">format</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(time));</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">通过parse直接转化也是可以的 </span><span style="color:#A626A4;--shiki-dark:#C678DD">:</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> from </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">from</span><span style="color:#383A42;--shiki-dark:#ABB2BF">( </span><span style="color:#E45649;--shiki-dark:#E5C07B">fornatter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">parse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"2025-01-01 01:22:21"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">sout</span><span style="color:#383A42;--shiki-dark:#E06C75">(from) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"></span></code></pre><ul>
+<li>OffsetDateTime类 : 携带偏移值的时区时间 :</li>
+</ul>
+<pre data-code="OffsetDateTime hhh = OffsetDateTime.now(ZoneId.of(&quot;UTC+0&quot;));
+System.out.println(hhh);
+LocalDateTime now = LocalDateTime.now(ZoneId.of(&quot;UTC-6&quot;));
+同样可以实现获取地区偏移的时间" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">OffsetDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> hhh </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> OffsetDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">ZoneId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"UTC+0"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(hhh);</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> now </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">ZoneId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"UTC-6"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">同样可以实现获取地区偏移的时间</span></span></code></pre><ul>
+<li>ZonedDateTime类 : 获取时区的时间</li>
+</ul>
+<pre data-code="ZonedDateTime zoneId = ZonedDateTime.now() ; 
+System.out.println(zoneId);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">ZonedDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> zoneId </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> ZonedDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(zoneId);</span></span></code></pre><p>Instant : 表示时间戳 , 表示某个时间点所代表的时间戳 ;</p>
+<pre data-code="Instant intant = Instant.now() ;
+Instant.ofEpochSecond(1) ;    //通过时间戳创建日期
+Instant.ofEpochSecond(0,1) ; //实现精确到毫秒" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Instant intant = Instant.now() ;</span></span>
+<span class="line"><span>Instant.ofEpochSecond(1) ;    //通过时间戳创建日期</span></span>
+<span class="line"><span>Instant.ofEpochSecond(0,1) ; //实现精确到毫秒</span></span></code></pre><p>Duration / period类 : 计算时间差 :</p>
+<pre data-code="Duration duration = Duration.ofHours(1);
+Duration.between(LocalDate.now(),LocalDate.now().plusDays(1));
+Period period = Period.ofDays(1);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Duration duration = Duration.ofHours(1);</span></span>
+<span class="line"><span>Duration.between(LocalDate.now(),LocalDate.now().plusDays(1));</span></span>
+<span class="line"><span>Period period = Period.ofDays(1);</span></span></code></pre><p><strong>LocalDate 不支持秒级的时间单位计算</strong>。LocalDate只有日期部分（年月日），没有时间部分（时分秒），所以不能计算秒数。</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-250830361","config":{"title":"Java 日期时间 API：时区、时间戳与时间差","tags":["JAVA","java学习路线"],"date":"2025-12-29T02:06:18.000Z","createdAt":"2025-12-29T02:06:18.000Z","updatedAt":"2026-01-07T01:27:06.000Z","contentUpdatedAt":"2025-12-29T06:28:01.000Z","firstPublishedAt":"2025-12-29T02:08:00.471Z","publishedAt":"2025-12-29T06:32:16.000Z","summary":"新版本的时间类 : LocalDate date = LocalDate.now(); LocalDate date1 = LocalDate.of(2023,12 , 21) ; LocalDate date2 = LocalDate.ofYearDay(2025,365) ; //查讯年的...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":250830361,"slug":"zougyr3z0l15ynfl","directory":["java学习路线","基础语法学习","第十一天学习"],"status":1,"empty":false,"bodySha256":"3b70aaa207243f59c5db87df92b0ca01d73b46194b94e668121587a650c21e32","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-250830361","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

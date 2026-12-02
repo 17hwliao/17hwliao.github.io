@@ -1,37 +1,628 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-276891991","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T152ed,<p>proto文件的编写可以参考我之前讲解grpc的教程</p>
+<h2 id="单rpc服务模式">单rpc服务模式</h2><p>我们编写一个proto文件</p>
+<p>提供两个服务，一个是获取用户信息方法，一个是用户添加的方法</p>
+<p>user.proto</p>
+<pre data-code="syntax = &quot;proto3&quot;;
+
+package user;
+option go_package = &quot;./user&quot;;
+
+message UserInfoRequest {
+  uint32 user_id = 1;
+}
+
+message UserInfoResponse {
+  uint32 user_id = 1;
+  string username = 2;
+}
+
+
+message UserCreateRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message UserCreateResponse {
+
+}
+
+service Users {
+  rpc UserInfo(UserInfoRequest) returns(UserInfoResponse);
+  rpc UserCreate(UserCreateRequest) returns(UserCreateResponse);
+}
+
+
+// goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=." data-language="protobuf" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">syntax</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "proto3"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#50A14F;--shiki-dark:#98C379"> user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">option</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> go_package </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "./user"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> username</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> username</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> password</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">service</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Users</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=.</span></span></code></pre><p>和传统grpc不一样的是，go-zero里面的proto文件不能外部引入message</p>
+<pre data-code="goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=." data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">goctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc</span><span style="color:#50A14F;--shiki-dark:#98C379"> protoc</span><span style="color:#50A14F;--shiki-dark:#98C379"> user.proto</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=./types</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=./types</span><span style="color:#986801;--shiki-dark:#D19A66"> --zrpc_out=.</span></span></code></pre><pre data-code="protoc ...：只生成标准 Protobuf 数据结构和标准 gRPC 客户端/服务端桩代码。
+goctl rpc protoc ...：先生成同样的 Protobuf/gRPC 代码，再额外生成一套可运行的 go-zero RPC 服务工程骨架。" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#50A14F;--shiki-dark:#98C379"> ...：只生成标准</span><span style="color:#50A14F;--shiki-dark:#98C379"> Protobuf</span><span style="color:#50A14F;--shiki-dark:#98C379"> 数据结构和标准</span><span style="color:#50A14F;--shiki-dark:#98C379"> gRPC</span><span style="color:#50A14F;--shiki-dark:#98C379"> 客户端/服务端桩代码。</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">goctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc</span><span style="color:#50A14F;--shiki-dark:#98C379"> protoc</span><span style="color:#50A14F;--shiki-dark:#98C379"> ...：先生成同样的</span><span style="color:#50A14F;--shiki-dark:#98C379"> Protobuf/gRPC</span><span style="color:#50A14F;--shiki-dark:#98C379"> 代码，再额外生成一套可运行的</span><span style="color:#50A14F;--shiki-dark:#98C379"> go-zero</span><span style="color:#50A14F;--shiki-dark:#98C379"> RPC</span><span style="color:#50A14F;--shiki-dark:#98C379"> 服务工程骨架。</span></span></code></pre><p>在logic种完善对应的逻辑</p>
+<pre data-code="func (l *UserInfoLogic) UserInfo(in *user.UserInfoRequest) (*user.UserInfoResponse, error) {
+  fmt.Println(in.UserId)
+  return &amp;user.UserInfoResponse{
+    UserId:   in.UserId,
+    Username: &quot;枫枫&quot;,
+  }, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">in</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><pre data-code="func (l *UserCreateLogic) UserCreate(in *user.UserCreateRequest) (*user.UserCreateResponse, error) {
+  fmt.Println(in.Username, in.Password)
+
+  return &amp;user.UserCreateResponse{}, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">in</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>使用apifox调用grpc</p>
+<p><img src="/blogs/_assets/lakebook/f7706355e6acc978fe57b975.png" alt=""></p>
+<p><img src="/blogs/_assets/lakebook/4767bf3d574d06eceefd54fb.png" alt=""></p>
+<h2 id="服务分组">服务分组</h2><p>默认情况下，一个proto文件里面只能有一个service</p>
+<p>有多个的话，转换会报错</p>
+<p>如果一个rpc服务，有很多方法，转换之后的目录就很不直观了</p>
+<p>我们可以在转换的时候，使用-m参数指定服务分组</p>
+<pre data-code="syntax = &quot;proto3&quot;;
+
+package user;
+option go_package = &quot;./user&quot;;
+
+message UserInfoRequest {
+  uint32 user_id = 1;
+}
+
+message UserInfoResponse {
+  uint32 user_id = 1;
+  string username = 2;
+}
+
+
+message UserCreateRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message UserCreateResponse {
+
+}
+
+service UserCreate {
+  rpc UserCreate(UserCreateRequest) returns(UserCreateResponse);
+}
+
+
+service UserInfo {
+  rpc UserInfo(UserInfoRequest) returns(UserInfoResponse);
+}
+
+
+// goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=. -m" data-language="protobuf" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">syntax</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "proto3"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#50A14F;--shiki-dark:#98C379"> user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">option</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> go_package </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "./user"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> username</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> username</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> password</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">service</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">service</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=. -m</span></span></code></pre><p><img src="/blogs/_assets/lakebook/c9e4e4998c50f040960f4f3c.png" alt=""></p>
+<h2 id="结合gorm">结合gorm</h2><pre data-code="syntax = &quot;proto3&quot;;
+
+package user;
+
+option go_package = &quot;./user&quot;;
+
+
+message UserInfoRequest {
+  uint32 user_id = 1;
+}
+message UserInfoResponse {
+  uint32 user_id = 1;
+  string username = 2;
+}
+
+
+message UserCreateRequest {
+  string username = 1;
+  string password = 2;
+}
+message UserCreateResponse {
+  uint32 user_id = 1;
+  string err = 2;
+}
+
+
+service user{
+  rpc UserInfo(UserInfoRequest)returns(UserInfoResponse);
+  rpc UserCreate(UserCreateRequest)returns(UserCreateResponse);
+}
+
+
+// goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=." data-language="protobuf" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">syntax</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "proto3"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#50A14F;--shiki-dark:#98C379"> user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">option</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> go_package </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "./user"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> username</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> username</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> password</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  uint32</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">service</span><span style="color:#C18401;--shiki-dark:#E5C07B"> user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// goctl rpc protoc user.proto --go_out=./types --go-grpc_out=./types --zrpc_out=.</span></span></code></pre><p>models定义</p>
+<p>rpc_study/user_gorm/models/user_model.go</p>
+<pre data-code="package models
+
+import &quot;gorm.io/gorm&quot;
+
+type UserModel struct {
+  gorm.Model
+  Username string `gorm:&quot;size:32&quot; json:&quot;username&quot;`
+  Password string `gorm:&quot;size:64&quot; json:&quot;password&quot;`
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> models</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> "gorm.io/gorm"</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">  gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Model</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Username</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32" json:"username"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Password</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:64" json:"password"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>1 . 配置文件，添加mysql的相关配置</p>
+<p>rpc_study/user_gorm/rpc/etc/user.yaml</p>
+<pre data-code="Name: user.rpc
+ListenOn: 0.0.0.0:8080
+Etcd:
+  Hosts:
+  - 127.0.0.1:2379
+  Key: user.rpc
+Mysql:
+  DataSource: root:root@tcp(127.0.0.1:3307)/zero_db?charset=utf8mb4&amp;parseTime=True&amp;loc=" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">user.rpc</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">ListenOn</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">0.0.0.0:8080</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Etcd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Hosts</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  - </span><span style="color:#50A14F;--shiki-dark:#98C379">127.0.0.1:2379</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Key</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">user.rpc</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Mysql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DataSource</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">root:root@tcp(127.0.0.1:3307)/zero_db?charset=utf8mb4&#x26;parseTime=True&#x26;loc=</span></span></code></pre><p>2 填写对应的配置映射</p>
+<p>rpc_study/user_gorm/rpc/internal/config/config.go</p>
+<pre data-code="package config
+
+import &quot;github.com/zeromicro/go-zero/zrpc&quot;
+
+type Config struct {
+  zrpc.RpcServerConf
+  Mysql struct {
+    DataSource string
+  }
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> config</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> "github.com/zeromicro/go-zero/zrpc"</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Config</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">  zrpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">RpcServerConf</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Mysql</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    DataSource</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>3 在服务依赖的地方，进入注入</p>
+<p>rpc_study/user_gorm/rpc/internal/svc/servicecontext.go</p>
+<pre data-code="package svc
+
+import (
+  &quot;gorm.io/gorm&quot;
+  &quot;zero_study/common/init_gorm&quot;
+  &quot;zero_study/rpc_study/user_gorm/models&quot;
+  &quot;zero_study/rpc_study/user_gorm/rpc/internal/config&quot;
+)
+
+type ServiceContext struct {
+  Config config.Config
+  DB     *gorm.DB
+}
+
+func NewServiceContext(c config.Config) *ServiceContext {
+  db := init_gorm.InitGorm(c.Mysql.DataSource)
+  db.AutoMigrate(&amp;models.UserModel{})
+  return &amp;ServiceContext{
+    Config: c,
+    DB:     db,
+  }
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> svc</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "gorm.io/gorm"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "zero_study/common/init_gorm"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "zero_study/rpc_study/user_gorm/models"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "zero_study/rpc_study/user_gorm/rpc/internal/config"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> ServiceContext</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Config</span><span style="color:#C18401;--shiki-dark:#E5C07B"> config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#C678DD">     *</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">DB</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> NewServiceContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">c</span><span style="color:#C18401;--shiki-dark:#E5C07B"> config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">ServiceContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  db</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> init_gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">InitGorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Mysql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DataSource</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">AutoMigrate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">ServiceContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><pre data-code="func InitGorm1(MysqlDataSource string) *gorm.DB {
+    db, err := gorm.Open(mysql.Open(MysqlDataSource), &amp;gorm.Config{})
+    if err != nil {
+       panic(&quot;connect fail&quot; + err.Error())
+    }
+    fmt.Println(&quot;success&quot;)
+    db.AutoMigrate(&amp;models.UserModel{})
+    return db
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> InitGorm1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">MysqlDataSource</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">mysql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">MysqlDataSource</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">       panic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"connect fail"</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"success"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">AutoMigrate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> db</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>创建逻辑</p>
+<pre data-code="func (l *UserCreateLogic) UserCreate(in *user.UserCreateRequest) (pd *user.UserCreateResponse, err error) {
+
+  pd = new(user.UserCreateResponse)
+  var model models.UserModel
+  err = l.svcCtx.DB.Take(&amp;model, &quot;username = ?&quot;, in.Username).Error
+  if err == nil {
+    pd.Err = &quot;该用户名已存在&quot;
+    return
+  }
+  model = models.UserModel{
+    Username: in.Username,
+    Password: in.Password,
+  }
+  err = l.svcCtx.DB.Create(&amp;model).Error
+  if err != nil {
+    logx.Error(err)
+    pd.Err = err.Error()
+    err = nil
+    return
+  }
+  pd.UserId = uint32(model.ID)
+  return
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">in</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">pd</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">err</span><span style="color:#A626A4;--shiki-dark:#C678DD"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  pd</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> new</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> model</span><span style="color:#C18401;--shiki-dark:#E5C07B"> models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">svcCtx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"username = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#E45649;--shiki-dark:#E06C75">Error</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> ==</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    pd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "该用户名已存在"</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  model</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#C18401;--shiki-dark:#E5C07B"> models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">svcCtx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#E45649;--shiki-dark:#E06C75">Error</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    logx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    pd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  pd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserId</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> uint32</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>查询逻辑</p>
+<pre data-code="func (l *UserInfoLogic) UserInfo(in *user.UserInfoRequest) (*user.UserInfoResponse, error) {
+  var model models.UserModel
+  err := l.svcCtx.DB.Take(&amp;model, in.UserId).Error
+  if err != nil {
+    return nil, errors.New(&quot;用户不存在&quot;)
+  }
+  return &amp;user.UserInfoResponse{
+    UserId:   uint32(model.ID),
+    Username: model.Username,
+  }, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">in</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> model</span><span style="color:#C18401;--shiki-dark:#E5C07B"> models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">svcCtx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">in</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#E45649;--shiki-dark:#E06C75">Error</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"用户不存在"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#A626A4;--shiki-dark:#C678DD">uint32</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="结合api">结合api</h2><p>rpc 层面可以直接完全使用之前使用gorm的全部代码 ;</p>
+<p>api</p>
+<pre data-code="type UserCreateRequest {
+  Username string `json:&quot;username&quot;`
+  Password string `json:&quot;password&quot;`
+}
+
+type UserInfoRequest {
+  ID uint `path:&quot;id&quot;`
+}
+
+type UserInfoResponse {
+  UserId   uint   `json:&quot;user_id&quot;`
+  Username string `json:&quot;username&quot;`
+}
+
+@server(
+  prefix: /api/users
+)
+//这里使用需要使用 : 的路径表示必须要传回数值 ; 
+service users {
+  @handler userInfo
+  get /:id (UserInfoRequest) returns (UserInfoResponse)
+  @handler userCreate
+  post / (UserCreateRequest) returns (string )
+}
+
+// goctl api go -api user.api -dir ." data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>type UserCreateRequest {</span></span>
+<span class="line"><span>  Username string `json:"username"`</span></span>
+<span class="line"><span>  Password string `json:"password"`</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>type UserInfoRequest {</span></span>
+<span class="line"><span>  ID uint `path:"id"`</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>type UserInfoResponse {</span></span>
+<span class="line"><span>  UserId   uint   `json:"user_id"`</span></span>
+<span class="line"><span>  Username string `json:"username"`</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>@server(</span></span>
+<span class="line"><span>  prefix: /api/users</span></span>
+<span class="line"><span>)</span></span>
+<span class="line"><span>//这里使用需要使用 : 的路径表示必须要传回数值 ; </span></span>
+<span class="line"><span>service users {</span></span>
+<span class="line"><span>  @handler userInfo</span></span>
+<span class="line"><span>  get /:id (UserInfoRequest) returns (UserInfoResponse)</span></span>
+<span class="line"><span>  @handler userCreate</span></span>
+<span class="line"><span>  post / (UserCreateRequest) returns (string )</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>// goctl api go -api user.api -dir .</span></span></code></pre><p>在配置文件里面填写rpc服务的key</p>
+<pre data-code="Name: users
+Host: 0.0.0.0
+Port: 8888
+UserRpc:
+  Etcd:
+    Hosts:
+      - 127.0.0.1:2379
+    Key: user.rpc" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">users</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Host</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">0.0.0.0</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">Port</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">8888</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">UserRpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Etcd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Hosts</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">127.0.0.1:2379</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Key</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">user.rpc</span></span></code></pre><p>填写配置文件</p>
+<pre data-code="package config
+
+import (
+  &quot;github.com/zeromicro/go-zero/rest&quot;
+  &quot;github.com/zeromicro/go-zero/zrpc&quot;
+)
+
+type Config struct {
+  rest.RestConf
+  //属于rpc中的一个接口,内部定义的一些可以调用的方法; 
+  UserRpc zrpc.RpcClientConf
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> config</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "github.com/zeromicro/go-zero/rest"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "github.com/zeromicro/go-zero/zrpc"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Config</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">  rest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">RestConf</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //属于rpc中的一个接口,内部定义的一些可以调用的方法; </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserRpc</span><span style="color:#C18401;--shiki-dark:#E5C07B"> zrpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">RpcClientConf</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>依赖注入，初始化rpc的客户端</p>
+<pre data-code="package svc
+
+import (
+  &quot;github.com/zeromicro/go-zero/zrpc&quot;
+  &quot;zero_study/rpc_study/user_api_rpc/api/internal/config&quot;
+  &quot;zero_study/rpc_study/user_api_rpc/rpc/userclient&quot;
+)
+
+type ServiceContext struct {
+  Config  config.Config
+  UserRpc userclient.User
+}
+
+func NewServiceContext(c config.Config) *ServiceContext {
+  return &amp;ServiceContext{
+    Config:  c,
+    UserRpc: userclient.NewUser(zrpc.MustNewClient(c.UserRpc)),
+  }
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> svc</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "github.com/zeromicro/go-zero/zrpc"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "zero_study/rpc_study/user_api_rpc/api/internal/config"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "zero_study/rpc_study/user_api_rpc/rpc/userclient"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> ServiceContext</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Config</span><span style="color:#C18401;--shiki-dark:#E5C07B">  config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserRpc</span><span style="color:#C18401;--shiki-dark:#E5C07B"> userclient</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">User</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> NewServiceContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">c</span><span style="color:#C18401;--shiki-dark:#E5C07B"> config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">ServiceContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">ServiceContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserRpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">userclient</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewUser</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">zrpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">MustNewClient</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserRpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>创建用户</p>
+<pre data-code="func (l *UserCreateLogic) UserCreate(req *types.UserCreateRequest) (resp string, err error) {
+
+  response, err := l.svcCtx.UserRpc.UserCreate(l.ctx, &amp;user.UserCreateRequest{
+    Username: req.Username,
+    Password: req.Password,
+  })
+  if err != nil {
+    return &quot;&quot;, err
+  }
+  if response.Err != &quot;&quot; {
+    return &quot;&quot;, errors.New(response.Err)
+  }
+  return
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">req</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">resp</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">err</span><span style="color:#A626A4;--shiki-dark:#C678DD"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">svcCtx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserRpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserCreate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCreateRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">req</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">req</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#50A14F;--shiki-dark:#98C379"> ""</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#50A14F;--shiki-dark:#98C379"> ""</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#50A14F;--shiki-dark:#98C379"> ""</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>用户信息</p>
+<pre data-code="func (l *UserInfoLogic) UserInfo(req *types.UserInfoRequest) (resp *types.UserInfoResponse, err error) {
+
+  response, err := l.svcCtx.UserRpc.UserInfo(l.ctx, &amp;user.UserInfoRequest{
+    UserId: uint32(req.ID),
+  })
+
+  if err != nil {
+    return nil, err
+  }
+
+  return &amp;types.UserInfoResponse{UserId: uint(response.UserId), Username: response.Username}, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">l </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoLogic</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">req</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">resp</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">err</span><span style="color:#A626A4;--shiki-dark:#C678DD"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">svcCtx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserRpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">l</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#A626A4;--shiki-dark:#C678DD">uint32</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">req</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  return</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">types</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserInfoResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#A626A4;--shiki-dark:#C678DD">uint</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="参考文档">参考文档</h2><p>服务分组 <a href="https://go-zero.dev/docs/tutorials/proto/services/group">https://go-zero.dev/docs/tutorials/proto/services/group</a></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-276891991","config":{"title":"go-zero RPC：分组与服务调用","tags":["Goland","GO-zero"],"date":"2026-07-08T09:42:08.000Z","createdAt":"2026-07-08T09:42:08.000Z","updatedAt":"2026-07-10T11:33:58.000Z","contentUpdatedAt":"2026-07-10T10:56:53.000Z","firstPublishedAt":"2026-07-08T09:42:20.950Z","publishedAt":"2026-07-10T10:56:53.000Z","summary":"proto文件的编写可以参考我之前讲解grpc的教程单rpc服务模式我们编写一个proto文件提供两个服务，一个是获取用户信息方法，一个是用户添加的方法user.proto","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":276891991,"slug":"gpnp12beariy3lvy","directory":["GO-zero","rpc服务"],"status":1,"empty":false,"bodySha256":"98ed3a1a320c6dd20d1d948bac074b6b8bcce27592dcd96eed11ca111d1711c4","missingImageReferences":[]}},"html":"$17","toc":[{"id":"单rpc服务模式","text":"单rpc服务模式","level":2},{"id":"服务分组","text":"服务分组","level":2},{"id":"结合gorm","text":"结合gorm","level":2},{"id":"结合api","text":"结合api","level":2},{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-276891991","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

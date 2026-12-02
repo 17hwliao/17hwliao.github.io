@@ -1,37 +1,153 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-250422242","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T35fd,<ul>
+<li>StringBuilder类 :</li>
+</ul>
+<p>实现优化</p>
+<p>String str = &quot;杰哥&quot; + &quot;你干嘛&quot; ;</p>
+<p>System.out.println(str + str2 + str3 + str4);</p>
+<p>实现多个相加内部 : 使用StringBuilder实现 :</p>
+<pre data-code="StringBuilder builder = new StringBuilder() ;
+builder.append(&quot;AAA&quot;) ;     //实现拼接字符串
+builder.insert(1 , &quot;BBB&quot;) ; //实现定位插入
+builder.delete(2 , 3 ) ;   //实现定位删除
+builder.indexOf(&quot;BBB&quot;) ;    //实现定位 
+System.out.println(builder.toString());    //转化为字符串" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">StringBuilder</span><span style="color:#E45649;--shiki-dark:#E06C75"> builder </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> StringBuilder</span><span style="color:#383A42;--shiki-dark:#E06C75">() </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">builder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">append</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     //实现拼接字符串</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">builder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">insert</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#50A14F;--shiki-dark:#98C379">"BBB"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> //实现定位插入</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">builder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">delete</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> )</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //实现定位删除</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">builder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">indexOf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BBB"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //实现定位 </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">builder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">toString</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //转化为字符串</span></span></code></pre><ul>
+<li>(Java11 修改)</li>
+</ul>
+<p>str.strip() 实现去除字符串中的空格</p>
+<pre data-code="System.out.println(str2.stripLeading());   //去除前列的空格
+System.out.println(str3.stripTrailing());  //去除后列的空格
+System.out.println(str5.isBlank());   //是否全为空格" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">str2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stripLeading</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //去除前列的空格</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">str3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stripTrailing</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //去除后列的空格</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">str5</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">isBlank</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //是否全为空格</span></span></code></pre><ul>
+<li>文本块</li>
+</ul>
+<pre data-code="String mu = &quot;&quot;&quot;
+        shiqihaowuliao@qq.com, 
+        17hwliao.io
+        相
+        &quot;&quot;&quot; ;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>String mu = """</span></span>
+<span class="line"><span>        shiqihaowuliao@qq.com, </span></span>
+<span class="line"><span>        17hwliao.io</span></span>
+<span class="line"><span>        相</span></span>
+<span class="line"><span>        """ ;</span></span></code></pre><ul>
+<li>正则表达式 : 判断输入的字符是否符合规格</li>
+</ul>
+<p>变量名.matches( &quot;( 无需判断的前面字符串 )字符 + 限定符&quot; )</p>
+<p>判断字符+( 判断该字符出现一次或多次 ) : 只能判断 ( &quot; ( 多个字符 )c&quot; ,&quot;(多个字符)cc&quot; , &quot;ccc&quot; ... 类型的 ) ;</p>
+<p>&quot;( 可以去判断 )*&quot; : 判断零个或多个</p>
+<p>? 判断字符在 需要判断的字符串中出现零次或一次( 多次会返回false )</p>
+<p>zo{2,} 判断字符出现固定的次数 ;</p>
+<p>[A-Za-z ]{2,5} 判断是否全为英文字母 , 并且出现次数为2 -5 次</p>
+<p>^ 取反[^ 字符] 实现判断除去英文字符 的全部字符</p>
+<p>.{2,4} 可以判断任何字符</p>
+<p>[\s\S] 匹配所有 包含换行符等</p>
+<p>因为 . 是特殊的符号 , 所以要实现\\来规范标准的点号</p>
+<p>[A-Za-z0-9]*@[A-zA-z0-9]{1,5}\\.com&quot;) 实现判断是否为邮箱地址</p>
+<p>[A-Za-z0-9] 判断字符加数字的判断</p>
+<ul>
+<li>switch 模式匹配( 变量实现变量操作 )</li>
+</ul>
+<p>不需要变量承载值 可以直接使用_ 来进行判断即可</p>
+<pre data-code="String result = switch (obj) {
+    case String s -&gt; {
+        // 🔥 这里可以使用变量 s 访问字符串的方法！
+        int length = s.length();
+        String upper = s.toUpperCase();
+        yield &quot;字符串: &#39;&quot; + s + &quot;&#39;，长度: &quot; + length + &quot;，大写: &quot; + upper;
+    }
+    case Integer i -&gt; {
+        // 🔥 这里可以使用变量 i 进行数学计算！
+        int square = i * i;
+        double root = Math.sqrt(i);
+        yield &quot;整数: &quot; + i + &quot;，平方: &quot; + square + &quot;，平方根: &quot; + root;
+    }
+    default -&gt; &quot;其他类型&quot;;
+};" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>String result = switch (obj) {</span></span>
+<span class="line"><span>    case String s -> {</span></span>
+<span class="line"><span>        // 🔥 这里可以使用变量 s 访问字符串的方法！</span></span>
+<span class="line"><span>        int length = s.length();</span></span>
+<span class="line"><span>        String upper = s.toUpperCase();</span></span>
+<span class="line"><span>        yield "字符串: '" + s + "'，长度: " + length + "，大写: " + upper;</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>    case Integer i -> {</span></span>
+<span class="line"><span>        // 🔥 这里可以使用变量 i 进行数学计算！</span></span>
+<span class="line"><span>        int square = i * i;</span></span>
+<span class="line"><span>        double root = Math.sqrt(i);</span></span>
+<span class="line"><span>        yield "整数: " + i + "，平方: " + square + "，平方根: " + root;</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>    default -> "其他类型";</span></span>
+<span class="line"><span>};</span></span></code></pre><pre data-code="String t = switch (obj) {
+    case String s -&gt; &quot;String&quot;;
+    case Integer h -&gt; &quot;String&quot;;
+    case null -&gt; &quot;NULL&quot;;   //可以判断是否为空
+    default -&gt; &quot;Other&quot;;
+    }" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>String t = switch (obj) {</span></span>
+<span class="line"><span>    case String s -> "String";</span></span>
+<span class="line"><span>    case Integer h -> "String";</span></span>
+<span class="line"><span>    case null -> "NULL";   //可以判断是否为空</span></span>
+<span class="line"><span>    default -> "Other";</span></span>
+<span class="line"><span>    }</span></span></code></pre><pre data-code="String type = String.valueOf(switch (str){
+    case String s when s.isEmpty() -&gt; &quot;Empty&quot; ;
+    case String s when s.isBlank() -&gt; &quot;Blank&quot; ;
+    case String s when s.length() &gt; 2 -&gt; &quot;haohaiyou&quot; ;
+    default -&gt; &quot;Other&quot;;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>String type = String.valueOf(switch (str){</span></span>
+<span class="line"><span>    case String s when s.isEmpty() -> "Empty" ;</span></span>
+<span class="line"><span>    case String s when s.isBlank() -> "Blank" ;</span></span>
+<span class="line"><span>    case String s when s.length() > 2 -> "haohaiyou" ;</span></span>
+<span class="line"><span>    default -> "Other";</span></span></code></pre><pre data-code="return switch (score) {
+    case Integer c when c &gt;= 90 -&gt; &quot;优秀&quot;;
+    case Integer c when c &gt;= 80 -&gt;&quot;良好&quot; ;
+    case Integer c when c &gt;= 70 -&gt; &quot;及格&quot; ;
+    default -&gt; &quot;滚蛋&quot;;
+};" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>return switch (score) {</span></span>
+<span class="line"><span>    case Integer c when c >= 90 -> "优秀";</span></span>
+<span class="line"><span>    case Integer c when c >= 80 ->"良好" ;</span></span>
+<span class="line"><span>    case Integer c when c >= 70 -> "及格" ;</span></span>
+<span class="line"><span>    default -> "滚蛋";</span></span>
+<span class="line"><span>};</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-250422242","config":{"title":"Java 字符串处理、正则表达式与 switch 模式匹配","tags":["JAVA","java学习路线"],"date":"2025-12-25T10:02:25.000Z","createdAt":"2025-12-25T10:02:25.000Z","updatedAt":"2025-12-26T02:55:38.000Z","contentUpdatedAt":"2025-12-25T13:46:27.000Z","firstPublishedAt":"2025-12-25T10:05:00.788Z","publishedAt":"2025-12-25T13:58:18.000Z","summary":"StringBuilder类 : 实现优化String str = \"杰哥\" + \"你干嘛\" ;System.out.println(str + str2 + str3 + str4);实现多个相加内部 : 使用StringBuilder实现 :StringBuilder builder = ...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":250422242,"slug":"nuny5kckvsd3wq5e","directory":["java学习路线","基础语法学习","第七天学习"],"status":1,"empty":false,"bodySha256":"9b0d4ca4a16a5a6bb6c3637716c7d4b43c8d5fa658f7a6aaf16b24573d8b0f7d","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-250422242","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

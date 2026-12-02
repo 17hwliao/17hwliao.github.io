@@ -1,37 +1,221 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-277935761","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T4051,<h2 id="简介">简介</h2><p>PostgreSQL免费的对象-关系型数据库,&quot;开源界的Oracle&quot;</p>
+<h4 id="postgresql官网">postgresql官网</h4><p><a href="http://db%5C-engines%5C.com/en/ranking">http://db\-engines\.com/en/ranking</a></p>
+<h2 id="使用docker安装">使用docker安装</h2><pre data-code="services:
+  postgresql:
+    image: postgres:18
+    container_name: postgresql
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-xxxx}
+      POSTGRES_DB: ${POSTGRES_DB:-postgres}
+      TZ: Asia/Shanghai
+    ports:
+      - &quot;5432:5432&quot;
+    volumes:
+      - &quot;C:/Docker/postgresql:/var/lib/postgresql&quot;
+    healthcheck:
+      test: [&quot;CMD-SHELL&quot;, &quot;pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB&quot;]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>services:</span></span>
+<span class="line"><span>  postgresql:</span></span>
+<span class="line"><span>    image: postgres:18</span></span>
+<span class="line"><span>    container_name: postgresql</span></span>
+<span class="line"><span>    restart: unless-stopped</span></span>
+<span class="line"><span>    environment:</span></span>
+<span class="line"><span>      POSTGRES_USER: ${POSTGRES_USER:-postgres}</span></span>
+<span class="line"><span>      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-xxxx}</span></span>
+<span class="line"><span>      POSTGRES_DB: ${POSTGRES_DB:-postgres}</span></span>
+<span class="line"><span>      TZ: Asia/Shanghai</span></span>
+<span class="line"><span>    ports:</span></span>
+<span class="line"><span>      - "5432:5432"</span></span>
+<span class="line"><span>    volumes:</span></span>
+<span class="line"><span>      - "C:/Docker/postgresql:/var/lib/postgresql"</span></span>
+<span class="line"><span>    healthcheck:</span></span>
+<span class="line"><span>      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]</span></span>
+<span class="line"><span>      interval: 10s</span></span>
+<span class="line"><span>      timeout: 5s</span></span>
+<span class="line"><span>      retries: 5</span></span>
+<span class="line"><span>      start_period: 10s</span></span></code></pre><p>pgSQL的内部用户设置 :</p>
+<p>POSTGRES_USER : 设置PostgreSQL 的超级用户名(默认为postgres) ;</p>
+<p>POSTGRES_PASSWORD : 设置 PostgreSQL 的超级用户密码 ;</p>
+<p>POSTGRES_DB : 设置默认数据库名 (如果未设置, 默认创建与用户同名的数据库) ;</p>
+<h2 id="基础命令">基础命令</h2><p>psql -U &lt;用户名&gt; -d &lt;数据库名&gt;</p>
+<p>-- 查看所有数据库</p>
+<p>\l</p>
+<p>-- 切换数据库</p>
+<p>\c 数据库名</p>
+<p>-- 查看所有表</p>
+<p>\dt</p>
+<p>-- 查看表结构</p>
+<p>\d 表名</p>
+<p>-- 退出 psql</p>
+<p>\q</p>
+<h2 id="基本使用">基本使用</h2><pre data-code="# 建库
+creat database db ; 
+# 查看当前的数据库列表
+\l
+# 进入数据库
+\c
+# 删除数据库
+drop database db ; 
+# shell中直接建库
+createdb -U user mydb ; " data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span># 建库</span></span>
+<span class="line"><span>creat database db ; </span></span>
+<span class="line"><span># 查看当前的数据库列表</span></span>
+<span class="line"><span>\l</span></span>
+<span class="line"><span># 进入数据库</span></span>
+<span class="line"><span>\c</span></span>
+<span class="line"><span># 删除数据库</span></span>
+<span class="line"><span>drop database db ; </span></span>
+<span class="line"><span># shell中直接建库</span></span>
+<span class="line"><span>createdb -U user mydb ; </span></span></code></pre><h2 id="数据表的相关操作">数据表的相关操作</h2><pre data-code="# 建表
+create table test(id serial primary key , name varchar(16) not null) ; 
+# 插入数据
+insert into test(name) values(&#39;17hwliao&#39;) ; 
+# 查记录
+select * form test ; 
+# 查当前库中的全部表
+\d 
+# 看表结构
+\d test" data-language="sql" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 建表</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">create</span><span style="color:#A626A4;--shiki-dark:#C678DD"> table</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> test</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id </span><span style="color:#A626A4;--shiki-dark:#C678DD">serial</span><span style="color:#A626A4;--shiki-dark:#C678DD"> primary key</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#A626A4;--shiki-dark:#C678DD">name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> varchar</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">16</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">not null</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 插入数据</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">insert into</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> test(</span><span style="color:#A626A4;--shiki-dark:#C678DD">name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">values</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'17hwliao'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 查记录</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">select</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> * form test ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 查当前库中的全部表</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">\d </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 看表结构</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">\d test</span></span></code></pre><pre data-code="sql:
+
+CREATE TABLE users(
+    id BIGSERIAL PRIMARY KEY ,
+    username VARCHAR(50) NOT NULL UNIQUE , --&gt; 姓名
+    password_hash VARCHAR(50) NOT NULL ,
+    nickname VARCHAR(50) NOT NULL ,  --&gt; 昵称
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+) ;" data-language="sql" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">sql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">CREATE</span><span style="color:#A626A4;--shiki-dark:#C678DD"> TABLE</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> users</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    id </span><span style="color:#A626A4;--shiki-dark:#C678DD">BIGSERIAL</span><span style="color:#A626A4;--shiki-dark:#C678DD"> PRIMARY KEY</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    username </span><span style="color:#A626A4;--shiki-dark:#C678DD">VARCHAR</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">50</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">NOT NULL</span><span style="color:#A626A4;--shiki-dark:#C678DD"> UNIQUE</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">--> 姓名</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    password_hash </span><span style="color:#A626A4;--shiki-dark:#C678DD">VARCHAR</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">50</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">NOT NULL</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    nickname </span><span style="color:#A626A4;--shiki-dark:#C678DD">VARCHAR</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">50</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">NOT NULL</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ,  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">--> 昵称</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    created_at </span><span style="color:#A626A4;--shiki-dark:#C678DD">TIMESTAMPTZ</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NOT NULL</span><span style="color:#A626A4;--shiki-dark:#C678DD"> DEFAULT</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NOW</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    updated_at </span><span style="color:#A626A4;--shiki-dark:#C678DD">TIMESTAMPTZ</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NOT NULL</span><span style="color:#A626A4;--shiki-dark:#C678DD"> DEFAULT</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NOW</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">) ;</span></span></code></pre><h2 id="schema">Schema</h2><p>MySQL : Schema --&gt; 库; 下面就是表;</p>
+<p>PostgreSQL : 库 --&gt; Schema --&gt; 表 ; 支持多个用户使用同一个库;</p>
+<p>使用模式(Scheme)好处 : 命名空间 , 对象转化为逻辑组方便容易管理 , 第三方的应用对象可以独立模式,不会发生冲突;</p>
+<p>就只是一个多层区分管理的作用 :</p>
+<pre data-code="# 创建模式
+CREATE SCHEMA schema_name ; 
+# 创建库.表 --&gt; 创建命名空间 ;
+CREATE TABLE schema_name.table_name(
+      column_name data_type
+); 
+# 切换模式
+SET search_path TO schema_name ; 
+# 查看模式列表
+\dn ; 
+# 删除模式
+DROP SCHEMA schema_name CASCADE(内部数据也需要删除的时候需要带上,否则会报error) ; " data-language="sql" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 创建模式</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">CREATE</span><span style="color:#A626A4;--shiki-dark:#C678DD"> SCHEMA</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> schema_name</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># </span><span style="color:#986801;--shiki-dark:#D19A66">创建库</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#986801;--shiki-dark:#D19A66">表</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> --> 创建命名空间 ;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">CREATE</span><span style="color:#A626A4;--shiki-dark:#C678DD"> TABLE</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> schema_name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.table_name(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      column_name data_type</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 切换模式</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">SET</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> search_path </span><span style="color:#A626A4;--shiki-dark:#C678DD">TO</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> schema_name ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 查看模式列表</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">\dn ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF"># 删除模式</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">DROP</span><span style="color:#A626A4;--shiki-dark:#C678DD"> SCHEMA</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> schema_name CASCADE(内部数据也需要删除的时候需要带上,否则会报error) ; </span></span></code></pre><h2 id="备份数据库">备份数据库</h2><pre data-code="# 导出数据
+pq_dump -U 17hwliao db_name &gt; xxx.sql
+# 恢复数据 需要先创建数据库
+psql -f xxx.sql -U 17hwliao db " data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span># 导出数据</span></span>
+<span class="line"><span>pq_dump -U 17hwliao db_name > xxx.sql</span></span>
+<span class="line"><span># 恢复数据 需要先创建数据库</span></span>
+<span class="line"><span>psql -f xxx.sql -U 17hwliao db </span></span></code></pre><h2 id="用户操作">用户操作</h2><pre data-code="#创建用户并设置密码
+create user u1 password &#39;pwd&#39; ; 
+
+#创建一个超级用户
+create user u2 superuser password &#39;pwd&#39; ; 
+
+#创建一个可以建库的用户
+create user u3 createdb password &#39;pwd&#39;  ; 
+
+#查看用户列表
+\du
+
+#赋予权限 赋予 用户对xx数据库中 public 模式的所有权限:
+grant all privileges on database db_name to username ; 
+
+#取消权限
+revoke all privileges on database db_name from username ; 
+
+#删除用户
+drop user username ; " data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>#创建用户并设置密码</span></span>
+<span class="line"><span>create user u1 password 'pwd' ; </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#创建一个超级用户</span></span>
+<span class="line"><span>create user u2 superuser password 'pwd' ; </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#创建一个可以建库的用户</span></span>
+<span class="line"><span>create user u3 createdb password 'pwd'  ; </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#查看用户列表</span></span>
+<span class="line"><span>\du</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#赋予权限 赋予 用户对xx数据库中 public 模式的所有权限:</span></span>
+<span class="line"><span>grant all privileges on database db_name to username ; </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#取消权限</span></span>
+<span class="line"><span>revoke all privileges on database db_name from username ; </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#删除用户</span></span>
+<span class="line"><span>drop user username ; </span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-277935761","config":{"title":"PostgreSQL：安装与基础操作","tags":["Goland"],"date":"2026-07-17T00:00:41.000Z","createdAt":"2026-07-17T00:00:41.000Z","updatedAt":"2026-07-26T07:56:57.000Z","contentUpdatedAt":"2026-07-26T07:52:45.000Z","firstPublishedAt":"2026-07-17T00:02:15.427Z","publishedAt":"2026-07-26T07:52:45.000Z","summary":"简介PostgreSQL免费的对象-关系型数据库,\"开源界的Oracle\" postgresql官网http://db-engines.com/en/ranking 使用docker安装 services: postgresql: image: postgres:18 container_na...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":277935761,"slug":"gukurtgphzup03gc","directory":["PgSQL"],"status":1,"empty":false,"bodySha256":"b25639094d9bcd6fa78fa6240ec8e22cfc672c8e17f21d40b9c2fd28d12fb6a5","missingImageReferences":[]}},"html":"$17","toc":[{"id":"简介","text":"简介","level":2},{"id":"postgresql官网","text":"postgresql官网","level":4},{"id":"使用docker安装","text":"使用docker安装","level":2},{"id":"基础命令","text":"基础命令","level":2},{"id":"基本使用","text":"基本使用","level":2},{"id":"数据表的相关操作","text":"数据表的相关操作","level":2},{"id":"schema","text":"Schema","level":2},{"id":"备份数据库","text":"备份数据库","level":2},{"id":"用户操作","text":"用户操作","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-277935761","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

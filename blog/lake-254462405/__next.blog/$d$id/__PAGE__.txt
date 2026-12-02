@@ -1,37 +1,264 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-254462405","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:Tb75d,<h3 id="集合工厂方法">集合工厂方法</h3><ol>
+<li>List&lt;String&gt; fruit = Arrays.asList(&quot;apple&quot;, &quot;banana&quot;, &quot;orange&quot;);</li>
+<li>Set&lt;String&gt; fruitSet = Set.of(&quot;apple&quot;, &quot;banana&quot;, &quot;orange&quot;);</li>
+<li>Map&lt;Integer, String&gt; fruitMap = Map.of(1, &quot;apple&quot;, 2, &quot;banana&quot;) ;</li>
+<li>Map&lt;Integer , String&gt; map1 = ofEntries(entry(1,&quot;aaas&quot;) ) ; //静态创建</li>
+</ol>
+<h3 id="有序集合功能规范">有序集合功能规范</h3><p>List&lt;String&gt; list = new ArrayList&lt;&gt;(List.of(&quot;aaas&quot;, &quot;ssdsa&quot;, &quot;qewq&quot;)) ;</p>
+<pre data-code="list.addFirst(&quot;qq&quot;) ; 
+list.addLast(&quot;aa&quot;) ;
+list.removeFirst() ; 
+list.removeLast() ; 
+//同样支持 LinkedHashSet&lt;String&gt; set = new LinkedHashSet&lt;&gt;(List.of(&quot;aaas&quot;, &quot;ssdsa&quot;, &quot;qewq&quot;)) ;
+" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>list.addFirst("qq") ; </span></span>
+<span class="line"><span>list.addLast("aa") ;</span></span>
+<span class="line"><span>list.removeFirst() ; </span></span>
+<span class="line"><span>list.removeLast() ; </span></span>
+<span class="line"><span>//同样支持 LinkedHashSet&#x3C;String> set = new LinkedHashSet&#x3C;>(List.of("aaas", "ssdsa", "qewq")) ;</span></span>
+<span class="line"><span></span></span></code></pre><pre data-code="//输出
+[ccc, bbb, aaa, ddd]
+[ddd, aaa, bbb, ccc]
+List&lt;String&gt;list2 = new ArrayList&lt;&gt;(List.of(&quot;aaa&quot;, &quot;bbb&quot;, &quot;ccc&quot;)) ;
+List&lt;String&gt; resversed = list2.reversed() ;
+list2.addFirst(&quot;ddd&quot;); 
+System.out.println(resversed);
+System.out.println(list2);
+//输出
+[ddd, ccc, bbb, aaa]
+[aaa, bbb, ccc, ddd]
+resversed.addFirst(&quot;ddd&quot;); 
+对本体和reversed顺序方法对本体效果和之前相同 , 但对反着的First变成Last ; " data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//输出</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">[ccc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> bbb</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> aaa</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> ddd]</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">[ddd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> aaa</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> bbb</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> ccc]</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">String</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#383A42;--shiki-dark:#E06C75">list2 </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#E5C07B"> ArrayList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;></span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"aaa"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"bbb"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"ccc"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> resversed </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> list2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">reversed</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">list2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">addFirst</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ddd"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(resversed);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(list2);</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//输出</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">[ddd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> ccc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> bbb</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> aaa]</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">[aaa</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> bbb</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> ccc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> ddd]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">resversed</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">addFirst</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ddd"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">对本体和reversed顺序方法对本体效果和之前相同 </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> 但对反着的First变成Last </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span></code></pre><p>我们向视图中进行的插入操作，最终作用到原本的列表上了，并且作用的效果也是相反的。因此，如果你只是单纯希望对列表内部元素进行倒序排序，可以考虑使用我们下面会讲解的<code>Collections</code>工具类，其中包含大量处理集合的操作。</p>
+<p>而<code>SequencedSet</code>，它是对于<code>Set</code>的扩展，同样添加了头插尾插的操作，但是只有一部分Set集合类实现了此接口。</p>
+<p>其中<code>SequencedMap</code>相关方法与上述内容类似，这里就不重复讲解了。</p>
+<h3 id="java-8-stream流">(Java 8) Stream流</h3><p>效率低 , 传统 :</p>
+<p>public static void main(String[] args) {</p>
+<p><em>//这是普通的处理</em></p>
+<p>List&lt;String&gt; list = newArrayList&lt;&gt;();</p>
+<p>list.add(&quot;A&quot;);</p>
+<p>list.add(&quot;B&quot;);</p>
+<p>list.add(&quot;C&quot;);</p>
+<p><em>//移除为B的元素</em></p>
+<p>Iterator&lt;String&gt; iterator = list.iterator();</p>
+<p>while (iterator.hasNext()){</p>
+<p>if(iterator.next().equals(&quot;B&quot;)) iterator.remove(); }</p>
+<p>现代 ,流水线 :</p>
+<p><em>//这是通过Stream的处理</em></p>
+<p>list = list <em>//链式调用 //这里必须要回收</em></p>
+<p>.stream() <em>//获取流</em></p>
+<p>.filter(e -&gt; !e.equals(&quot;B&quot;)) <em>//只允许所有不是B的元素通过流水线</em> 收集Boolean元素卡数据</p>
+<p>.collect(Collectors.toList()); <em>//将流水线中的元素重新收集起来，变回List</em> 启动机器</p>
+<p>System.out.println(list); }</p>
+<p>区别:</p>
+<p>传统:每一步需要等到上一步结束之后，拿到上一批数据才能开始下一步，每一个流程依次进行：</p>
+<p><img src="/blogs/_assets/lakebook/708f66fb5688f96cc42f903b.png" alt=""></p>
+<p>而Stream则是提前编排好流程，每一个元素依次独立走完流水线，无需按批次完成：</p>
+<p><img src="/blogs/_assets/lakebook/1050b6acc1984f0885999434.png" alt=""></p>
+<p>List&lt;Integer&gt; list = Arrays.asList(1, 2, 3, 4, 5, 6);</p>
+<p>list.stream()</p>
+<p>.map(x -&gt; {</p>
+<p>System.out.println(&quot;我是第一步: &quot; + x); return x; })</p>
+<p><em>//map可以对实现接受一种类型的数据，转为同类型或另一类型的数据</em> 除映射外可以进行简单的元素处理 ; 90哦</p>
+<p>.map(x -&gt; {</p>
+<p>System.out.println(&quot;我是第二步: &quot; + x); return x; })<br> .forEach(System.out::println); //机器启动</p>
+<p>//惰性的体现</p>
+<p>要让stream流开动,必须使用collect(Collector.toList()) || forEach( 操作 );</p>
+<p>由于filter中进行了过滤操作，很多元素在进入到第三步之前就被提前丢弃了。这在处理大量数据的时候非常有效，一次性处理全部数据会占用非常多的内存，而通过流水线一步一步进行，依次进行数据处理会省去很多内存开销。</p>
+<p>常见操作</p>
+<p>list = list .stream()</p>
+<p>.distinct() <em>//去重（使用equals判断）</em></p>
+<p>.sorted((a, b) -&gt; b - a) <em>//进行倒序排列</em></p>
+<p>.map(e -&gt; e+1) <em>//每个元素都要执行+1操作</em></p>
+<p>.limit(2) <em>//只放行前两个元素</em></p>
+<p>.collect(Collectors.toList());</p>
+<p>Random random= new Random(); <em>Random支持直接生成随机数的流</em></p>
+<p>random</p>
+<p>.ints(-100, 100) <em>//生成-100~100之间的，随机int型数字（本质上是一个IntStream）</em></p>
+<p>.limit(10) <em>//只获取前10个数字（这是一个无限制的流，如果不加以限制，将会无限进行下去！）</em></p>
+<p>.filter(i -&gt; i &lt; 0) <em>//只保留小于0的数字</em> .sorted() <em>//默认从小到大排序</em></p>
+<p>.forEach(System.out::println); <em>//依次打印</em></p>
+<pre data-code="List&lt;Integer&gt; list3 = Arrays.asList(1, 2, 3) ;
+Double colllect = list3
+        .stream()
+        .collect(Collectors.averagingInt(Integer::intValue)) ;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>List&#x3C;Integer> list3 = Arrays.asList(1, 2, 3) ;</span></span>
+<span class="line"><span>Double colllect = list3</span></span>
+<span class="line"><span>        .stream()</span></span>
+<span class="line"><span>        .collect(Collectors.averagingInt(Integer::intValue)) ;</span></span></code></pre><p>StreamAPI提供的快捷操作，我们可以创建一个<code>IntSummaryStatistics</code>统计实例对象来帮助我们快速进行统计：IntSummaryStatistics 是 Java 8 引入的一个统计工具类，专门用于对 int 类型的数据进行统计计算。它属于 java.util 包，通常与 Stream API 一起使用。</p>
+<ol>
+<li>基本概念<br>IntSummaryStatistics 可以一次性地计算多个统计指标：</li>
+</ol>
+<p>计数（count）</p>
+<p>求和（sum）</p>
+<p>最小值（min）</p>
+<p>最大值（max）</p>
+<p>平均值（average）</p>
+<p>publicstaticvoidmain(String[] args) {</p>
+<p>Random random=new Random(); <em>//Random是一个随机数工具类</em></p>
+<p>IntSummaryStatisticsstatistics= random</p>
+<p>.ints(0, 100)</p>
+<p>.limit(100) .summaryStatistics(); <em>//获取语法统计实例</em></p>
+<p>System.out.println(statistics.getMax()); <em>//快速获取最大值</em></p>
+<p>System.out.println(statistics.getCount()); <em>//获取数量</em></p>
+<p>System.out.println(statistics.getAverage()); <em>//获取平均值</em> }</p>
+<p><strong>java</strong>普通的List只需要一个方法：</p>
+<pre data-code="public static void main(String[] args) {
+		List&lt;String&gt; list = Arrays.asList(&quot;AAA&quot;, &quot;AAA&quot;, &quot;AAAA&quot;, &quot;AA&quot;);
+    list.stream()
+            .mapToInt(i -&gt; i.length())    //将每一个元素映射为Integer类型
+            .summaryStatistics();  //中止流操作,它会遍历流中的所有元素并一次性计算出多个统计指标。
+            统计后可以使用statistics.调用相关数值
+    
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75">[] args) {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">		List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> list </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Arrays</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">asList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"AAAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"AA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">mapToInt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(i </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#E45649;--shiki-dark:#E5C07B"> i</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">length</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //将每一个元素映射为Integer类型</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">summaryStatistics</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //中止流操作,它会遍历流中的所有元素并一次性计算出多个统计指标。</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">            统计后可以使用statistics</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#383A42;--shiki-dark:#E06C75">调用相关数值</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>通过<code>flatMap</code>来对整个流进行进一步细分：</p>
+<p>List&lt;String&gt; list = newArrayList&lt;&gt;();</p>
+<p>list.add(&quot;A,B&quot;);</p>
+<p>list.add(&quot;C,D&quot;);</p>
+<p>list.add(&quot;E,F&quot;); <em>//我们想让每一个元素通过,进行分割，变成独立的6个元素</em></p>
+<p>list = list .stream() <em>//生成流</em></p>
+<p>.flatMap(e -&gt; Arrays.stream(e.split(&quot;,&quot;))) <em>//&quot; , &quot;分割字符串并生成新的流</em></p>
+<p>.max( Collectors.naturalOrder() ) //实现按自然顺序排序</p>
+<p>.collect(Collectors.toList()); <em>//汇成新的List</em></p>
+<p>System.out.println(list); <em>//得到结果</em></p>
+<p>只通过Stream来完成所有数字的和，使用<code>reduce</code>方法：</p>
+<p>List&lt;Integer&gt; list = newArrayList&lt;&gt;();</p>
+<p>list.add(1); list.add(2); list.add(3);</p>
+<p>int sum= list .stream()</p>
+<p>.reduce((a, b) -&gt; a + b) <em>//计算规则为：a是上一次计算的值，b是当前要计算的参数，这里是求和</em></p>
+<p>.get(); <em>//我们发现得到的是一个Optional类实例，通过get方法返回得到的值</em></p>
+<p>System.out.println(sum);</p>
+<h3 id="stream增强方法">Stream增强方法</h3><p>集合类可以很轻松地转换为Stream：</p>
+<p><strong>java</strong></p>
+<pre data-code="String[] strings = new String[]{&quot;AAA&quot;, &quot;AAA&quot;, &quot;AA&quot;};
+List&lt;String&gt; list = Arrays.asList(strings);  //还得先转List
+list.stream();" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#E06C75">[] strings </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#383A42;--shiki-dark:#E06C75">[]{</span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379"> "AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379"> "AA"</span><span style="color:#383A42;--shiki-dark:#E06C75">}</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> list </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Arrays</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">asList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(strings);</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //还得先转List</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span></code></pre><p>Java 8为我们提供了<code>of</code>方法用于快速将数组或单个元素包装为Steam对象：</p>
+<p><strong>java</strong></p>
+<pre data-code="String[] strings = new String[]{&quot;AAA&quot;, &quot;AAA&quot;, &quot;AA&quot;};
+Stream.of(strings).forEach(System.out::println);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#E06C75">[] strings </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#383A42;--shiki-dark:#E06C75">[]{</span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379"> "AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379"> "AA"</span><span style="color:#383A42;--shiki-dark:#E06C75">}</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">Stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(strings).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">forEach</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span></code></pre><p>Java 9之后，对于可能为<code>null</code>的元素，我们也可以使用<code>ofNullable</code>方法来包装，如果发现传入的为<code>null</code>则返回一个空的Stream。只能传单个元素判断 ;</p>
+<p><code>takeWhile</code>操作：</p>
+<p><strong>java</strong></p>
+<pre data-code="List&lt;String&gt; list = Arrays.asList(&quot;AAA&quot;, &quot;AAA&quot;, &quot;AAAA&quot;, &quot;AA&quot;);
+list.stream()
+        .takeWhile(s -&gt; s.length() &lt;= 3)   //不断获取直到不满足条件为止，与filter类似，但是会提前终止,不会再向后找
+        .forEach(System.out::println);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> list </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Arrays</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">asList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"AAAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"AA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">takeWhile</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(s </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#E45649;--shiki-dark:#E5C07B"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">length</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;=</span><span style="color:#986801;--shiki-dark:#D19A66"> 3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //不断获取直到不满足条件为止，与filter类似，但是会提前终止,不会再向后找</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">forEach</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span></code></pre><p><code>dropWhile</code>会尝试不断丢弃，直到第一个不满足条件的出现，才开始依次把元素往下一个流水线输送。</p>
+<p>针对于String类型，我们也可以使用流的形式处理其中的每一个字符：</p>
+<p><strong>java</strong></p>
+<pre data-code="str.chars()  //使用chars得到一个包含每个字符代码的IntStream
+        .filter(c -&gt; c == &#39;l&#39;)
+        .forEach(System.out::println);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">str</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">chars</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //使用chars得到一个包含每个字符代码的IntStream</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">filter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(c </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> c </span><span style="color:#383A42;--shiki-dark:#56B6C2">==</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'l'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">forEach</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span></code></pre><p><code>lines()</code>方法，它会自动对字符串按行分割，返回每一行的子串流。</p>
+<p>在Java 16中，Stream中的操作被进一步强化，其中最有用的是常用的<code>List</code>收集被直接整合为了一个方法：</p>
+<pre data-code="String[] strings = new String[]{&quot;AAA&quot;, &quot;AAA&quot;, &quot;AA&quot;};
+Stream.of(strings)
+        .filter(s -&gt; s.length() &gt; 2)
+        .toList();   //Java 16之后可以直接使用toList而不是collect
+        .collect(Collectors.toList()); //汇成新的List " data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#E06C75">[] strings </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#383A42;--shiki-dark:#E06C75">[]{</span><span style="color:#50A14F;--shiki-dark:#98C379">"AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379"> "AAA"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379"> "AA"</span><span style="color:#383A42;--shiki-dark:#E06C75">}</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">Stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(strings)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">filter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(s </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#E45649;--shiki-dark:#E5C07B"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">length</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">toList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //Java 16之后可以直接使用toList而不是collect</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">collect</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">Collectors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">toList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> //汇成新的List </span></span></code></pre><h3 id="流聚集器">流聚集器</h3><p>传统Stream操作是无状态的，每个元素处理的流程单独进行，而Gatherers可以在处理过程中的同时维护状态，让前面元素的处理结果影响后续元素的处理方式，</p>
+<p>我们现在需要将包含<code>[A, B, C, D]</code>的流进行两两分组，得到<code>[[A, B],[C, D]]</code>然后再处理成每个分组内两个字符串合并的字符串，最后得到<code>[AB, CD]</code></p>
+<p>List&lt;String&gt; list = List.of(&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;);</p>
+<p>list.stream() <em>//需要使用Collectors的groupingBy工具进行分组，得到Map</em></p>
+<p>.collect(Collectors.groupingBy(s -&gt; list.indexOf(s) / 2))</p>
+<p><em>//把Map的值全部取出来，在转为stream</em></p>
+<p>.values() .stream() .map(group -&gt; group.get(0) + group.get(1))</p>
+<p>.forEach(System.out::println);</p>
+<p>又有了Gatherers之后，我们可以像这样写：<code>windowFixed</code>就实现了对元素的有状态操作，它不断接受到来的元素，并将其暂存，达到窗口大小之后作为一个新的元素打包返回。</p>
+<p><strong>java</strong></p>
+<pre data-code="List&lt;String&gt; list = List.of(&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;);
+list.stream()
+        .gather(Gatherers.windowFixed(2))  //使用Gatherers的windowFixed创建固定窗口，元素将按照窗口大小自动进行分组
+        .map(item -&gt; item.getFirst() + item.getLast())
+        .forEach(System.out::println);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> list </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"A"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"B"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"C"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"D"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">gather</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">Gatherers</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">windowFixed</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //使用Gatherers的windowFixed创建固定窗口，元素将按照窗口大小自动进行分组</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(item </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#E45649;--shiki-dark:#E5C07B"> item</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getFirst</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#E45649;--shiki-dark:#E5C07B"> item</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getLast</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">forEach</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span></code></pre><p>当然，这里只是简单演示Gatherer的功能，<code>Gatherer.of</code>还包含更多参数选项。</p>
+<p>此外，官方还为我们提供了一些其他的预设的工具，比如<code>fold</code>，它是一个多对一的有状态收集器，有点类似于<code>reduce</code>的感觉，比如我们想实现列表去重功能：</p>
+<pre data-code="List&lt;String&gt; list = List.of(&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;, &quot;A&quot;, &quot;C&quot;);
+list.stream()    //让HashSet作为初始状态存储工具
+        .gather(Gatherers.fold(HashSet::new, (set, item) -&gt; {
+            set.add(item);   //向Set中添加元素
+            return set;   //操作完成后需要返回set用于下一轮
+        }))
+        .flatMap(Collection::stream)  //对得到的Set集合展平
+        .forEach(System.out::println);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> list </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"A"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"B"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"C"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"D"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"A"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"C"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //让HashSet作为初始状态存储工具</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">gather</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">Gatherers</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">fold</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(HashSet</span><span style="color:#A626A4;--shiki-dark:#C678DD">::new</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, (set, item) </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">            set</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">add</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(item);   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//向Set中添加元素</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            return</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> set;   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//操作完成后需要返回set用于下一轮</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }))</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">flatMap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(Collection</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">stream)</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //对得到的Set集合展平</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">forEach</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span></code></pre><p>接着是<code>scan</code>，它会依次扫描流中每个元素，并会在下一轮中给出上一轮被扫描过的元素，这很适合那些需要用到上一轮计算结果的操作。比如我想让列表<code>[A, B, C, D]</code>变成<code>[A, AB, ABC, ABCD]</code>这种金字塔状，就可以使用这种操作完成：</p>
+<pre data-code="List&lt;String&gt; list = List.of(&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;);
+list.stream()
+        .gather(Gatherers.scan(() -&gt; &quot;0&quot;, (current, item) -&gt; current + item))
+        .forEach(System.out::println);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#ABB2BF">></span><span style="color:#E45649;--shiki-dark:#E06C75"> list </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">of</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"A"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"B"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"C"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"D"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">gather</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">Gatherers</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">scan</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(() </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#50A14F;--shiki-dark:#98C379"> "0"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, (current, item) </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> current </span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> item))</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">forEach</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-254462405","config":{"title":"Java 集合与 Stream：工厂方法、有序集合和流处理","tags":["JAVA","java学习路线"],"date":"2026-01-24T02:30:29.000Z","createdAt":"2026-01-24T02:30:29.000Z","updatedAt":"2026-01-24T08:30:35.000Z","contentUpdatedAt":"2026-01-24T08:29:50.000Z","firstPublishedAt":"2026-01-24T02:30:58.520Z","publishedAt":"2026-01-24T08:29:50.000Z","summary":"集合工厂方法 List fruit = Arrays.asList(\"apple\", \"banana\", \"orange\"","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":254462405,"slug":"ze1dot6r7u3953sf","directory":["java学习路线","基础语法学习","第二十天学习"],"status":1,"empty":false,"bodySha256":"2841f646c2f0343444be446fee1988c7168c65a14d609fe9c25c0c70182e48c0","missingImageReferences":[]}},"html":"$17","toc":[{"id":"集合工厂方法","text":"集合工厂方法","level":3},{"id":"有序集合功能规范","text":"有序集合功能规范","level":3},{"id":"java-8-stream流","text":"\\(Java 8\\) Stream流","level":3},{"id":"stream增强方法","text":"Stream增强方法","level":3},{"id":"流聚集器","text":"流聚集器","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-254462405","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

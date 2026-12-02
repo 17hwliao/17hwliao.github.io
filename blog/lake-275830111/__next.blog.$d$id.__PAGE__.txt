@@ -1,37 +1,180 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-275830111","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T3cbe,<p>Etcd是一个高可用的分布式键值存储系统，主要用于共享配置信息和服务发现。它采用Raft一致性算法来保证数据的强一致性，并且支持对数据进行监视和更新</p>
+<h2 id="为什么要用etcd">为什么要用etcd</h2><p>主要是用于微服务的配置中心，服务发现0</p>
+<p><img src="/blogs/_assets/lakebook/bb279e779461c88ec061870a.png" alt=""></p>
+<p>在对外api这个应用里面，怎么知道order服务的rpc地址呢？</p>
+<p>写在配置文件里面？</p>
+<p>如果服务的ip地址变化了怎么办？在传统的配置文件模式，修改配置文件，应用程序是需要重启才能解决的</p>
+<p>所以etcd就是来做这个事情的</p>
+<p><img src="/blogs/_assets/lakebook/6f3302b5e97c3b4c1960c4ef.png" alt=""></p>
+<p>至于为什么不用redis，大家只需要记住，etcd的数据可靠性更强</p>
+<h2 id="安装">安装</h2><h3 id="windows安装">windows安装</h3><p><a href="https://github.com/etcd-io/etcd/releases">https://github.com/etcd-io/etcd/releases</a></p>
+<h3 id="linux安装">linux安装</h3><p>源码安装</p>
+<p><a href="https://blog.csdn.net/Mr_XiMu/article/details/127923827">https://blog.csdn.net/Mr_XiMu/article/details/127923827</a></p>
+<p>yum安装</p>
+<p>版本一般比较老</p>
+<h3 id="docker安装">docker安装</h3><p>docker-compose up -d 直接在文件夹中实现运行即可 ;</p>
+<pre data-code="version: &#39;3.8&#39;
+
+services:
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.9
+    container_name: etcd
+    restart: unless-stopped
+    ports:
+      - &quot;2379:2379&quot;
+      - &quot;2380:2380&quot;
+    environment:
+      # 节点名称
+      - ETCD_NAME=etcd-server
+      # 数据目录
+      - ETCD_DATA_DIR=/etcd-data
+      # 客户端监听地址
+      - ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379
+      - ETCD_ADVERTISE_CLIENT_URLS=http://0.0.0.0:2379
+      # 集群通信地址
+      - ETCD_LISTEN_PEER_URLS=http://0.0.0.0:2380
+      - ETCD_INITIAL_ADVERTISE_PEER_URLS=http://etcd-server:2380
+      - ETCD_INITIAL_CLUSTER=etcd-server=http://etcd-server:2380
+      - ETCD_INITIAL_CLUSTER_STATE=new
+      - ETCD_INITIAL_CLUSTER_TOKEN=etcd-cluster-1
+      # 开启认证，设置 root 密码（类似 Redis 的 --requirepass）
+      - ETCD_ROOT_PASSWORD=20031213dmy
+    volumes:
+      # 数据持久化挂载：本地 data 目录映射容器数据目录
+      - ./data:/etcd-data
+
+volumes:
+  etcd-data:
+" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">version</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">'3.8'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">services</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  etcd</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    image</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">quay.io/coreos/etcd:v3.5.9</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    container_name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">etcd</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    restart</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">unless-stopped</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ports</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">"2379:2379"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">"2380:2380"</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    environment</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      # 节点名称</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_NAME=etcd-server</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      # 数据目录</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_DATA_DIR=/etcd-data</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      # 客户端监听地址</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_LISTEN_CLIENT_URLS=http://0.0.0.0:2379</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_ADVERTISE_CLIENT_URLS=http://0.0.0.0:2379</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      # 集群通信地址</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_LISTEN_PEER_URLS=http://0.0.0.0:2380</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_INITIAL_ADVERTISE_PEER_URLS=http://etcd-server:2380</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_INITIAL_CLUSTER=etcd-server=http://etcd-server:2380</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_INITIAL_CLUSTER_STATE=new</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_INITIAL_CLUSTER_TOKEN=etcd-cluster-1</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      # 开启认证，设置 root 密码（类似 Redis 的 --requirepass）</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">ETCD_ROOT_PASSWORD=20031213dmy</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    volumes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      # 数据持久化挂载：本地 data 目录映射容器数据目录</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      - </span><span style="color:#50A14F;--shiki-dark:#98C379">./data:/etcd-data</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">volumes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  etcd-data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"></span></code></pre><p>后续的全部命令安排 :</p>
+<p>C:\Users\17hwliao&gt;docker exec etcd 基于docker 中的etcd容器直接操作即可 :</p>
+<h2 id="基本命令">基本命令</h2><pre data-code="// 设置或更新值
+etcdctl put name 张三
+C:\Users\17hwliao&gt;docker exec etcd etcdctl put rpc.order 127.0.0.1:7001
+
+// 获取值
+etcdctl get name
+C:\Users\17hwliao&gt;docker exec etcd etcdctl get rpc.order
+rpc.order
+127.0.0.1:7001
+
+// 只要value
+C:\Users\17hwliao&gt;docker exec etcd etcdctl get rpc.order --print-value-only
+127.0.0.1:7001
+etcdctl get name --print-value-only
+
+// 获取name前缀的键值对
+C:\Users\17hwliao&gt;docker exec etcd etcdctl get --prefix rpc.order
+rpc.order
+127.0.0.1:7001
+etcdctl get --prefix name
+
+// 删除键值对
+C:\Users\17hwliao&gt;docker exec etcd etcdctl del rpc.order
+1
+etcdctl del name
+
+// 监听键的变化
+etcdctl watch name" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 设置或更新值</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> put</span><span style="color:#50A14F;--shiki-dark:#98C379"> name</span><span style="color:#50A14F;--shiki-dark:#98C379"> 张三</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">C:\Users\17hwliao</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#50A14F;--shiki-dark:#98C379">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcd</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> put</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc.order</span><span style="color:#50A14F;--shiki-dark:#98C379"> 127.0.0.1:7001</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 获取值</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> name</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">C:\Users\17hwliao</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#50A14F;--shiki-dark:#98C379">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcd</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc.order</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">rpc.order</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">127.0.0.1:7001</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 只要value</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">C:\Users\17hwliao</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#50A14F;--shiki-dark:#98C379">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcd</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc.order</span><span style="color:#986801;--shiki-dark:#D19A66"> --print-value-only</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">127.0.0.1:7001</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> name</span><span style="color:#986801;--shiki-dark:#D19A66"> --print-value-only</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 获取name前缀的键值对</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">C:\Users\17hwliao</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#50A14F;--shiki-dark:#98C379">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcd</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#986801;--shiki-dark:#D19A66"> --prefix</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc.order</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">rpc.order</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">127.0.0.1:7001</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#986801;--shiki-dark:#D19A66"> --prefix</span><span style="color:#50A14F;--shiki-dark:#98C379"> name</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 删除键值对</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">C:\Users\17hwliao</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#50A14F;--shiki-dark:#98C379">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcd</span><span style="color:#50A14F;--shiki-dark:#98C379"> etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> del</span><span style="color:#50A14F;--shiki-dark:#98C379"> rpc.order</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">1</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> del</span><span style="color:#50A14F;--shiki-dark:#98C379"> name</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 监听键的变化</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">etcdctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> watch</span><span style="color:#50A14F;--shiki-dark:#98C379"> name</span></span></code></pre><h2 id="参考文档">参考文档</h2><p>etcd windows安装 <a href="https://www.cnblogs.com/wujuntian/p/12837926.html">https://www.cnblogs.com/wujuntian/p/12837926.html</a></p>
+<p>etcdctl指令 <a href="https://www.jianshu.com/p/67cbef492812">https://www.jianshu.com/p/67cbef492812</a></p>
+<p>为什么用etcd <a href="https://www.elecfans.com/d/1890103.html">https://www.elecfans.com/d/1890103.html</a></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275830111","config":{"title":"etcd：服务发现与配置管理","tags":["Goland","GO-zero"],"date":"2026-06-30T08:45:46.000Z","createdAt":"2026-06-30T08:45:46.000Z","updatedAt":"2026-06-30T09:22:14.000Z","contentUpdatedAt":"2026-06-30T09:14:56.000Z","firstPublishedAt":"2026-06-30T08:49:36.668Z","publishedAt":"2026-06-30T09:14:56.000Z","summary":"Etcd是一个高可用的分布式键值存储系统，主要用于共享配置信息和服务发现。它采用Raft一致性算法来保证数据的强一致性，并且支持对数据进行监视和更新为什么要用etcd主要是用于微服务的配置中心，服务发现0在对外api这个应用里面，怎么知道order服务的rpc地址呢？","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275830111,"slug":"qx7ni2m1uqpvvbd9","directory":["GO-zero","Etcd"],"status":1,"empty":false,"bodySha256":"023f7dbc4968b423d69bbf81bb7affe33432d15849b0b22331a753e91313a34a","missingImageReferences":[]}},"html":"$17","toc":[{"id":"为什么要用etcd","text":"为什么要用etcd","level":2},{"id":"安装","text":"安装","level":2},{"id":"windows安装","text":"windows安装","level":3},{"id":"linux安装","text":"linux安装","level":3},{"id":"docker安装","text":"docker安装","level":3},{"id":"基本命令","text":"基本命令","level":2},{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-275830111","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

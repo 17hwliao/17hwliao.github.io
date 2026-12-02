@@ -1,37 +1,376 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"agentmesh-terminal-state-recovery","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:Ta83d,<p><a href="/projects/agentmesh#project-articles">AgentMesh 项目展示</a> · <a href="/blog/lake-282376218">系列目录</a> · 10 / 12</p>
+<p>围绕 MySQL 终态事务、版本条件与双 Outbox，分析 Redis 已完成操作但持久化失败时的恢复路径。</p>
+<blockquote>
+<p>实现说明与运行记录基于 2026-09-30 更新的原稿。正文中的文件行号、实现状态与验证结果按该历史快照理解。</p>
+</blockquote>
+<h2 id="实现概览">实现概览</h2><ul>
+<li>MySQL 事务保护终态与 Outbox 的原子提交，不覆盖 Redis。</li>
+<li>版本检查防止错误状态迁移，但需要结合实际失败时点理解。</li>
+<li>Reconciler 根据保留的执行证据推进补偿，而非盲目退款。</li>
+</ul>
+<h2 id="实现细节">实现细节</h2><p><strong>Complete() 的执行流程（以预留 100 单位、初始余额 200 为例）</strong></p>
+<ol>
+<li><strong>谁调用它</strong></li>
+</ol>
+<pre data-code="reservationSession.Complete(
+    request.Context(),
+    streamErrorCode(err),   // 转换后的错误码
+    errors.Is(err, context.Canceled) || errors.Is(err, context.DeadlineExceeded),
+)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">reservationSession</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Complete</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    request</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(),</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    streamErrorCode</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 转换后的错误码</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Is</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Canceled</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#383A42;--shiki-dark:#56B6C2">||</span><span style="color:#E45649;--shiki-dark:#E06C75"> errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Is</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DeadlineExceeded</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><ol>
+<li><p><strong>进入 Complete()</strong> (<code>coordinator.go:181</code>)</p>
+</li>
+<li><p><strong>settlement() 决定消耗量</strong> (<code>coordinator.go:226-245</code>)</p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>证据情况</th>
+<th>consumed</th>
+<th>released</th>
+<th>最终 Redis 余额</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>零 attempt</td>
+<td>0 (走 Cancel)</td>
+<td>100</td>
+<td>200</td>
+</tr>
+<tr>
+<td>单次 attempt 有 usage 35</td>
+<td>35</td>
+<td>65</td>
+<td>165</td>
+</tr>
+<tr>
+<td>两次 attempt usage 合计 50</td>
+<td>50</td>
+<td>50</td>
+<td>150</td>
+</tr>
+<tr>
+<td>任意 attempt 缺 usage（Ark/Ollama/mock 实际走这条）</td>
+<td>100</td>
+<td>0</td>
+<td>100</td>
+</tr>
+<tr>
+<td>最后一次 flush 失败 → persistenceUncertain=true</td>
+<td>100</td>
+<td>0</td>
+<td>100</td>
+</tr>
+</tbody></table>
+<ol>
+<li><strong>Redis 结算</strong> (<code>coordinator.go:202</code>, <code>redis.go:226-235</code>)</li>
+</ol>
+<pre data-code="released = reserved - consumed          -- 要退还的额度
+available = INCRBY balance released   -- 把额度加回租户余额" data-language="lua" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">released</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> = </span><span style="color:#E45649;--shiki-dark:#E06C75">reserved</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> - </span><span style="color:#E45649;--shiki-dark:#E06C75">consumed</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">          -- 要退还的额度</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">available</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> = </span><span style="color:#E45649;--shiki-dark:#E06C75">INCRBY</span><span style="color:#E45649;--shiki-dark:#E06C75"> balance</span><span style="color:#E45649;--shiki-dark:#E06C75"> released</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   -- 把额度加回租户余额</span></span></code></pre><ol>
+<li><p><strong>MySQL 终态 + 双 outbox</strong>（仅在 Redis 结算成功后执行）</p>
+</li>
+<li><p><strong>客户端断开或跨存储失败的边界</strong></p>
+</li>
+<li><p><strong>对应的单元测试</strong>（<code>coordinator_test.go</code>）</p>
+</li>
+</ol>
+<p><strong>一句话总结</strong>：<br><code>Complete()</code> 先看是否曾启动过 Provider attempt；未启动就取消并全额退回，已启动则根据每次 attempt 的 Provider usage 结算。证据缺失或进度持久化不可靠时保守占用预留额度。Redis Lua 用操作结果键防止同一结算重试时重复退款，MySQL 随后写入终态；跨存储窗口需靠 Reconciler 手动补偿。</p>
+<h2 id="终态事务与恢复">终态事务与恢复</h2><h2 id="1-complete-的两条路径代码直接对应">1. <code>Complete()</code> 的两条路径（代码直接对应）</h2><pre data-code="// coordinator.go:181
+func (s *coordinatorSession) Complete(ctx context.Context, _ string, _ bool) error" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// coordinator.go:181</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">s </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">coordinatorSession</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Complete</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">ctx</span><span style="color:#C18401;--shiki-dark:#E5C07B"> context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">_</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">_</span><span style="color:#A626A4;--shiki-dark:#C678DD"> bool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span></span></code></pre><table>
+<thead>
+<tr>
+<th>条件</th>
+<th>Redis 操作</th>
+<th>MySQL 操作</th>
+<th>资金流向（例：预留 100，余额 200→100）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>len(s.attempts) == 0</code></td>
+<td><code>Cancel(100)</code><br>→ INCRBY 100</td>
+<td><code>MarkCancelled()</code><br>→ state=cancelled</td>
+<td>余额 100 → <strong>200</strong>（全退）</td>
+</tr>
+<tr>
+<td><code>len(s.attempts) &gt; 0</code></td>
+<td><code>Settle(100, consumed)</code><br>→ INCRBY (100−consumed)</td>
+<td><code>MarkSettled()</code><br>→ state=settled</td>
+<td>余额 100 → <strong>100+(100−consumed)</strong></td>
+</tr>
+</tbody></table>
+<p>关键点：<strong>后两个参数</strong><code>_ string, _ bool</code><strong>当前完全不参与金额计算</strong>，只看内存里的 attempt/usage 证据。</p>
+<hr>
+<h2 id="2-mysql-终态事务到底原子保护了什么">2. MySQL 终态事务到底原子保护了什么</h2><h3 id="21-marksettled-完整流程persistencego313-338">2.1 <code>MarkSettled()</code> 完整流程（persistence.go:313-338）</h3><pre data-code="func (r *SQLRepository) MarkSettled(...) (PersistentReservation, error) {
+    tx, _ := r.db.BeginTx(ctx, nil)
+    defer tx.Rollback()
+
+    // ① 终态 CAS 更新
+    result, _ := tx.ExecContext(ctx, markSettledSQL, 
+        settledUnits, releasedUnits, usageObserved, kind, now, now,
+        reservationID, tenantID, expectedVersion)   // persistence.go:613
+    if exactlyOne(result) != nil { return err }     // 恰好 1 行，否则 VersionConflict
+
+    // ② 同事务插 usage_outbox（快照当前行）
+    r.insertUsageOutbox(ctx, tx, tenantID, reservationID, expectedVersion)
+
+    // ③ 同事务插 usage_kafka_outbox（event_id = SHA2(reservation:version)）
+    // persistence.go:350-354
+
+    // ④ 读回最新行 + Commit
+    value, _ := scanReservation(tx.QueryRowContext(ctx, reservationByIDSQL, ...))
+    tx.Commit()
+    return value, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">r </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">SQLRepository</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">MarkSettled</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(...) (</span><span style="color:#C18401;--shiki-dark:#E5C07B">PersistentReservation</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">BeginTx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    defer</span><span style="color:#E45649;--shiki-dark:#E06C75"> tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Rollback</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // ① 终态 CAS 更新</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ExecContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">markSettledSQL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        settledUnits</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">releasedUnits</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">usageObserved</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">kind</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        reservationID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">tenantID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">expectedVersion</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// persistence.go:613</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> exactlyOne</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#383A42;--shiki-dark:#56B6C2">!=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#A626A4;--shiki-dark:#C678DD">return</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> }     </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 恰好 1 行，否则 VersionConflict</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // ② 同事务插 usage_outbox（快照当前行）</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">insertUsageOutbox</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">tenantID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">reservationID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">expectedVersion</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // ③ 同事务插 usage_kafka_outbox（event_id = SHA2(reservation:version)）</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // persistence.go:350-354</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // ④ 读回最新行 + Commit</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> scanReservation</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">QueryRowContext</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">reservationByIDSQL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, ...))</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Commit</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h3 id="22-两条终态-sql-的关键-where-条件persistencego613-618">2.2 两条终态 SQL 的关键 WHERE 条件（persistence.go:613, 618）</h3><pre data-code="-- MarkSettled：要求 attempt 行存在
+UPDATE quota_reservations ...
+WHERE version = ? AND state IN (&#39;reserved&#39;,&#39;expired_pending&#39;)
+  AND EXISTS (SELECT 1 FROM provider_attempts WHERE reservation_id = ?)
+
+-- MarkCancelled：要求 attempt 行 NOT 存在
+UPDATE quota_reservations ...
+WHERE version = ? AND state IN (&#39;creating&#39;,&#39;reserved&#39;,&#39;expired_pending&#39;)
+  AND NOT EXISTS (SELECT 1 FROM provider_attempts WHERE reservation_id = ?)" data-language="sql" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">-- MarkSettled：要求 attempt 行存在</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">UPDATE</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> quota_reservations ...</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">WHERE</span><span style="color:#A626A4;--shiki-dark:#C678DD"> version</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ? </span><span style="color:#A626A4;--shiki-dark:#C678DD">AND</span><span style="color:#A626A4;--shiki-dark:#C678DD"> state</span><span style="color:#A626A4;--shiki-dark:#C678DD"> IN</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#50A14F;--shiki-dark:#98C379">'reserved'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'expired_pending'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  AND</span><span style="color:#A626A4;--shiki-dark:#C678DD"> EXISTS</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#A626A4;--shiki-dark:#C678DD">SELECT</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#A626A4;--shiki-dark:#C678DD"> FROM</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> provider_attempts </span><span style="color:#A626A4;--shiki-dark:#C678DD">WHERE</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> reservation_id </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ?)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">-- MarkCancelled：要求 attempt 行 NOT 存在</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">UPDATE</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> quota_reservations ...</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">WHERE</span><span style="color:#A626A4;--shiki-dark:#C678DD"> version</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ? </span><span style="color:#A626A4;--shiki-dark:#C678DD">AND</span><span style="color:#A626A4;--shiki-dark:#C678DD"> state</span><span style="color:#A626A4;--shiki-dark:#C678DD"> IN</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#50A14F;--shiki-dark:#98C379">'creating'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'reserved'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'expired_pending'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  AND</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NOT</span><span style="color:#A626A4;--shiki-dark:#C678DD"> EXISTS</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#A626A4;--shiki-dark:#C678DD">SELECT</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#A626A4;--shiki-dark:#C678DD"> FROM</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> provider_attempts </span><span style="color:#A626A4;--shiki-dark:#C678DD">WHERE</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> reservation_id </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ?)</span></span></code></pre><p><strong>硬约束</strong>：</p>
+<p>调用过 Provider（有 attempt 行）<strong>不能</strong>走 Cancel 全退；</p>
+<p>没调用过 Provider（无 attempt 行）<strong>不能</strong>走 Settle。这不只是业务约定，是数据库层面的 CHECK。</p>
+<h3 id="23-同事务双-outbox">2.3 同事务双 Outbox</h3><table>
+<thead>
+<tr>
+<th>表</th>
+<th>作用</th>
+<th>幂等键</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>usage_outbox</code></td>
+<td>终态快照，供 DrainUsageOutbox 投影成 <code>usage_records</code></td>
+<td>无（由 reservation_id + operation_version 唯一）</td>
+</tr>
+<tr>
+<td><code>usage_kafka_outbox</code></td>
+<td>发给 Kafka 的事件</td>
+<td><code>event_id = SHA2(reservation_id:operation_version)</code></td>
+</tr>
+</tbody></table>
+<p><strong>任何一条 Outbox 插入失败 → 整个事务回滚，终态也不提交。</strong></p>
+<hr>
+<h2 id="3-跨存储边界redis-与-mysql-不是同一事务">3. 跨存储边界：Redis 与 MySQL 不是同一事务</h2><pre data-code="时间轴
+─────────────────────────────────────────────────────►
+Redis Settle 成功 (INCRBY 65, 余额 165)
+       │
+       ▼
+MySQL MarkSettled 事务开始
+       │
+       ├─ 成功 → Commit，终态落库，Outbox 入库 ✅
+       │
+       └─ 失败/超时 → Rollback，**Redis 已退 65 不自动回滚** ❌" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>时间轴</span></span>
+<span class="line"><span>─────────────────────────────────────────────────────►</span></span>
+<span class="line"><span>Redis Settle 成功 (INCRBY 65, 余额 165)</span></span>
+<span class="line"><span>       │</span></span>
+<span class="line"><span>       ▼</span></span>
+<span class="line"><span>MySQL MarkSettled 事务开始</span></span>
+<span class="line"><span>       │</span></span>
+<span class="line"><span>       ├─ 成功 → Commit，终态落库，Outbox 入库 ✅</span></span>
+<span class="line"><span>       │</span></span>
+<span class="line"><span>       └─ 失败/超时 → Rollback，**Redis 已退 65 不自动回滚** ❌</span></span></code></pre><ul>
+<li>Redis 幂等键 = <code>operation:{tenant}:{res}:{version}:settle</code></li>
+<li>MySQL 终态成功后 version +1</li>
+<li><strong>若中间失败，Redis 已退款、MySQL 仍非终态</strong> → 跨存储不一致窗口</li>
+</ul>
+<hr>
+<h2 id="4-reconciler-如何补偿coordinatorgo279-325">4. Reconciler 如何补偿（coordinator.go:279-325）</h2><pre data-code="func (r *Reconciler) Reconcile(ctx, before, limit) (int, error) {
+    candidates, _ := r.records.ClaimExpired(ctx, before, limit) // FOR UPDATE SKIP LOCKED
+    for _, c := range candidates {
+        if c.AttemptStarted || c.ForwardedRunes &gt; 0 {
+            // 有 attempt 或已转发数据 → 保守全额 Settle
+            r.quota.Settle(..., reservedUnits, reservedUnits)  // consumed=reserved, released=0
+            r.records.MarkSettled(..., reservedUnits, 0, false, &quot;estimated&quot;)
+        } else {
+            // 无 attempt → 查 Redis 是否真扣了
+            applied, _ := r.quota.ReserveApplied(ctx, tenantID, reservationID)
+            if applied {
+                r.quota.Cancel(..., reservedUnits)   // 退回全额
+                r.records.MarkCancelled(...)
+            } else {
+                r.records.MarkCancelled(...)         // Redis 根本没扣，只标 cancelled
+            }
+        }
+    }
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">r </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">Reconciler</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">Reconcile</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#C18401;--shiki-dark:#E5C07B">before</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#C18401;--shiki-dark:#E5C07B">limit</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    candidates</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">records</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ClaimExpired</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">before</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">limit</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// FOR UPDATE SKIP LOCKED</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    for</span><span style="color:#E45649;--shiki-dark:#E06C75"> _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> range</span><span style="color:#E45649;--shiki-dark:#E06C75"> candidates</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">AttemptStarted</span><span style="color:#383A42;--shiki-dark:#56B6C2"> ||</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ForwardedRunes</span><span style="color:#383A42;--shiki-dark:#56B6C2"> ></span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            // 有 attempt 或已转发数据 → 保守全额 Settle</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">quota</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Settle</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(..., </span><span style="color:#E45649;--shiki-dark:#E06C75">reservedUnits</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">reservedUnits</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// consumed=reserved, released=0</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">records</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">MarkSettled</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(..., </span><span style="color:#E45649;--shiki-dark:#E06C75">reservedUnits</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"estimated"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        } </span><span style="color:#A626A4;--shiki-dark:#C678DD">else</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            // 无 attempt → 查 Redis 是否真扣了</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            applied</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">quota</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ReserveApplied</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">tenantID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">reservationID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            if</span><span style="color:#E45649;--shiki-dark:#E06C75"> applied</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">quota</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Cancel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(..., </span><span style="color:#E45649;--shiki-dark:#E06C75">reservedUnits</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 退回全额</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">records</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">MarkCancelled</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(...)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            } </span><span style="color:#A626A4;--shiki-dark:#C678DD">else</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">records</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">MarkCancelled</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(...)         </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// Redis 根本没扣，只标 cancelled</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li><strong>无内置定时器</strong>，需外部显式调用（如 cron 任务）</li>
+<li><code>ClaimExpired</code> 用 <code>FOR UPDATE SKIP LOCKED</code> 保证并发唯一认领</li>
+<li><strong>不修复</strong>“Redis 已退 65、MySQL 终态失败、version 已推进”的窗口（见下）</li>
+</ul>
+<hr>
+<h2 id="5-三个数字场景完整走一遍原余额-200预留-100">5. 三个数字场景完整走一遍（原余额 200、预留 100）</h2><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>Redis 余额</th>
+<th>MySQL 终态</th>
+<th>Outbox</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>正常</strong>&lt;br&gt;Settle 35，MarkSettled 成功</td>
+<td>165 (退 65)</td>
+<td>settled, consumed=35, released=65</td>
+<td>双写入</td>
+<td>完美终结</td>
+</tr>
+<tr>
+<td><strong>Redis 成、MySQL 败</strong>&lt;br&gt;Settle 35 成功，MarkSettled Commit 前失败</td>
+<td>165 (已退 65)</td>
+<td>仍 reserved/creating</td>
+<td>无</td>
+<td><strong>跨库不一致窗口</strong>；需 Reconciler 介入，但 version 已变，幂等键失效，可能再次 Settle(100) → consumed=100, released=0，MySQL 记 100，Redis 仍 165</td>
+</tr>
+<tr>
+<td><strong>零 attempt 中断</strong>&lt;br&gt;Redis 预扣 100 (余额 100)，MySQL 还在 creating</td>
+<td>100</td>
+<td>creating</td>
+<td>无</td>
+<td>过期后 Reconciler 确认 ReserveApplied=true → Cancel 退 100 → MarkCancelled，最终余额 200</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="6-版本变化导致的潜在账实不一致面试必讲">6. 版本变化导致的潜在账实不一致（面试必讲）</h2><pre data-code="原请求 version=2：Settle(100, 35) → Redis 退 65，键 operation:...:2:settle
+MySQL MarkSettled 失败
+        │
+        ▼ 过期，Reconciler ClaimExpired
+        更新 state=expired_pending，version 2→3
+        │
+        ▼ Reconciler 用 version=3 再次 Settle
+        Settle(100, 100) → released=0，键 operation:...:3:settle（新键，不命中旧幂等）
+        Redis 不再退款，余额仍 165
+        MySQL MarkSettled(version=3) 成功 → consumed=100, released=0
+结果：Redis 余额 165，MySQL 记录 consumed=100 → **账实不一致 65**" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>原请求 version=2：Settle(100, 35) → Redis 退 65，键 operation:...:2:settle</span></span>
+<span class="line"><span>MySQL MarkSettled 失败</span></span>
+<span class="line"><span>        │</span></span>
+<span class="line"><span>        ▼ 过期，Reconciler ClaimExpired</span></span>
+<span class="line"><span>        更新 state=expired_pending，version 2→3</span></span>
+<span class="line"><span>        │</span></span>
+<span class="line"><span>        ▼ Reconciler 用 version=3 再次 Settle</span></span>
+<span class="line"><span>        Settle(100, 100) → released=0，键 operation:...:3:settle（新键，不命中旧幂等）</span></span>
+<span class="line"><span>        Redis 不再退款，余额仍 165</span></span>
+<span class="line"><span>        MySQL MarkSettled(version=3) 成功 → consumed=100, released=0</span></span>
+<span class="line"><span>结果：Redis 余额 165，MySQL 记录 consumed=100 → **账实不一致 65**</span></span></code></pre><p>现有测试 <strong>未覆盖</strong> 此精确窗口；代码逻辑推演存在该风险，面试时应主动说明“当前实现无法宣称完全修复跨库失败”。</p>
+<hr>
+<h2 id="7-测试怎么读只抓四个断言方向">7. 测试怎么读（只抓四个断言方向）</h2><table>
+<thead>
+<tr>
+<th>测试文件</th>
+<th>行号</th>
+<th>验证点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>persistence_test.go</code></td>
+<td>110+</td>
+<td>① 版本冲突 → <code>CodeVersionConflict</code><br>&lt;br&gt;② 正常终态 → 双 Outbox 同事务提交&lt;br&gt;③ Outbox 插入失败 → 事务回滚，终态不提交&lt;br&gt;④ 模拟 Commit 失败 → 不能视为已成功提交</td>
+</tr>
+<tr>
+<td><code>coordinator_test.go</code></td>
+<td>178+</td>
+<td>Reconciler：有 attempt → 保守 Settle；无 attempt 但 ReserveApplied → Cancel 退款</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="8-终态事务与恢复机制小结">8. 终态事务与恢复机制小结</h2><p><strong>MySQL 事务保证“终态 + 双 Outbox”原子提交，不会出现终态已落库而对应事件丢失的情况。</strong><br><strong>但 Redis 结算与 MySQL 终态没有共同事务；Redis 成功、MySQL 失败会产生跨库不一致窗口。</strong><br><strong>Reconciler 能处理过期未终结记录，但对“已退款后 version 推进导致幂等键失效”的窗口，当前实现无法保证完全修复，也没有内置定时调度。</strong></p>
+<p>DrainUsageOutbox 在同一事务中读取未投递的 usage_outbox 行，然后在同一事务里为每条记录插入 usage_records 并更新 outbox 的 projected_at，同时向 usage_kafka_outbox 写入事件。<br>因为所有写入都在同一个事务里，要么全部成功提交，要么全部回滚，保证 Reservation 终态与两条 Outbox 同时提交或全部回滚。<br>这样 MySQL 能保证 Reservation 终态与两条 Outbox 一起提交，而 Redis 结算与 MySQL 并非同一事务，恢复时需依赖幂等键和 Reconciler 手动处理。</p>
+<hr>
+<p>上一篇：<a href="/blog/agentmesh-settlement-idempotency">AgentMesh：Complete 结算分支与幂等控制</a></p>
+<p>下一篇：<a href="/blog/agentmesh-dual-outbox-delivery">AgentMesh：双 Outbox、异步落账与 Kafka 可靠投递</a></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agentmesh-terminal-state-recovery","config":{"title":"AgentMesh：终态持久化与跨存储恢复","tags":["Goland","Agent项目","AgentMesh"],"date":"2026-09-30T10:51:30.000Z","summary":"围绕 MySQL 终态事务、版本条件与双 Outbox，分析 Redis 已完成操作但持久化失败时的恢复路径。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"agentmesh","order":10,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"ffnfyzceuzz5v8i1","sourceUpdatedAt":"2026-09-30T10:51:30.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"终态事务与恢复","text":"终态事务与恢复","level":2},{"id":"1-complete-的两条路径代码直接对应","text":"1. `Complete()` 的两条路径（代码直接对应）","level":2},{"id":"2-mysql-终态事务到底原子保护了什么","text":"2. MySQL 终态事务到底原子保护了什么","level":2},{"id":"21-marksettled-完整流程persistencego313-338","text":"2.1 `MarkSettled()` 完整流程（persistence.go:313-338）","level":3},{"id":"22-两条终态-sql-的关键-where-条件persistencego613-618","text":"2.2 两条终态 SQL 的关键 WHERE 条件（persistence.go:613, 618）","level":3},{"id":"23-同事务双-outbox","text":"2.3 同事务双 Outbox","level":3},{"id":"3-跨存储边界redis-与-mysql-不是同一事务","text":"3. 跨存储边界：Redis 与 MySQL 不是同一事务","level":2},{"id":"4-reconciler-如何补偿coordinatorgo279-325","text":"4. Reconciler 如何补偿（coordinator.go:279-325）","level":2},{"id":"5-三个数字场景完整走一遍原余额-200预留-100","text":"5. 三个数字场景完整走一遍（原余额 200、预留 100）","level":2},{"id":"6-版本变化导致的潜在账实不一致面试必讲","text":"6. 版本变化导致的潜在账实不一致（面试必讲）","level":2},{"id":"7-测试怎么读只抓四个断言方向","text":"7. 测试怎么读（只抓四个断言方向）","level":2},{"id":"8-终态事务与恢复机制小结","text":"8. 终态事务与恢复机制小结","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"agentmesh-terminal-state-recovery","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

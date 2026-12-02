@@ -1,37 +1,174 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-251967714","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T6b78,<ul>
+<li>函数式接口</li>
+</ul>
+<p>导包 : import java.util.function.Supplier ;</p>
+<p>Supplier接口 : 内部方法实现返回需要的类型 ;</p>
+<pre data-code="public void setName(Supplier&lt;String&gt;name){
+    this.name = name.get() ;
+}
+Main : 
+使用lambda表达式 : 
+{			public String get(){} ; }
+        ws0.setName(()-&gt;{
+            return &quot;ws&quot; ;
+        }) ;" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> setName</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Supplier</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">String</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#383A42;--shiki-dark:#E06C75">name){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    this</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">name</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">get</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">Main </span><span style="color:#A626A4;--shiki-dark:#C678DD">:</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">使用lambda表达式 </span><span style="color:#A626A4;--shiki-dark:#C678DD">:</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">{			</span><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> get</span><span style="color:#383A42;--shiki-dark:#E06C75">(){} </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#383A42;--shiki-dark:#E06C75"> }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        ws0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(()</span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            return</span><span style="color:#50A14F;--shiki-dark:#98C379"> "ws"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        })</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span></code></pre><p>Consumer接口 :</p>
+<pre data-code="public void usename(Consumer&lt;String&gt; consumer){
+        consumer.accept(name) ;
+ }
+ consumer.accept(参数) ; 实现传出参数
+ 实现使用接口型函数+ 方法引用
+ws0.setName(()-&gt;{
+        return &quot;ws&quot; ;
+    }) ;
+    ws0.usename(System.out::println);
+}
+consumer = consumer.andThen(name -&gt; {
+            System.out.println(&quot;ws是gay啊&quot;);
+        }) ; 
+   andThen     实现串联多个接口consumer函数" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> usename</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Consumer</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">String</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#383A42;--shiki-dark:#E06C75"> consumer){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        consumer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">accept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(name)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75"> }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B"> consumer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">accept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(参数)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#383A42;--shiki-dark:#E06C75"> 实现传出参数</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75"> 实现使用接口型函数</span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#383A42;--shiki-dark:#E06C75"> 方法引用</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">ws0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(()</span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#50A14F;--shiki-dark:#98C379"> "ws"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    })</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    ws0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">usename</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">println);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">consumer </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> consumer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">andThen</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(name </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">            System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ws是gay啊"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        })</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">   andThen     实现串联多个接口consumer函数</span></span></code></pre><p>温习下方法引用:</p>
+<h2 id="具体判断条件表格"><strong>具体判断条件表格</strong></h2><table class="ne-table" id="CTX7H"><tbody><tr><td width="250"><p class="ne-p" id="ue37100fa"><span class="ne-text">Lambda形式</span></p></td><td width="250"><p class="ne-p" id="u1c8642e0"><span class="ne-text">可替换为</span></p></td><td width="250"><p class="ne-p" id="uf46daeda"><span class="ne-text">条件</span></p></td></tr><tr><td width="250"><p class="ne-p" id="ue1e0be4d"><code class="ne-code"><span class="ne-text">x -&gt; x.method()</span></code></p></td><td width="250"><p class="ne-p" id="u7e360ae0"><code class="ne-code"><span class="ne-text">ClassName::instanceMethod</span></code></p></td><td width="250"><p class="ne-p" id="ud9201d9a"><span class="ne-text">实例方法，无额外参数</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u58ba91f6"><code class="ne-code"><span class="ne-text">x -&gt; obj.method(x)</span></code></p></td><td width="250"><p class="ne-p" id="u081e0738"><code class="ne-code"><span class="ne-text">obj::instanceMethod</span></code></p></td><td width="250"><p class="ne-p" id="uaabe2b7a"><span class="ne-text">调用特定对象的方法</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uc1770428"><code class="ne-code"><span class="ne-text">(x, y) -&gt; x.method(y)</span></code></p></td><td width="250"><p class="ne-p" id="u23a404dd"><code class="ne-code"><span class="ne-text">ClassName::instanceMethod</span></code></p></td><td width="250"><p class="ne-p" id="u29e39b32"><span class="ne-text">第一个参数是目标对象</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uf62bfc13"><code class="ne-code"><span class="ne-text">(x, y) -&gt; Class.method(x, y)</span></code></p></td><td width="250"><p class="ne-p" id="u67e93a62"><code class="ne-code"><span class="ne-text">Class::staticMethod</span></code></p></td><td width="250"><p class="ne-p" id="u0b38f787"><span class="ne-text">静态方法</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u74aeaabd"><code class="ne-code"><span class="ne-text">() -&gt; new Class()</span></code></p></td><td width="250"><p class="ne-p" id="ubcb77662"><code class="ne-code"><span class="ne-text">Class::new</span></code></p></td><td width="250"><p class="ne-p" id="u2876560e"><span class="ne-text">无参构造器</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u5a9adc4e"><code class="ne-code"><span class="ne-text">x -&gt; new Class(x)</span></code></p></td><td width="250"><p class="ne-p" id="u59c11b04"><code class="ne-code"><span class="ne-text">Class::new</span></code></p></td><td width="250"><p class="ne-p" id="u71db5b36"><span class="ne-text">带参构造器</span></p></td></tr></tbody></table>
+
+<p>区分这两种函数接口 :</p>
+<table class="ne-table" id="GroZ7"><tbody><tr><td width="250"><p class="ne-p" id="u694964f8"><span class="ne-text">方面</span></p></td><td width="250"><p class="ne-p" id="ud67bbaa2"><strong><span class="ne-text">Supplier</span></strong></p></td><td width="250"><p class="ne-p" id="ub7d089f0"><strong><span class="ne-text">Consumer</span></strong></p></td></tr><tr><td width="250"><p class="ne-p" id="u61da66a9"><strong><span class="ne-text">目的</span></strong></p></td><td width="250"><p class="ne-p" id="u29396bce"><span class="ne-text">提供/创建数据</span></p></td><td width="250"><p class="ne-p" id="ubadcebe9"><span class="ne-text">消费/处理数据</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u171f5b79"><strong><span class="ne-text">方向</span></strong></p></td><td width="250"><p class="ne-p" id="u2147d26a"><span class="ne-text">数据源头</span></p></td><td width="250"><p class="ne-p" id="u1362519c"><span class="ne-text">数据终点</span></p></td></tr><tr><td width="250"><p class="ne-p" id="ue807bb6e"><strong><span class="ne-text">返回值</span></strong></p></td><td width="250"><p class="ne-p" id="u2010440e"><span class="ne-text">总是有返回值</span></p></td><td width="250"><p class="ne-p" id="ueb4f9619"><span class="ne-text">总是 void</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uf0435064"><strong><span class="ne-text">参数</span></strong></p></td><td width="250"><p class="ne-p" id="u445e8e3e"><span class="ne-text">无参数</span></p></td><td width="250"><p class="ne-p" id="u1958ef85"><span class="ne-text">至少一个参数</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u4e0c7e23"><strong><span class="ne-text">是否纯函数</span></strong></p></td><td width="250"><p class="ne-p" id="u9e270de1"><span class="ne-text">可以是纯函数（无副作用）</span></p></td><td width="250"><p class="ne-p" id="uff9ebb88"><span class="ne-text">通常有副作用</span></p></td></tr><tr><td width="250"><p class="ne-p" id="ub1496818"><strong><span class="ne-text">典型应用</span></strong></p></td><td width="250"><p class="ne-p" id="u8d55769b"><span class="ne-text">工厂方法、配置加载、懒加载</span></p></td><td width="250"><p class="ne-p" id="u8356a06b"><span class="ne-text">遍历处理、回调、资源清理</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u89f9400b"><strong><span class="ne-text">流式操作</span></strong></p></td><td width="250"><p class="ne-p" id="uc309da2e"><span class="ne-text">用于生成流（</span><code class="ne-code"><span class="ne-text">Stream.generate()</span></code></p><p class="ne-p" id="u6f6b080b"><span class="ne-text">）</span></p></td><td width="250"><p class="ne-p" id="ufe13cfd9"><span class="ne-text">用于终端操作（</span><code class="ne-code"><span class="ne-text">forEach()</span></code></p><p class="ne-p" id="ue2352183"><span class="ne-text">）</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u99cea044"><strong><span class="ne-text">线程安全</span></strong></p></td><td width="250"><p class="ne-p" id="u3ce34bad"><span class="ne-text">通常线程安全（只读）</span></p></td><td width="250"><p class="ne-p" id="uaa5db842"><span class="ne-text">需要注意（可能修改共享状态）</span></p></td></tr></tbody></table>
+
+<ul>
+<li>Function函数类型接口 :</li>
+</ul>
+<p>消费 + 提供 :</p>
+<pre data-code="public void namelength(Function&lt;String , Integer&gt; function){
+    Integer apply = function.apply(name);
+    System.out.println(&quot;name的长度&quot;+apply);
+ }
+ ws0.namelength(String::length);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> namelength</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Function</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">String </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> Integer</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#383A42;--shiki-dark:#E06C75"> function){</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    Integer</span><span style="color:#E45649;--shiki-dark:#E06C75"> apply </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> function</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">apply</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(name);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"name的长度"</span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#383A42;--shiki-dark:#ABB2BF">apply);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75"> }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B"> ws0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">namelength</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(String</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#ABB2BF">length);</span></span></code></pre><p>实现转化类型</p>
+<pre data-code="Function&lt;String , byte[]&gt; f = str -&gt; str.getBytes();
+Function&lt;String , Integer&gt; f2 = f.andThen(bytes -&gt; bytes.length) ;
+Function&lt;String , String&gt; f3 = f2.andThen(Integer::toHexString) ;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Function&#x3C;String , byte[]> f = str -> str.getBytes();</span></span>
+<span class="line"><span>Function&#x3C;String , Integer> f2 = f.andThen(bytes -> bytes.length) ;</span></span>
+<span class="line"><span>Function&#x3C;String , String> f3 = f2.andThen(Integer::toHexString) ;</span></span></code></pre><p>还有before 反着传值操作</p>
+<p>Function还支持一个函数 Function.identity().apply ( &quot; SSS &quot; ) ;</p>
+<p>功能 : 给啥返回啥</p>
+<p>compose可以实现before操作</p>
+<ul>
+<li>Predicate断言型函数接口:</li>
+</ul>
+<pre data-code="public void nameInvalid(Predicate&lt;String&gt; predicate){
+    boolean test = predicate.test(name) ;
+    System.out.println(test ? &quot;是gay&quot; : &quot;骗你的还是gay&quot;);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> nameInvalid</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Predicate</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">String</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#383A42;--shiki-dark:#E06C75"> predicate){</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    boolean</span><span style="color:#E45649;--shiki-dark:#E06C75"> test </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> predicate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">test</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(name)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(test </span><span style="color:#A626A4;--shiki-dark:#C678DD">?</span><span style="color:#50A14F;--shiki-dark:#98C379"> "是gay"</span><span style="color:#A626A4;--shiki-dark:#C678DD"> :</span><span style="color:#50A14F;--shiki-dark:#98C379"> "骗你的还是gay"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>主程序中调用 :</p>
+<p>ws0.nameInvalid(name -&gt; name.length()&gt;=3);</p>
+<p>可以用and实现连接 :</p>
+<pre data-code="Predicate&lt;String&gt; predicate = name -&gt; name.length()&gt;=3;
+predicate = predicate.and(name -&gt; name.length() &lt; 10);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Predicate&#x3C;String> predicate = name -> name.length()>=3;</span></span>
+<span class="line"><span>predicate = predicate.and(name -> name.length() &#x3C; 10);</span></span></code></pre><p>negate是取反 ; 对test函数取反</p>
+<p>内部equal 可以实现判断是否相等 ;</p>
+<ul>
+<li>Biconsumer : 实现提供俩参数</li>
+</ul>
+<pre data-code="public void nameid(BiConsumer&lt;String, Integer&gt; biConsumer){
+    biConsumer.accept(name,id);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> nameid</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">BiConsumer</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">String</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> Integer</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#383A42;--shiki-dark:#E06C75"> biConsumer){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    biConsumer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">accept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(name,id);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><ul>
+<li>optional判空包装 ：</li>
+</ul>
+<p>之前 if 判空</p>
+<p>Optional类 :</p>
+<p>ofNullable允许空传入</p>
+<p>ifPresent 不为空会执行后面的操作 , 否则return ;</p>
+<p>Optional.ofNullable(name).ifPresent(s -&gt; System.out.println(s.length()));</p>
+<p>使用方法包装后(传入参数String test ) : String s = Optional.ofNullable(name).get() ; get可以获取对象的引用 , 若包装对象为空 , 会抛出异常</p>
+<p>可以在get处写orElse(&quot;实现为空时的操作&quot;) \ orElseGet( ( ) -&gt; &quot;&quot; )</p>
+<p>可以使用map实现映射操作 : 可以实现转化类型</p>
+<p>get处写map(s -&gt; s.length()),orElse( int类型结果 ) ;</p>
+<p>sout( i ) ;</p>
+<ul>
+<li>Optional在Java9 / 10 /11 版本加强</li>
+</ul>
+<p>之前 : Optional.ofNullable( str ).ifPresent( s -&gt; { 操作 } ) ;</p>
+<p>修改后:Optional.ofNullable(str).ifPresentorElse( s-&gt;{ 操作 }　，　（Ｒｕｎｎａｂｌｅ）－＞｛｝ ) ;</p>
+<p>内部有Runnable函数式接口：返回为空；</p>
+<p>(str).or( () -&gt; Optional.of [必须要使用optioal.of包起来] ( &quot;为空时的输出&quot; ) ).ifZPresent( 输出 ) ;</p>
+<p>orElseThrow() ; 判断是否为空来抛异常</p>
+<pre data-code="private static void test1(String str) {
+    String result = Optional.ofNullable(str)
+        .filter(s -&gt; s.length() &gt; 2)     //断言 , 判断是否保留
+        .orElse(&quot;(无效输入)&quot;);  // ✅ 为空时返回安全值
+    
+    System.out.println(result);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">private</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> test1</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-dark:#E06C75"> str) {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    String</span><span style="color:#E45649;--shiki-dark:#E06C75"> result </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Optional</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">ofNullable</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(str)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">filter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(s </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#E45649;--shiki-dark:#E5C07B"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">length</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() </span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     //断言 , 判断是否保留</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        .</span><span style="color:#4078F2;--shiki-dark:#61AFEF">orElse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"(无效输入)"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // ✅ 为空时返回安全值</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(result);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>Optional.ofNullable(str).flagMap(s -&gt; Optional.ofNullable(null)).isEmpty() ;</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-251967714","config":{"title":"Java 函数式接口与 Optional：组合函数和空值处理","tags":["JAVA","java学习路线"],"date":"2026-01-06T08:03:46.000Z","createdAt":"2026-01-06T08:03:46.000Z","updatedAt":"2026-01-06T11:48:49.000Z","contentUpdatedAt":"2026-01-06T11:48:48.000Z","firstPublishedAt":"2026-01-06T08:04:02.436Z","publishedAt":"2026-01-06T11:48:48.000Z","summary":"函数式接口导包 : import java.util.function.Supplier ;Supplier接口 : 内部方法实现返回需要的类型 ; public void setName(Suppliername){ this.name = name.get() ; } Ma...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":251967714,"slug":"qdub3lngy8kzi1ck","directory":["java学习路线","基础语法学习","第十五天学习"],"status":1,"empty":false,"bodySha256":"a0b570bdbbecc3f699e2edbda58a6beb1d0da8c1a3d1b7e20ba81880ecac7c91","missingImageReferences":[]}},"html":"$17","toc":[{"id":"具体判断条件表格","text":"**具体判断条件表格**","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-251967714","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

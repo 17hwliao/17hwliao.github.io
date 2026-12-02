@@ -1,37 +1,120 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-285420754","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T1e2b,<p>区分和 Tool 的关系 :</p>
+<p>一句话区分：</p>
+<ul>
+<li>Tool：一个“可调用能力”</li>
+<li>MCP：把外部能力标准化接入 Agent 的“通信协议”</li>
+<li>MCP Server：真正实现这些能力的“服务端程序”</li>
+<li>Skill：教 Agent 在什么场景、按什么步骤、如何安全地使用能力的“操作手册 / SOP”</li>
+<li>Agent：负责理解目标、选择 Skill、调用 Tool、根据结果继续决策的执行者</li>
+</ul>
+<p>可以这样看：</p>
+<pre data-code="用户目标
+  ↓
+Agent / 模型
+  ↓ 参考
+Skill：遇到这类任务的流程、约束、经验
+  ↓ 选择并调用
+Tool：如 read_file、run_sql、click、send_email
+  ↓ 通过 MCP 协议通信
+MCP Client  ↔  MCP Server
+                    ↓
+              真正的函数、数据库、浏览器、GitHub API" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>用户目标</span></span>
+<span class="line"><span>  ↓</span></span>
+<span class="line"><span>Agent / 模型</span></span>
+<span class="line"><span>  ↓ 参考</span></span>
+<span class="line"><span>Skill：遇到这类任务的流程、约束、经验</span></span>
+<span class="line"><span>  ↓ 选择并调用</span></span>
+<span class="line"><span>Tool：如 read_file、run_sql、click、send_email</span></span>
+<span class="line"><span>  ↓ 通过 MCP 协议通信</span></span>
+<span class="line"><span>MCP Client  ↔  MCP Server</span></span>
+<span class="line"><span>                    ↓</span></span>
+<span class="line"><span>              真正的函数、数据库、浏览器、GitHub API</span></span></code></pre><p>你说的 “info + func” 基本是对的。一个 Tool 通常包含两部分：</p>
+<pre data-code="tool = {
+  name: &quot;create_issue&quot;,
+  description: &quot;在 GitHub 创建 Issue&quot;,
+  inputSchema: { ... }  // info：参数是什么、怎么传
+}
+
+function createIssue(args) {
+  // func：真正调用 GitHub API
+}" data-language="javascript" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">tool</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  name</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> "create_issue"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  description</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> "在 GitHub 创建 Issue"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  inputSchema</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#0184BC;--shiki-dark:#ABB2BF">...</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> }  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// info：参数是什么、怎么传</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">function</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> createIssue</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">args</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // func：真正调用 GitHub API</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>模型通常只看得到前半部分：名称、描述、输入结构。它不能自己执行函数。宿主程序收到模型的 tool call 后，才执行后半部分的真实函数，再把结果返回给模型。</p>
+<p>MCP 的作用，是规定这套“发现能力—调用能力—返回结果”的通用方式。于是 GitHub、数据库、浏览器、文件系统等不必每个 Agent 框架都单独写一套连接器；只要对方提供 MCP Server，支持 MCP 的客户端就能接入。</p>
+<p>所以：</p>
+<pre data-code="MCP ≠ 操作电脑" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>MCP ≠ 操作电脑</span></span></code></pre><p>“操作电脑”只是某种 Tool。例如一个 Computer Use MCP Server 可以提供：</p>
+<pre data-code="screenshot()
+click(x, y)
+type(text)
+scroll(direction)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>screenshot()</span></span>
+<span class="line"><span>click(x, y)</span></span>
+<span class="line"><span>type(text)</span></span>
+<span class="line"><span>scroll(direction)</span></span></code></pre><p>这类 Tool 让 Agent 能操作 UI；但 MCP 本身也可以连接 SQL、Slack、GitHub、内部知识库，完全不涉及电脑屏幕。</p>
+<p>Skill 又是另一层。它一般不负责“提供函数”，而是补足模型的程序性知识。例如一个发布 Skill 可能写：</p>
+<pre data-code="1. 先执行测试
+2. 检查未提交改动
+3. 不要把密钥写进配置
+4. 使用 deploy 工具
+5. 部署后请求 healthz" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>1. 先执行测试</span></span>
+<span class="line"><span>2. 检查未提交改动</span></span>
+<span class="line"><span>3. 不要把密钥写进配置</span></span>
+<span class="line"><span>4. 使用 deploy 工具</span></span>
+<span class="line"><span>5. 部署后请求 healthz</span></span></code></pre><p>它解决的是：“有十个 Tool 时，何时选哪个、顺序如何、失败怎么处理、哪些操作禁止做”。</p>
+<p>你可以用一个类比记忆：</p>
+<ul>
+<li>Tool 是“扳手”</li>
+<li>MCP 是“扳手接口标准 + 工具箱与使用者之间的通信规则”</li>
+<li>MCP Server 是“生产并实际提供扳手的工具箱”</li>
+<li>Skill 是“维修手册”</li>
+<li>Agent 是“维修工”</li>
+</ul>
+<p>因此，一个成熟 Agent 往往是：</p>
+<pre data-code="模型推理 + Skills 的流程约束 + Tools 的能力 + MCP 的标准接入" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>模型推理 + Skills 的流程约束 + Tools 的能力 + MCP 的标准接入</span></span></code></pre><p>它们不是互相替代，而是分别解决“怎么想、怎么做、怎么连接、怎么安全做好”的问题。</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-285420754","config":{"title":"MCP、Tool 与 Skill 的分工","tags":["Goland","GO-Agent"],"date":"2026-09-16T12:51:08.000Z","createdAt":"2026-09-16T12:51:08.000Z","updatedAt":"2026-09-16T13:00:44.000Z","contentUpdatedAt":"2026-09-16T12:59:10.000Z","firstPublishedAt":"2026-09-16T12:51:31.334Z","publishedAt":"2026-09-16T12:59:10.000Z","summary":"区分和 Tool 的关系 : 一句话区分：Tool：一个“可调用能力”MCP：把外部能力标准化接入 Agent 的“通信协议”MCP Server：真正实现这些能力的“服务端程序”Skill：教 Agent 在什么场景、按什么步骤、如何安全地使用能力的“操作手册 / SOP”Agent：负责理...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":285420754,"slug":"mat50spf68xkqunt","directory":["GO-Agent","MCP"],"status":1,"empty":false,"bodySha256":"028ba027949728fcdd252f45db33ab3961736157de7f2d61bd5b014eebc81f95","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-285420754","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

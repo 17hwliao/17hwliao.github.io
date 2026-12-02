@@ -1,37 +1,166 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-250504437","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T5ae0,<ul>
+<li>内部类</li>
+</ul>
+<p>在类里创建类 ：内部类 ;</p>
+<p>内部类也可以含有成员变量和方法</p>
+<pre data-code="Test s = new Test(); 
+Test.Inner inner = new Test() / s.new Inner() ;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Test s = new Test(); </span></span>
+<span class="line"><span>Test.Inner inner = new Test() / s.new Inner() ;</span></span></code></pre><p>内部类可以设置访问权限控制 ( 方法和成员变量 )</p>
+<p>成员内部类可以访问到外部变量( 外面无法访问内部 ) ;</p>
+<ul>
+<li>静态内部类 :</li>
+</ul>
+<p>在之前的内部类前加static 即可 ;</p>
+<pre data-code="Test s = new Test(&quot;ws1&quot;);
+Test.Inner inner = new Test.Inner(&quot;wss1&quot;) ;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Test s = new Test("ws1");</span></span>
+<span class="line"><span>Test.Inner inner = new Test.Inner("wss1") ;</span></span></code></pre><p>只能访问外部的静态属性 , 不可能访问到外部的方法 ;</p>
+<ul>
+<li>局部内部类</li>
+</ul>
+<pre data-code="class Inner{
+    void text(){
+        System.out.println(&quot;ws是gay&quot;);
+    }
+}
+
+Inner inner0 = new Inner() ; 
+inner.text(&quot;ws00&quot;);" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Inner</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> text</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ws是gay"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Inner</span><span style="color:#E45649;--shiki-dark:#E06C75"> inner0 </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Inner</span><span style="color:#383A42;--shiki-dark:#E06C75">() </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">inner</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">text</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ws00"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span></code></pre><ul>
+<li>匿名内部类</li>
+</ul>
+<pre data-code="Person p = new Person(){   //最常见的写法
+    public void study(){} ; 
+} ;" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Person</span><span style="color:#E45649;--shiki-dark:#E06C75"> p </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Person</span><span style="color:#383A42;--shiki-dark:#E06C75">(){   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//最常见的写法</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){}</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#383A42;--shiki-dark:#E06C75"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">} </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span></code></pre><p>必须创建为public类的方法 : 方法重写不能更严格</p>
+<p>匿名内部类中也是可以实现创建属性 :</p>
+<p>但是创建方法在外部不会被调用 ;</p>
+<p>但可以内部创建方法 实现辅助 抽象方法的实现 ;</p>
+<h3 id="十分重要"><strong>十分重要 !!!</strong></h3><h3 id="lambda-表达式-只限制在只有一个待实现方法的接口">Lambda 表达式 : 只限制在只有一个待实现方法的接口</h3><p>在使用 lambda创建 函数式接口 , 在别的类中调用这个抽象接口时 , 区分不同的(抽象)接口 , 不是通过声明调用的接口名, 只用一种识别的方式 : <strong>通过的是 原接口函数中的传参类型实现区分 ;</strong></p>
+<p><strong>一个文件接入多个传参类型 相似 的抽象接口 后 , 实现区分调用 不同接口函数的方法 :</strong></p>
+<p><strong>传参类型相同 , 但都是抽象函数 可不可以 ? : 不行 , 签名无法实现判定 ;</strong></p>
+<h3 id="再在这里引入下方法引用的理解"><strong>再在这里引入下方法引用的理解 :</strong></h3><p><strong>方法引用是通过函数式接口的抽象方法签名来推断参数的 ;</strong></p>
+<p><strong>参数从目标类型获得;</strong></p>
+<pre data-code="Lambda 表达式的类型推断依赖目标类型的函数描述符（参数类型 + 返回类型）。
+当两个不同的函数式接口具有完全相同的函数描述符时，
+在需要推断的上下文中（如方法重载、var 变量）会产生歧义，导致编译错误。" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Lambda 表达式的类型推断依赖目标类型的函数描述符（参数类型 + 返回类型）。</span></span>
+<span class="line"><span>当两个不同的函数式接口具有完全相同的函数描述符时，</span></span>
+<span class="line"><span>在需要推断的上下文中（如方法重载、var 变量）会产生歧义，导致编译错误。</span></span></code></pre><p>1 . 使用类型转换（强制指定）</p>
+<pre data-code="// 强制转换为特定接口类型
+process((Calculator)(a, b) -&gt; a + b);   // ✅ 明确指定
+process((Processor)(a, b) -&gt; a + b);    // ✅ 明确指定" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>// 强制转换为特定接口类型</span></span>
+<span class="line"><span>process((Calculator)(a, b) -> a + b);   // ✅ 明确指定</span></span>
+<span class="line"><span>process((Processor)(a, b) -> a + b);    // ✅ 明确指定</span></span></code></pre><p>2 . 先赋值给变量</p>
+<pre data-code="Calculator calc = (a, b) -&gt; a + b;
+Processor proc = (a, b) -&gt; a + b;
+
+process(calc);  // ✅ 明确调用 process(Calculator)
+process(proc);  // ✅ 明确调用 process(Processor)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Calculator calc = (a, b) -> a + b;</span></span>
+<span class="line"><span>Processor proc = (a, b) -> a + b;</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>process(calc);  // ✅ 明确调用 process(Calculator)</span></span>
+<span class="line"><span>process(proc);  // ✅ 明确调用 process(Processor)</span></span></code></pre><pre data-code="//正常实现接口方法 &lt;要求仅需一个抽象方法&gt;
+Study study = new Study(){
+    public void study() {
+        System.out.println(&quot;ws是gay&quot;);
+    }
+} ;
+study.study();
+//使用lambda表达式实行
+  Study study = (变量名)-&gt; {   //无需声明变量类型
+  System.out.println(&quot;ws是gay&quot; + 变量名) ;  //变量名要保持一致 
+  } ;
+        study.study();" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//正常实现接口方法 &#x3C;要求仅需一个抽象方法></span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Study</span><span style="color:#E45649;--shiki-dark:#E06C75"> study </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Study</span><span style="color:#383A42;--shiki-dark:#E06C75">(){</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ws是gay"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">} </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//使用lambda表达式实行</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">  Study</span><span style="color:#E45649;--shiki-dark:#E06C75"> study </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#E06C75"> (变量名)</span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#E06C75"> {   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//无需声明变量类型</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">  System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ws是gay"</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> 变量名)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //变量名要保持一致 </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">  } </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span></code></pre><pre data-code="test((a) -&gt;{
+        System.out.println(&quot;ws&quot;+ a + &quot;是gay&quot;);
+    } ) ;
+}
+
+private static void test(Study s){
+    s.study(123) ;
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">test</span><span style="color:#383A42;--shiki-dark:#E06C75">((a) </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#E06C75">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ws"</span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> a </span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#50A14F;--shiki-dark:#98C379"> "是gay"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    } ) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">private</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> test</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Study</span><span style="color:#383A42;--shiki-dark:#E06C75"> s){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">123</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>基本格式 : (参数列表) -&gt; { 方法体 } : 这一坨就代表一种方法（接口中待实现的方法）；</p>
+<ul>
+<li>方法引用</li>
+</ul>
+<pre data-code="Add ws2 = Integer:: sum ;
+System.out.println(ws2.add(1,2));" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Add</span><span style="color:#E45649;--shiki-dark:#E06C75"> ws2 </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#E06C75"> Integer</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#E06C75"> sum </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">ws2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">add</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span></code></pre><pre data-code="Add ws1 = (a , b ) -&gt; a + b  ;
+System.out.println(ws1.add(1,2));" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Add</span><span style="color:#E45649;--shiki-dark:#E06C75"> ws1 </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#E06C75"> (a </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> b ) </span><span style="color:#C18401;--shiki-dark:#C678DD">-></span><span style="color:#383A42;--shiki-dark:#E06C75"> a </span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#383A42;--shiki-dark:#E06C75"> b  </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">ws1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">add</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">));</span></span></code></pre><p>静态方法实现　：类名 :: 方法名 的形式</p>
+<pre data-code="Fulei ws22 = new Fulei(&quot;卢姥爷&quot;);
+Study ss =  ws22::Lulao;
+System.out.println(ss.study());" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Fulei</span><span style="color:#E45649;--shiki-dark:#E06C75"> ws22 </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Fulei</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"卢姥爷"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Study</span><span style="color:#E45649;--shiki-dark:#E06C75"> ss </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#E06C75">  ws22</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#E06C75">Lulao</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">ss</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">study</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span></span></code></pre><p>注意在实现方法引用的时候后面无() ;</p>
+<p>构造方法 :</p>
+<p>String str = new String() ;</p>
+<p>接口 变量名 = 类名:: new ; 这里的new写法是统一的构造写法</p>
+<pre data-code="haoa a = String::length;
+String ws111 = &quot;得得得得得得得得得&quot; ;
+System.out.println(a.haoa(ws111));" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">haoa a </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#383A42;--shiki-dark:#E06C75"> String</span><span style="color:#A626A4;--shiki-dark:#C678DD">::</span><span style="color:#383A42;--shiki-dark:#E06C75">length</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#E45649;--shiki-dark:#E06C75"> ws111 </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "得得得得得得得得得"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">haoa</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(ws111));</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-250504437","config":{"title":"Java 内部类、Lambda 表达式与方法引用","tags":["JAVA","java学习路线"],"date":"2025-12-26T02:41:43.000Z","createdAt":"2025-12-26T02:41:43.000Z","updatedAt":"2026-04-12T08:28:49.000Z","contentUpdatedAt":"2026-04-12T08:28:49.000Z","firstPublishedAt":"2025-12-26T03:05:39.788Z","publishedAt":"2026-04-12T08:28:49.000Z","summary":"内部类在类里创建类 ：内部类 ; 内部类也可以含有成员变量和方法Test s = new Test(); Test.Inner inner = new Test() / s.new Inner() ;内部类可以设置访问权限控制 ( 方法和成员变量 )成员内部类可以访问到外部变量( 外面无法访问...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":250504437,"slug":"lms2g0wciwymtcqg","directory":["java学习路线","基础语法学习","第八天学习"],"status":1,"empty":false,"bodySha256":"332a33726ee6334e0cdc62f16cbefdb8b75af3b6789911a172f1f2bf5796fcad","missingImageReferences":[]}},"html":"$17","toc":[{"id":"十分重要","text":"**十分重要 \\!\\!\\!**","level":3},{"id":"lambda-表达式-只限制在只有一个待实现方法的接口","text":"Lambda 表达式 : 只限制在只有一个待实现方法的接口","level":3},{"id":"再在这里引入下方法引用的理解","text":"**再在这里引入下方法引用的理解 :**","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-250504437","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

@@ -1,37 +1,613 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-281487502","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T19f5c,<h2 id="简介">简介</h2><p>React Agent 是一种能够推理（Reasoning）和行动（Acting）循环的智能代理。它能够：</p>
+<pre data-code="1. 🟢 理解用户的意图  
+2. 🔍 规划需要使用哪些工具  
+3. ⚙️ 执行工具调用  
+4. 📊 分析工具返回的结果  
+5. 💡 生成最终答复" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>1. 🟢 理解用户的意图  </span></span>
+<span class="line"><span>2. 🔍 规划需要使用哪些工具  </span></span>
+<span class="line"><span>3. ⚙️ 执行工具调用  </span></span>
+<span class="line"><span>4. 📊 分析工具返回的结果  </span></span>
+<span class="line"><span>5. 💡 生成最终答复</span></span></code></pre><h3 id="react-循环流程">React 循环流程</h3><pre data-code="用户输入  
+↓  
+[思考] AI 分析任务  
+↓  
+[决策] 需要调用工具吗？  
+    |— 是 → [行动] 调用工具 → [观察] 获取结果 → 返回[思考]  
+    |— 否 → [回答] 生成最终答复 → 结束" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>用户输入  </span></span>
+<span class="line"><span>↓  </span></span>
+<span class="line"><span>[思考] AI 分析任务  </span></span>
+<span class="line"><span>↓  </span></span>
+<span class="line"><span>[决策] 需要调用工具吗？  </span></span>
+<span class="line"><span>    |— 是 → [行动] 调用工具 → [观察] 获取结果 → 返回[思考]  </span></span>
+<span class="line"><span>    |— 否 → [回答] 生成最终答复 → 结束</span></span></code></pre><h3 id="react-对比-chatmodel">React 对比 ChatModel</h3><table class="ne-table" id="SXf9U"><tbody><tr><td width="250"><p class="ne-p" id="uafe03d5e"><span class="ne-text">特性</span></p></td><td width="250"><p class="ne-p" id="uadd99654"><span class="ne-text">普通 ChatModel</span></p></td><td width="250"><p class="ne-p" id="ud2145b90"><span class="ne-text">React  Agent </span></p></td></tr><tr><td width="250"><p class="ne-p" id="ua5b1384c"><span class="ne-text">能力范围</span></p></td><td width="250"><p class="ne-p" id="udb15cd44"><span class="ne-text">仅限训练数据</span></p></td><td width="250"><p class="ne-p" id="ua7b71fa7"><span class="ne-text">可以调用外部工具</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u31860c10"><span class="ne-text">实时数据</span></p></td><td width="250"><p class="ne-p" id="u0dd4221d"><span class="ne-text">不可以</span></p></td><td width="250"><p class="ne-p" id="u46951cbd"><span class="ne-text">可以</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u9b97134a"><span class="ne-text">复杂任务</span></p></td><td width="250"><p class="ne-p" id="ud981eac0"><span class="ne-text">受限</span></p></td><td width="250"><p class="ne-p" id="uf2640d1d"><span class="ne-text">可分布执行</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uc8f7ccd3"><span class="ne-text">工具使用</span></p></td><td width="250"><p class="ne-p" id="u0eb59564"><span class="ne-text">不可以</span></p></td><td width="250"><p class="ne-p" id="u6c0e943f"><span class="ne-text">支持自主选择和调用</span></p></td></tr></tbody></table>
+
+<h4 id="基础的示例-简单的-react-agent">基础的示例 : 简单的 React Agent</h4><pre data-code="1. - 创建 ctx + chatModel ; 
+2. 创建工具
+// 获取当前时间的工具
+timeTool := utils.NewTool(
+&amp;schema.ToolInfo{
+    Name:    &quot;get_current_time&quot;,
+    Desc:    &quot;获取当前时间&quot;,
+    ParamsOneOf: schema.NewParamsOneOfByParams(map[string]*schema.ParameterInfo{}),
+},
+func(ctx context.Context, params map[string]any) (string, error) {
+    now := time.Now().Format(&quot;2006-01-02 15:04:05&quot;)
+    fmt.Printf(&quot;[工具执行] get_current_time -&gt; %s\\n&quot;, now)
+    return now, nil
+}, 
+// 简单计算器工具
+calculator := utils.NewTool(
+    &amp;schema.ToolInfo{
+        Name: &quot;calculator&quot;,
+        Desc: &quot;执行简单的数学计算（加减乘除）&quot;,
+        ParamsOneOf: schema.NewParamsOneOfByParams(map[string]*schema.ParameterInfo{
+            &quot;expression&quot;: {
+                Type:    &quot;string&quot;,
+                Desc:    &quot;数学表达式，例如：10 + 5&quot;,
+                Required: true,
+            },
+        }),
+    },
+    func(ctx context.Context, params map[string]any) (string, error) {
+        expr := params[&quot;expression&quot;].(string)
+        // 简化：这里只演示，实际应该用真正的表达式解析
+        result := &quot;15&quot; // 假设结果
+        fmt.Printf(&quot;[工具执行] calculator(%s) -&gt; %s\n&quot;, expr, result)
+        return result, nil
+    },
+)
+// 3. 创建 React Agent
+agent, err := react.NewAgent(ctx, &amp;react.AgentConfig{
+    ToolCallingModel: chatModel,
+    ToolsConfig: compose.ToolsNodeConfig{
+    Tools: []tool.BaseTool{timeTool, calculator},
+    },
+}) 
+if err != nil {
+    log.Fatal(&quot;创建 Agent 失败: %v&quot;, err)
+}
+// 4. 使用 Agent
+messages := []*schema.Message{
+    schema.UserMessage(&quot;现在几点了？&quot;),
+}
+
+fmt.Println(&quot;=== 用户：现在几点了？ ===\n&quot;)
+
+response, err := agent.Generate(ctx, messages)
+if err != nil {
+    log.Fatal(&quot;生成失败: %v&quot;, err)
+}
+
+fmt.Printf(&quot;\n=== Agent 回答 ===\n%s\n&quot;, response.Content)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#986801;--shiki-dark:#D19A66">1.</span><span style="color:#383A42;--shiki-dark:#C678DD"> -</span><span style="color:#E45649;--shiki-dark:#E06C75"> 创建</span><span style="color:#E45649;--shiki-dark:#E06C75"> ctx</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> chatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ; </span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">2.</span><span style="color:#E45649;--shiki-dark:#E06C75"> 创建工具</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 获取当前时间的工具</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">timeTool</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> utils</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"get_current_time"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"获取当前时间"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ParamsOneOf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewParamsOneOfByParams</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ParameterInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">ctx </span><span style="color:#C18401;--shiki-dark:#E5C07B">context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">params </span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    now</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> time</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">().</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Format</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"2006-01-02 15:04:05"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"[工具执行] get_current_time -> </span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\\</span><span style="color:#50A14F;--shiki-dark:#98C379">n"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}, </span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 简单计算器工具</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">calculator</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> utils</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">    &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"calculator"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"执行简单的数学计算（加减乘除）"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        ParamsOneOf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewParamsOneOfByParams</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ParameterInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">            "expression"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"string"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"数学表达式，例如：10 + 5"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Required</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">ctx</span><span style="color:#C18401;--shiki-dark:#E5C07B"> context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">params</span><span style="color:#A626A4;--shiki-dark:#C678DD"> map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        expr</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> params</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"expression"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">].(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        // 简化：这里只演示，实际应该用真正的表达式解析</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        result</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "15"</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> // 假设结果</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"[工具执行] calculator(</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">) -> </span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">expr</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E06C75"> result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 3. 创建 React Agent</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">agent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> react</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewAgent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">react</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">AgentConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ToolCallingModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">chatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ToolsConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#C18401;--shiki-dark:#E5C07B">compose</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolsNodeConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Tools</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#C18401;--shiki-dark:#E5C07B">tool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">BaseTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">timeTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">calculator</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}) </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"创建 Agent 失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 4. 使用 Agent</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">messages</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Message</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"现在几点了？"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"=== 用户：现在几点了？ ===</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> agent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Generate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">messages</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"生成失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">=== Agent 回答 ===</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Content</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h3 id="流式输出">流式输出</h3><pre data-code="1. -ctx + chatModel
+2. searchTool := utils.NewTool(
+    &amp;schema.ToolInfo{
+        Name: &quot;search&quot;,
+        Desc: &quot;搜索信息&quot;,
+        ParamsOneOf: schema.NewParamsOneOfByParams(map[string]*schema.ParameterInfo{
+          &quot;query&quot;: {
+            Type:    &quot;string&quot;,
+            Desc:   &quot;搜索关键词&quot;,
+            Required: true,
+          },
+        },
+    }),
+func(ctx context.Context, params map[string]any)(string, error) {
+    query := params[&quot;query&quot;].(string)
+    // 模拟搜索结果
+    result := fmt.Sprintf(&quot;找到关于 &#39;%s&#39; 的信息: Go 是 Google 开发的编程语言，以并发和简洁著称。&quot;, query)
+    fmt.Printf(&quot;\n[工具执行] search(%s)\n&quot;, query)
+    return result, nil
+    },
+)
+agent, err := react.NewAgent(ctx, &amp;react.AgentConfig{
+    ToolCallingModel: chatModel,
+    ToolsConfig: compose.ToolsNodeConfig{
+    Tools: []tool.BaseTool{searchTool},
+    },
+})
+
+if err != nil {
+    log.Fatal(&quot;创建 Agent 失败: %v&quot;, err)
+}
+
+// 流式调用
+messages := []*schema.Message{
+    schema.UserMessage(&quot;请告诉我 Go 语言的特点&quot;),
+}
+
+fmt.Println(&quot;=== 用户: 请告诉我 Go 语言的特点 ===\n&quot;)
+fmt.Println(&quot;Agent: &quot;)
+
+stream, err := agent.Stream(ctx, messages)
+if err != nil {
+    log.Fatal(&quot;流式生成失败: %v&quot;, err)
+}
+defer stream.Close()
+
+// 逐块接收并打印
+ for {
+    chunk, err := stream.Recv()
+    if err != nil {
+        if errors.Is(err, io.EOF) {
+            break
+        }
+        log.Fatal(&quot;接收失败: %v&quot;, err)
+    }
+    // 打印内容（打字机效果）
+    fmt.Print(chunk.Content)
+    fmt.Println(&quot;\n\n=== 完成 ===&quot;)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#986801;--shiki-dark:#D19A66">1.</span><span style="color:#383A42;--shiki-dark:#C678DD"> -</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> chatModel</span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">2.</span><span style="color:#E45649;--shiki-dark:#E06C75"> searchTool</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> utils</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">    &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"search"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"搜索信息"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        ParamsOneOf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewParamsOneOfByParams</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ParameterInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">          "query"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            Type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"string"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#50A14F;--shiki-dark:#98C379">"搜索关键词"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            Required</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }),</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">ctx </span><span style="color:#C18401;--shiki-dark:#E5C07B">context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">params </span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    query</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> params</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"query"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">].(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // 模拟搜索结果</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    result</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Sprintf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"找到关于 '</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">' 的信息: Go 是 Google 开发的编程语言，以并发和简洁著称。"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">query</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">[工具执行] search(</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">)</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">query</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E06C75"> result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">agent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> react</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewAgent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">react</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">AgentConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ToolCallingModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">chatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ToolsConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#C18401;--shiki-dark:#E5C07B">compose</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolsNodeConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Tools</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#C18401;--shiki-dark:#E5C07B">tool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">BaseTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">searchTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"创建 Agent 失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 流式调用</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">messages</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Message</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"请告诉我 Go 语言的特点"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"=== 用户: 请告诉我 Go 语言的特点 ===</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"Agent: "</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> agent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">messages</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"流式生成失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">defer</span><span style="color:#E45649;--shiki-dark:#E06C75"> stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Close</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 逐块接收并打印</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD"> for</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    chunk</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> stream</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Recv</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#E45649;--shiki-dark:#E06C75"> errors</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Is</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">io</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">EOF</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            break</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"接收失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    // 打印内容（打字机效果）</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Print</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">chunk</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Content</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n\n</span><span style="color:#50A14F;--shiki-dark:#98C379">=== 完成 ==="</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h4 id="项目实战-餐厅点餐系统">项目实战 : 餐厅点餐系统</h4><pre data-code="// 餐厅数据结构
+type Restaurant struct {
+    ID       string   `json:&quot;id&quot;`
+    Name     string   `json:&quot;name&quot;`
+    Location string   `json:&quot;location&quot;`
+    Cuisine  string   `json:&quot;cuisine&quot;`
+    Rating   float64  `json:&quot;rating&quot;`
+    Tags     []string `json:&quot;tags&quot;`
+}
+type Dish struct {
+    Name   string  `json:&quot;name&quot;`
+    Price  float64 `json:&quot;price&quot;`
+    Desc   string  `json:&quot;desc&quot;`
+    Spicy  bool    `json:&quot;spicy&quot;`
+}
+
+var restaurantDB = []Restaurant {
+  {
+    ID:      &quot;r1&quot;,
+    Name:    &quot;川香阁&quot;,
+    Location: &quot;北京&quot;,
+    Cuisine:  &quot;川菜&quot;,
+    Rating:   4.8,
+    Tags:     []string{&quot;辣&quot;, &quot;正宗&quot;, &quot;环境好&quot;},
+  },
+  {
+    ID:      &quot;r2&quot;,
+    Name:    &quot;粤味轩&quot;,
+    Location: &quot;北京&quot;,
+    Cuisine:  &quot;粤菜&quot;,
+    Rating:   4.6,
+    Tags:     []string{&quot;清淡&quot;, &quot;海鲜&quot;, &quot;精致&quot;},
+  },
+}
+
+var dishDB = map[string][]Dish{
+  &quot;r1&quot;: {
+    {Name: &quot;水煮鱼&quot;, Price: 88, Desc: &quot;鲜嫩鱼肉，麻辣鲜香&quot;, Spicy: true},
+    {Name: &quot;宫保鸡丁&quot;, Price: 48, Desc: &quot;经典川菜，香辣可口&quot;, Spicy: true},
+    {Name: &quot;蒜泥白肉&quot;, Price: 38, Desc: &quot;肥而不腻，蒜香浓郁&quot;, Spicy: false},
+  },
+
+&quot;r2&quot;: {
+    {Name: &quot;清蒸鲈鱼&quot;, Price: 128, Desc: &quot;鱼肉鲜嫩，原汁原味&quot;, Spicy: false},
+    {Name: &quot;白切鸡&quot;, Price: 68, Desc: &quot;皮爽肉滑，鸡味浓郁&quot;, Spicy: false},
+    {Name: &quot;广式烧鹅&quot;, Price: 98, Desc: &quot;皮脆肉嫩，香味四溢&quot;, Spicy: false},
+  },
+}
+func main(){
+  -1. ctx + chatModel 创建 ; 
+  -2. 调用工具
+   //1.餐厅查询
+   restaurantTool := utils.NewTool(
+    &amp;schema.ToolInfo{
+        Name: &quot;query_restaurants&quot;,
+        Desc: &quot;根据条件查询餐厅信息（位置、菜系、是否辣）&quot;,
+        ParamsOneOf: schema.NewParamsOneOfByParams(map[string]*schema.ParameterInfo{
+            &quot;location&quot;: {
+                Type:     &quot;string&quot;,
+                Desc:     &quot;城市位置，例如：北京、上海&quot;,
+                Required: false,
+            },
+            &quot;cuisine&quot;: {
+                Type:     &quot;string&quot;,
+                Desc:     &quot;菜系类型，例如：川菜、粤菜&quot;,
+                Required: false,
+            },
+            &quot;spicy&quot;: {
+                Type:     &quot;boolean&quot;,
+                Desc:     &quot;是否要辣的&quot;,
+                Required: false,
+            },
+        }),
+    },
+  func(ctx context.Context, params map[string]any) (string, error) {
+    fmt.Printf(&quot;\n[工具执行] query_restaurants\n&quot;)
+
+    var results []Restaurant
+    location, _ := params[&quot;location&quot;].(string)
+    cuisine, _ := params[&quot;cuisine&quot;].(string)
+    spicy, _ := params[&quot;spicy&quot;].(bool)
+
+    for _, r := range restaurantDB {
+        match := true
+        if location != &quot;&quot; &amp;&amp; r.Location != location {
+            match = false
+        }
+        if cuisine != &quot;&quot; &amp;&amp; r.Cuisine != cuisine {
+            match = false
+        }
+        if spicy {
+            hasSpicy := false
+            for _, tag := range r.Tags {
+                if tag == &quot;辣&quot; {
+                    hasSpicy = true
+                        break
+            }
+        }
+        if !hasSpicy {
+            match = false
+        }
+    }
+    if match {
+        results = append(results, r)
+        }
+    }
+    resultJSON, _ := json.Marshal(results)
+    return string(resultJSON), nil
+  },
+)
+  //2.查询菜品
+  dishTool := utils.NewTool(
+    &amp;schema.ToolInfo{
+        Name: &quot;query_dishes&quot;,
+        Desc: &quot;查询指定餐厅的菜品信息（需要餐厅ID）&quot;,
+        ParamsOneOf: schema.NewParamsOneOfByParams(map[string]*schema.ParameterInfo{
+            &quot;restaurant_id&quot;: {
+                Type:     &quot;string&quot;,
+                Desc:     &quot;餐厅ID&quot;,
+                Required: true,
+            },
+        }),
+    },
+   func(ctx context.Context,params map[string]any)(string,error) {
+        restaurantID := params[&quot;restaurant_id&quot;].(string)
+        fmt.Printf(&quot;\n[工具执行] query_dishes(restaurant_id=%s)\n&quot;, restaurantID)
+
+        dishes, exists := dishDB[restaurantID]
+        if !exists {
+            return `{&quot;error&quot;: &quot;餐厅不存在&quot;}`, nil
+        }
+
+        resultJSON, _ := json.Marshal(dishes)
+        return string(resultJSON), nil
+     } , 
+  )
+
+  // 创建 React Agent
+  agent, err := react.NewAgent(ctx, &amp;react.AgentConfig{
+    ToolCallingModel: chatModel,
+    ToolsConfig: compose.ToolsNodeConfig{
+        Tools: []tool.BaseTool{restaurantTool, dishTool},
+    },
+})
+if err != nil {
+    log.Fatalf(&quot;创建 Agent 失败: %v&quot;, err)
+}
+
+  // 使用 Agent
+  messages := []*schema.Message{
+    schema.UserMessage(&quot;我在北京，想吃辣一点的，给我推荐几家餐厅和特色菜&quot;),
+}
+  fmt.Println(&quot;=== 用户：我在北京，想吃辣一点的，给我推荐几家餐厅和特色菜 ===&quot;)
+
+  response, err := agent.Generate(ctx, messages)
+  if err != nil {
+      log.Fatalf(&quot;生成失败: %v&quot;, err)
+  }
+  fmt.Printf(&quot;\n=== Agent 回答 ===\n%s\n&quot;, response.Content)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 餐厅数据结构</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Restaurant</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">       string</span><span style="color:#50A14F;--shiki-dark:#98C379">   `json:"id"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">     string</span><span style="color:#50A14F;--shiki-dark:#98C379">   `json:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Location</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379">   `json:"location"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Cuisine</span><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#50A14F;--shiki-dark:#98C379">   `json:"cuisine"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Rating</span><span style="color:#A626A4;--shiki-dark:#C678DD">   float64</span><span style="color:#50A14F;--shiki-dark:#98C379">  `json:"rating"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Tags</span><span style="color:#383A42;--shiki-dark:#ABB2BF">     []</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"tags"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dish</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">   string</span><span style="color:#50A14F;--shiki-dark:#98C379">  `json:"name"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Price</span><span style="color:#A626A4;--shiki-dark:#C678DD">  float64</span><span style="color:#50A14F;--shiki-dark:#98C379"> `json:"price"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Desc</span><span style="color:#A626A4;--shiki-dark:#C678DD">   string</span><span style="color:#50A14F;--shiki-dark:#98C379">  `json:"desc"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Spicy</span><span style="color:#A626A4;--shiki-dark:#C678DD">  bool</span><span style="color:#50A14F;--shiki-dark:#98C379">    `json:"spicy"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> restaurantDB</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#E45649;--shiki-dark:#E06C75">Restaurant</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:      </span><span style="color:#50A14F;--shiki-dark:#98C379">"r1"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"川香阁"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Location</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"北京"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Cuisine</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span><span style="color:#50A14F;--shiki-dark:#98C379">"川菜"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Rating</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#986801;--shiki-dark:#D19A66">4.8</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Tags</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     []</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#50A14F;--shiki-dark:#98C379">"辣"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"正宗"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"环境好"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:      </span><span style="color:#50A14F;--shiki-dark:#98C379">"r2"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#50A14F;--shiki-dark:#98C379">"粤味轩"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Location</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"北京"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Cuisine</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span><span style="color:#50A14F;--shiki-dark:#98C379">"粤菜"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Rating</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#986801;--shiki-dark:#D19A66">4.6</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Tags</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     []</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#50A14F;--shiki-dark:#98C379">"清淡"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"海鲜"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"精致"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> dishDB</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">][]</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dish</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "r1"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"水煮鱼"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Price</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">88</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"鲜嫩鱼肉，麻辣鲜香"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"宫保鸡丁"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Price</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">48</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"经典川菜，香辣可口"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"蒜泥白肉"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Price</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">38</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"肥而不腻，蒜香浓郁"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">"r2"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"清蒸鲈鱼"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Price</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">128</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"鱼肉鲜嫩，原汁原味"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"白切鸡"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Price</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">68</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"皮爽肉滑，鸡味浓郁"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"广式烧鹅"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Price</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">98</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"皮脆肉嫩，香味四溢"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">Spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">  -</span><span style="color:#986801;--shiki-dark:#D19A66">1.</span><span style="color:#E45649;--shiki-dark:#E06C75"> ctx</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> chatModel</span><span style="color:#E45649;--shiki-dark:#E06C75"> 创建</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> ; </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">  -</span><span style="color:#986801;--shiki-dark:#D19A66">2.</span><span style="color:#E45649;--shiki-dark:#E06C75"> 调用工具</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //1.餐厅查询</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">   restaurantTool</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> utils</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">    &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"query_restaurants"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"根据条件查询餐厅信息（位置、菜系、是否辣）"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        ParamsOneOf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewParamsOneOfByParams</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ParameterInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">            "location"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"string"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"城市位置，例如：北京、上海"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Required</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            },</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">            "cuisine"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"string"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"菜系类型，例如：川菜、粤菜"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Required</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            },</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">            "spicy"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"boolean"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"是否要辣的"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Required</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">false</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">ctx</span><span style="color:#C18401;--shiki-dark:#E5C07B"> context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">params</span><span style="color:#A626A4;--shiki-dark:#C678DD"> map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">[工具执行] query_restaurants</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    var</span><span style="color:#E45649;--shiki-dark:#E06C75"> results</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Restaurant</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    location</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> params</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"location"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">].(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    cuisine</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> params</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"cuisine"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">].(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> params</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"spicy"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">].(</span><span style="color:#A626A4;--shiki-dark:#C678DD">bool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    for</span><span style="color:#E45649;--shiki-dark:#E06C75"> _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">r</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> range</span><span style="color:#E45649;--shiki-dark:#E06C75"> restaurantDB</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        match</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#986801;--shiki-dark:#D19A66"> true</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#E45649;--shiki-dark:#E06C75"> location</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#50A14F;--shiki-dark:#98C379"> ""</span><span style="color:#383A42;--shiki-dark:#56B6C2"> &#x26;&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75"> r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Location</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#E45649;--shiki-dark:#E06C75"> location</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            match</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> false</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#E45649;--shiki-dark:#E06C75"> cuisine</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#50A14F;--shiki-dark:#98C379"> ""</span><span style="color:#383A42;--shiki-dark:#56B6C2"> &#x26;&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75"> r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Cuisine</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#E45649;--shiki-dark:#E06C75"> cuisine</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            match</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> false</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#E45649;--shiki-dark:#E06C75"> spicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            hasSpicy</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#986801;--shiki-dark:#D19A66"> false</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            for</span><span style="color:#E45649;--shiki-dark:#E06C75"> _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">tag</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> range</span><span style="color:#E45649;--shiki-dark:#E06C75"> r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Tags</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                if</span><span style="color:#E45649;--shiki-dark:#E06C75"> tag</span><span style="color:#383A42;--shiki-dark:#56B6C2"> ==</span><span style="color:#50A14F;--shiki-dark:#98C379"> "辣"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                    hasSpicy</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> true</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">                        break</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !</span><span style="color:#E45649;--shiki-dark:#E06C75">hasSpicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            match</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> false</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    if</span><span style="color:#E45649;--shiki-dark:#E06C75"> match</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        results</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> append</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">results</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    resultJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">results</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">resultJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //2.查询菜品</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  dishTool</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> utils</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">    &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"query_dishes"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"查询指定餐厅的菜品信息（需要餐厅ID）"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        ParamsOneOf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewParamsOneOfByParams</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ParameterInfo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">            "restaurant_id"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"string"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Desc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"餐厅ID"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">                Required</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">   func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">ctx</span><span style="color:#C18401;--shiki-dark:#E5C07B"> context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">params</span><span style="color:#A626A4;--shiki-dark:#C678DD"> map</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span><span style="color:#C18401;--shiki-dark:#E5C07B">any</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        restaurantID</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> params</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"restaurant_id"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">].(</span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">[工具执行] query_dishes(restaurant_id=</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#50A14F;--shiki-dark:#98C379">)</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">restaurantID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        dishes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">exists</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> dishDB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#E45649;--shiki-dark:#E06C75">restaurantID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        if</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !</span><span style="color:#E45649;--shiki-dark:#E06C75">exists</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">            return</span><span style="color:#50A14F;--shiki-dark:#98C379"> `{"error": "餐厅不存在"}`</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        resultJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">_</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> json</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Marshal</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">dishes</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">resultJSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">     } , </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  )</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // 创建 React Agent</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  agent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> react</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewAgent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">react</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">AgentConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ToolCallingModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">chatModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ToolsConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#C18401;--shiki-dark:#E5C07B">compose</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">ToolsNodeConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">        Tools</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#C18401;--shiki-dark:#E5C07B">tool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">BaseTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">restaurantTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">dishTool</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatalf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"创建 Agent 失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // 使用 Agent</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  messages</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Message</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    schema</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">UserMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"我在北京，想吃辣一点的，给我推荐几家餐厅和特色菜"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"=== 用户：我在北京，想吃辣一点的，给我推荐几家餐厅和特色菜 ==="</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> agent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Generate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">messages</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Fatalf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"生成失败: </span><span style="color:#986801;--shiki-dark:#D19A66">%v</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Printf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">=== Agent 回答 ===</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#986801;--shiki-dark:#D19A66">%s</span><span style="color:#0184BC;--shiki-dark:#56B6C2">\n</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">response</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Content</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="section"></h2>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-281487502","config":{"title":"ReAct Agent：推理与工具调用","tags":["Goland","GO-Agent"],"date":"2026-08-15T12:18:14.000Z","createdAt":"2026-08-15T12:18:14.000Z","updatedAt":"2026-08-18T08:42:00.000Z","contentUpdatedAt":"2026-08-18T08:42:00.000Z","firstPublishedAt":"2026-08-15T12:18:42.638Z","publishedAt":"2026-08-18T08:42:00.000Z","summary":"简介React Agent 是一种能够推理（Reasoning）和行动（Acting）循环的智能代理。它能够：1. 🟢 理解用户的意图 2. 🔍 规划需要使用哪些工具 3. ⚙️ 执行工具调用 4. 📊 分析工具返回的结果 5. 💡 生成最终答复React 循环流程用户输入 ↓ [思考...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":281487502,"slug":"rgag556u163nok0v","directory":["GO-Agent","React Agent 智能代理"],"status":1,"empty":false,"bodySha256":"49eafc71641467836a60ad72c0ab476ce7e2a810c71cde0ad82ede30df4e5595","missingImageReferences":[]}},"html":"$17","toc":[{"id":"简介","text":"简介","level":2},{"id":"react-循环流程","text":"React 循环流程","level":3},{"id":"react-对比-chatmodel","text":"React 对比 ChatModel","level":3},{"id":"基础的示例-简单的-react-agent","text":"基础的示例 : 简单的 React Agent","level":4},{"id":"流式输出","text":"流式输出","level":3},{"id":"项目实战-餐厅点餐系统","text":"项目实战 : 餐厅点餐系统","level":4},{"id":"section","text":"","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-281487502","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

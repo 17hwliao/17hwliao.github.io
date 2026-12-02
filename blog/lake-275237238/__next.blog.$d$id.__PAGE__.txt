@@ -1,37 +1,90 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-275237238","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T241b,<h1 id="最全-protoc-编译命令逐字段详解gogrpc-专用">最全 protoc 编译命令逐字段详解（Go+gRPC 专用）</h1><p>命令原样：</p>
+<p>bash</p>
+<p>运行</p>
+<pre data-code="protoc -I . --go_out=. --go_opt=paths=source_relative --go-grpc_out=. --go-grpc_opt=paths=source_relative stream.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#986801;--shiki-dark:#D19A66"> -I</span><span style="color:#50A14F;--shiki-dark:#98C379"> .</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_opt=paths=source_relative</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_opt=paths=source_relative</span><span style="color:#50A14F;--shiki-dark:#98C379"> stream.proto</span></span></code></pre><hr>
+<h2 id="1-整体结构">1. 整体结构</h2><p>plaintext</p>
+<pre data-code="protoc [通用参数] [插件输出参数] 你的文件.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> [通用参数] [插件输出参数] 你的文件.proto</span></span></code></pre><hr>
+<h1 id="2-逐个参数详解">2. 逐个参数详解</h1><h2 id="1protoc">1）<code>protoc</code></h2><p>协议缓冲区<strong>主编译程序</strong>，核心命令，必须最先写。</p>
+<h2 id="2-i">2）<code>-I .</code></h2><p><strong>全称：--include_path</strong> 简写：<code>-I</code> 作用：<strong>指定 proto 文件搜索根目录</strong></p>
+<ul>
+<li><code>.</code> = 当前执行命令的<strong>所在文件夹</strong></li>
+<li>当 proto 里写 <code>import &quot;xxx.proto&quot;</code>，就会从 <code>-I</code> 指定目录开始找</li>
+<li>可写多个：<code>-I ./dir1 -I ./dir2</code></li>
+<li>报错 <code>file not found</code> 90% 是 <code>-I</code> 路径不对</li>
+</ul>
+<h2 id="3--goout">3）<code>--go_out=.</code></h2><ul>
+<li><code>--go_out</code>：调用 <strong>Go 语言代码生成插件</strong></li>
+<li><code>=.</code>：<strong>生成的 .pb.go 文件输出到当前目录</strong></li>
+<li>等价：<code>--go_out=输出目录</code></li>
+</ul>
+<h2 id="4--gooptpathssourcerelative">4）<code>--go_opt=paths=source_relative</code></h2><p><code>--go_opt</code>：给 <strong>go 插件</strong>传配置选项<code>paths=source_relative</code><strong>核心作用：生成代码路径跟随 proto 源码路径</strong> 举例： 你文件在 <code>a/b/c.proto</code> 不加这个：生成到<strong>同级包路径</strong> 加了这个：<strong>在哪写 proto，代码就生成在哪</strong> 日常开发<strong>必加</strong>，解决包路径混乱。</p>
+<h2 id="5--go-grpcout">5）<code>--go-grpc_out=.</code></h2><p>调用 <strong>gRPC 专用代码生成插件</strong> 生成带服务注册、客户端调用、grpc 接口方法的代码<code>=.</code> 同样输出到当前目录</p>
+<h2 id="6--go-grpcoptpathssourcerelative">6）<code>--go-grpc_opt=paths=source_relative</code></h2><p>给 <strong>grpc 插件</strong>也开启「源码相对路径」 和上面 go_opt 配套成对使用，缺一容易路径错乱。</p>
+<h2 id="7最后-streamproto">7）最后 <code>stream.proto</code></h2><p><strong>你要编译的 proto 源文件</strong></p>
+<ul>
+<li>单个文件：直接写文件名</li>
+<li>多个文件：空格隔开 <code>a.proto b.proto</code></li>
+<li>批量编译整个文件夹：<code>*.proto</code></li>
+</ul>
+<hr>
+<h1 id="3-最简记忆固定模板以后直接抄">3. 最简记忆固定模板（以后直接抄）</h1><h2 id="单文件编译最常用">单文件编译（最常用）</h2><p>bash</p>
+<p>运行</p>
+<pre data-code="protoc -I . --go_out=. --go_opt=paths=source_relative --go-grpc_out=. --go-grpc_opt=paths=source_relative 你的文件.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#986801;--shiki-dark:#D19A66"> -I</span><span style="color:#50A14F;--shiki-dark:#98C379"> .</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_opt=paths=source_relative</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_opt=paths=source_relative</span><span style="color:#50A14F;--shiki-dark:#98C379"> 你的文件.proto</span></span></code></pre><h2 id="同目录全部-proto-一键编译">同目录全部 proto 一键编译</h2><p>bash</p>
+<p>运行</p>
+<pre data-code="protoc -I . --go_out=. --go_opt=paths=source_relative --go-grpc_out=. --go-grpc_opt=paths=source_relative *.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#986801;--shiki-dark:#D19A66"> -I</span><span style="color:#50A14F;--shiki-dark:#98C379"> .</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_opt=paths=source_relative</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_opt=paths=source_relative</span><span style="color:#E45649;--shiki-dark:#E5C07B"> *</span><span style="color:#50A14F;--shiki-dark:#98C379">.proto</span></span></code></pre><h2 id="子目录编译比如-serviceproto-文件夹">子目录编译（比如 service_proto 文件夹）</h2><p>bash</p>
+<p>运行</p>
+<pre data-code="protoc -I . --go_out=. --go_opt=paths=source_relative --go-grpc_out=. --go-grpc_opt=paths=source_relative service_proto/*.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#986801;--shiki-dark:#D19A66"> -I</span><span style="color:#50A14F;--shiki-dark:#98C379"> .</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_opt=paths=source_relative</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_opt=paths=source_relative</span><span style="color:#50A14F;--shiki-dark:#98C379"> service_proto/</span><span style="color:#E45649;--shiki-dark:#E5C07B">*</span><span style="color:#50A14F;--shiki-dark:#98C379">.proto</span></span></code></pre><hr>
+<h1 id="4-高频报错对应参数解决">4. 高频报错对应参数解决</h1><ol>
+<li><strong>import 找不到文件</strong> → 改 <code>-I</code> 指向项目根目录</li>
+<li><strong>生成 go 文件跑到别处</strong> → 缺少 <code>paths=source_relative</code></li>
+<li><strong>只有结构体，没有 grpc 服务方法</strong> → 少写 <code>--go-grpc_out</code></li>
+<li><strong>包导入路径错乱</strong> → 两个 <code>paths=source_relative</code> 必须成对</li>
+</ol>
+<hr>
+<h1 id="5-精简缩写版日常最快">5. 精简缩写版（日常最快）</h1><p>bash</p>
+<p>运行</p>
+<pre data-code="protoc -I. --go_out=. --go-grpc_out=. --go_opt=paths=source_relative --go-grpc_opt=paths=source_relative *.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#986801;--shiki-dark:#D19A66"> -I.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_opt=paths=source_relative</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_opt=paths=source_relative</span><span style="color:#E45649;--shiki-dark:#E5C07B"> *</span><span style="color:#50A14F;--shiki-dark:#98C379">.proto</span></span></code></pre><p>去掉空格不影响功能。</p>
+<hr>
+<h1 id="6-总结一句话背诵">6. 总结一句话背诵</h1><p><code>protoc</code> 编译程序<code>-I</code> 找依赖目录<code>--go_out</code> 生成 go 结构体<code>--go-grpc_out</code> 生成 grpc 服务代码<code>paths=source_relative</code> 路径跟着源码走 最后写上你要编译的 proto 文件</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275237238","config":{"title":"Protobuf：protoc 编译参数","tags":["Goland","gRPC架构"],"date":"2026-06-25T13:25:54.000Z","createdAt":"2026-06-25T13:25:54.000Z","updatedAt":"2026-06-25T13:27:34.000Z","contentUpdatedAt":"2026-06-25T13:27:33.000Z","firstPublishedAt":"2026-06-25T13:26:18.736Z","publishedAt":"2026-06-25T13:27:33.000Z","summary":"最全 protoc 编译命令逐字段详解（Go+gRPC 专用）命令原样：bash运行protoc -I . --go_out=. --go_opt=paths=source_relative --go-grpc_out=. --go-grpc_opt=paths=source_relative...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275237238,"slug":"qexzlhrf56hq111b","directory":["gRPC架构","proto文件编译"],"status":1,"empty":false,"bodySha256":"b9d8182bf51d0aa4ddf716d515e6707a0bab34a65bfac66cdc2d1bd2c0f71297","missingImageReferences":[]}},"html":"$17","toc":[{"id":"最全-protoc-编译命令逐字段详解gogrpc-专用","text":"最全 protoc 编译命令逐字段详解（Go\\+gRPC 专用）","level":1},{"id":"1-整体结构","text":"1\\. 整体结构","level":2},{"id":"2-逐个参数详解","text":"2\\. 逐个参数详解","level":1},{"id":"1protoc","text":"1）`protoc`","level":2},{"id":"2-i","text":"2）`-I .`","level":2},{"id":"3--goout","text":"3）`--go_out=.`","level":2},{"id":"4--gooptpathssourcerelative","text":"4）`--go_opt=paths=source_relative`","level":2},{"id":"5--go-grpcout","text":"5）`--go-grpc_out=.`","level":2},{"id":"6--go-grpcoptpathssourcerelative","text":"6）`--go-grpc_opt=paths=source_relative`","level":2},{"id":"7最后-streamproto","text":"7）最后 `stream.proto`","level":2},{"id":"3-最简记忆固定模板以后直接抄","text":"3\\. 最简记忆固定模板（以后直接抄）","level":1},{"id":"单文件编译最常用","text":"单文件编译（最常用）","level":2},{"id":"同目录全部-proto-一键编译","text":"同目录全部 proto 一键编译","level":2},{"id":"子目录编译比如-serviceproto-文件夹","text":"子目录编译（比如 service\\_proto 文件夹）","level":2},{"id":"4-高频报错对应参数解决","text":"4\\. 高频报错对应参数解决","level":1},{"id":"5-精简缩写版日常最快","text":"5\\. 精简缩写版（日常最快）","level":1},{"id":"6-总结一句话背诵","text":"6\\. 总结一句话背诵","level":1}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-275237238","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

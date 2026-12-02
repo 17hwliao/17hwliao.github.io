@@ -1,37 +1,615 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-274158928","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T19ae7,<p>xuexi在学习mysql多表关系的时候</p>
+<p>我们都知道有一对一关系，一对多关系，多对多关系</p>
+<p>我们不按照gorm的BelongsTo和Has Many去理解</p>
+<p>而是从实际场景去理解</p>
+<h2 id="一对一关系">一对一关系</h2><p>只要：</p>
+<ul>
+<li>子表有 <code>UserID</code>（主表名 + ID）</li>
+<li>主表有 <code>Detail UserDetail</code></li>
+</ul>
+<p>垂直分表 :</p>
+<p>用户与用户详情是很明显的一对一关系</p>
+<p>那么需要怎么表示这种一对一关系呢</p>
+<p>在mysql里面，需要在另一种表里面增加一个字段</p>
+<p>例如 user表和user_detail表</p>
+<p>那么就需要在user_detail表中增加一个user_id字段</p>
+<p>或者在user表中新增user_detail_id字段</p>
+<p>这个字段我们把它称之为外键字段</p>
+<p>在一对一关系里面，外键字段随便在哪一张表里面都行</p>
+<p>在gorm里面如何表示？</p>
+<pre data-code="package main
+
+import (
+  &quot;fmt&quot;
+  &quot;gorm.io/driver/mysql&quot;
+  &quot;gorm.io/gorm&quot; 
+)
+
+var DB *gorm.DB
+
+type UserModel struct {
+  ID   int64
+  Name string `gorm:&quot;size:32&quot;`
+  Age  int
+}
+
+type UserDetailModel struct {
+  ID        int64
+  UserID    int64
+  UserModel UserModel `gorm:&quot;foreignKey:UserID&quot;`   //会生成实体外键  
+  Email     string    `gorm:&quot;size:64&quot;`
+}
+
+func init() {
+  db, err := gorm.Open(mysql.Open(&quot;root:root@tcp(127.0.0.1:3306)/gorm_new_db?charset=utf8mb4&amp;parseTime=True&amp;loc=Local&quot;), &amp;gorm.Config{})
+  if err != nil {
+    fmt.Println(err)
+    return
+  }
+  DB = db
+}
+
+func migrate() {
+  err := DB.AutoMigrate(&amp;UserModel{}, &amp;UserDetailModel{})
+  if err != nil {
+    fmt.Println(err)
+    return
+  }
+  fmt.Println(&quot;表结构生成成功&quot;)
+}
+
+func main() {
+  migrate()
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#C18401;--shiki-dark:#E5C07B"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "fmt"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "gorm.io/driver/mysql"</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">  "gorm.io/gorm"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> DB</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">DB</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">   int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserDetailModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">        int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserID</span><span style="color:#A626A4;--shiki-dark:#C678DD">    int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserModel</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"foreignKey:UserID"`</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   //会生成实体外键  </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Email</span><span style="color:#A626A4;--shiki-dark:#C678DD">     string</span><span style="color:#50A14F;--shiki-dark:#98C379">    `gorm:"size:64"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> init</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">mysql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"root:root@tcp(127.0.0.1:3306)/gorm_new_db?charset=utf8mb4&#x26;parseTime=True&#x26;loc=Local"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> db</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> migrate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">AutoMigrate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}, </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserDetailModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"表结构生成成功"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  migrate</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>这种方式会生成实体外键，如果是个人使用的话，有外键会好一点，它可以做一些数据约束</p>
+<p>如果不需要生成实体外键，则可以进行如下配置</p>
+<pre data-code="db, err := gorm.Open(mysql.Open(dsn), &amp;gorm.Config{
+  DisableForeignKeyConstraintWhenMigrating: true,  // 不生成实体外键
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">mysql</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Open</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">dsn</span><span style="color:#383A42;--shiki-dark:#ABB2BF">), </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Config</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DisableForeignKeyConstraintWhenMigrating</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,  </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 不生成实体外键</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><p>那么针对这个表结构</p>
+<p>//普通结构体直接互相使用需要使用指针来替换 ;</p>
+<p>UserModel 中的UserDetailModel 属于反向引用</p>
+<p>UserDetailModel 中的UserModel 属于正向引用</p>
+<pre data-code="type UserModel struct {
+  ID   int64
+  Name string `gorm:&quot;size:32&quot;`
+  Age  int
+  UserDetailModel *UserDetailModel `gorm:&quot;foreignKey:UserID&quot;`
+}
+
+type UserDetailModel struct {
+  ID        int64
+  UserID    int64
+  UserModel UserModel `gorm:&quot;foreignKey:UserID&quot;`
+  Email     string    `gorm:&quot;size:64&quot;`
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">   int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">  int</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserDetailModel</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserDetailModel</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"foreignKey:UserID"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserDetailModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">        int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserID</span><span style="color:#A626A4;--shiki-dark:#C678DD">    int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserModel</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"foreignKey:UserID"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Email</span><span style="color:#A626A4;--shiki-dark:#C678DD">     string</span><span style="color:#50A14F;--shiki-dark:#98C379">    `gorm:"size:64"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>那么增删改查怎么操作呢？</p>
+<h3 id="插入数据">插入数据</h3><p>先插入user，再插入user_detail</p>
+<pre data-code="DB.Create(&amp;UserModel{
+  Name: &quot;枫枫&quot;,
+  UserDetailModel: &amp;UserDetailModel{
+    Email: &quot;xxx@qq.com&quot;,
+  },
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserDetailModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserDetailModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Email</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"xxx@qq.com"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><p>给已有的user插入user_detail</p>
+<pre data-code="err :=  DB.Create(&amp;UserDetailModel
+{
+  //UserModel: &amp;models.UserModel{ID:14} , 
+  UserID: 2,   //配置连接
+  Email:  &quot;zzz@qq.com&quot;, 
+}).Error" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">UserDetailModel</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //UserModel: &#x26;models.UserModel{ID:14} , </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,   </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//配置连接</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Email</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span><span style="color:#50A14F;--shiki-dark:#98C379">"zzz@qq.com"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}).</span><span style="color:#E45649;--shiki-dark:#E06C75">Error</span></span></code></pre><p>知道user，插入user_detail</p>
+<pre data-code="var user UserModel
+DB.Take(&amp;user, 2)
+
+DB.Create(&amp;UserDetailModel{
+  UserModel: user,
+  Email:     &quot;zzz@qq.com&quot;,
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserDetailModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Email</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:     </span><span style="color:#50A14F;--shiki-dark:#98C379">"zzz@qq.com"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><h3 id="查询数据">查询数据</h3><pre data-code="// 根据用户查用户详情
+var user UserModel
+DB.Preload(&quot;UserDetailModel&quot;).Take(&amp;user, 2)
+fmt.Println(user.Name, user.UserDetailModel.Email)
+
+// 根据用户详情查用户
+var userDetail UserDetailModel
+DB.Preload(&quot;UserModel&quot;).Take(&amp;userDetail, &quot;user_id = ?&quot;, 2)
+fmt.Println(userDetail.Email, userDetail.UserModel.Name)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 根据用户查用户详情</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"UserDetailModel"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserDetailModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Email</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 根据用户详情查用户</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> userDetail</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserDetailModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"UserModel"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">userDetail</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"user_id = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">userDetail</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Email</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">userDetail</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>重点是Preload预加载 , 先创建对象 , 对象内部的参数实现预加载后(注意这里如果是指针 , 不可以从空指针中查询数据, 会出现panic报错, 查询后使用Take得到数据, )</p>
+<p>Preload (&quot;关联名&quot;) 功能</p>
+<p><strong>预加载关联数据 = 一次性把「主表数据 + 关联外键表数据」一起查出来</strong> 解决 <strong>N+1 查询问题</strong></p>
+<h3 id="删除数据">删除数据</h3><p>针对多表关系下的删除</p>
+<p>情况就有所不同了</p>
+<p>一般会涉及到关联删除</p>
+<p>例如用户和用户详情，如果用户被删除了，那么用户详情就没必要留着了，需要级联删除</p>
+<p>这里注意软删除 :</p>
+<p>当结构体中使用了DeleteAt time.Time 使用 Delete() 就不会出现数据被真实删除的情况 ;</p>
+<p>这时候使用Unscoped() : 可以实现取消过滤, 查出全部的数据 ;</p>
+<pre data-code="var user UserModel
+  DB.Take(&amp;user, 2) 
+  DB.Select(&quot;UserDetailModel&quot;).Delete(&amp;user)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>var user UserModel</span></span>
+<span class="line"><span>  DB.Take(&#x26;user, 2) </span></span>
+<span class="line"><span>  DB.Select("UserDetailModel").Delete(&#x26;user)</span></span></code></pre><p>但是还有些是不需要级联删除的，需要把对应的外键给设置为Null</p>
+<p>一句话：<strong>因为 GORM 的 Select (&quot;关联名&quot;).Delete (&amp; 主记录) 是「应用层级联删除」</strong>—— 它会<strong>自动按外键条件，把你选中的那些关联表记录一起删掉</strong>，不是只删外键引用，而是<strong>连带删关联行</strong>。</p>
+<p><strong>专门用来操作 结构体里的关联关系</strong>，只<strong>改关联绑定关系，不删除主表 / 子表整条数据</strong></p>
+<p>一句话总结</p>
+<p><code>Association(&quot;关联字段名&quot;)</code> = <strong>管理两表之间的绑定关系</strong> 只改<strong>外键字段</strong>，<strong>不删任何一行数据</strong></p>
+<pre data-code="var user UserModel
+DB.Take(&amp;user, 1)
+DB.Delete(&amp;user)
+DB.Model(&amp;user).Association(&quot;UserDetailModel&quot;).Clear()" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> user</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Delete</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"UserDetailModel"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Clear</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span></code></pre><p>这两种情况都是很常见的关联删除，可以有更简单的方式实现</p>
+<p>除了使用gorm自带的关联联删功能 , 可以直接使用set null 实现删除字段 ;</p>
+<p>先删清关联直接可以实现互换</p>
+<p>这个本质上其实还是使用的 数据库层面上的关联的逻辑 ;</p>
+<pre data-code="type UserModel struct {
+  ID              int64
+  Name            string `gorm:&quot;size:32&quot;`
+  Age             int
+  UserDetailModel *UserDetailModel `gorm:&quot;foreignKey:UserID;constraint:OnDelete:CASCADE&quot;`  // CASCADE   或者  SET NULL
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">              int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">            string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Age</span><span style="color:#A626A4;--shiki-dark:#C678DD">             int</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserDetailModel</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserDetailModel</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"foreignKey:UserID;constraint:OnDelete:CASCADE"`</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // CASCADE   或者  SET NULL</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>前提得生成实体外键才行，而且修改关系之后要重新删掉实体外键再生成</p>
+<h2 id="一对多关系舔狗与女神版">一对多关系（舔狗与女神版）</h2><p>生活中的一对多就更多了</p>
+<p>用户与文章</p>
+<p>舔狗与女神</p>
+<p>班级与学生</p>
+<pre data-code="type Girl struct {
+  ID      int64
+  Name    string `gorm:&quot;size:32&quot;`
+  BoyList []Boy  `gorm:&quot;foreignKey:GirlID&quot;` 
+}
+
+type Boy struct {
+  ID     int64
+  GirlID int64 
+  Name   string `gorm:&quot;size:32&quot;`
+  Girl   Girl   `gorm:&quot;foreignKey:GirlID&quot;`
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">      int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">    string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  BoyList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#50A14F;--shiki-dark:#98C379">  `gorm:"foreignKey:GirlID"`</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Boy</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">     int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  GirlID</span><span style="color:#A626A4;--shiki-dark:#C678DD"> int64</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">   string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Girl</span><span style="color:#C18401;--shiki-dark:#E5C07B">   Girl</span><span style="color:#50A14F;--shiki-dark:#98C379">   `gorm:"foreignKey:GirlID"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>那么对应Girl来说，Body就是她拥有的，叫Has Many</p>
+<p>对应Boy来说，Girl就是他的归属，叫Belongs To</p>
+<p>那么一对多的增删改查又该怎么做呢？</p>
+<h3 id="插入数据-2">插入数据</h3><p>创建一个女神，连带几个舔狗</p>
+<pre data-code="DB.Create(&amp;Girl{
+  Name: &quot;娜娜&quot;,
+  BoyList: []Boy{
+    {Name: &quot;张三&quot;},
+    {Name: &quot;王五&quot;},
+  },
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"娜娜"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  BoyList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"张三"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"王五"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><p>创建一个女神, 选中一个舔狗 ;</p>
+<pre data-code="err := DB.Create(&amp;models.GirlModel{
+    Name : &quot;newgirl&quot; , 
+    BoyList : []models.BoyModel{
+       {ID : 2} ,  
+    } , 
+}).Error" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">GirlModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> : </span><span style="color:#50A14F;--shiki-dark:#98C379">"newgirl"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    BoyList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> : []</span><span style="color:#C18401;--shiki-dark:#E5C07B">models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">BoyModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">       {</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> : </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">} ,  </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    } , </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}).</span><span style="color:#E45649;--shiki-dark:#E06C75">Error</span></span></code></pre><p>创建boy，然后自带女神</p>
+<pre data-code="DB.Create(&amp;Boy{
+    Name: &quot;枫枫&quot;,
+    Girl: Girl{
+      Name: &quot;露露&quot;,
+    },
+  })" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#C18401;--shiki-dark:#E5C07B">Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span></code></pre><p>创建Boy，然后关联已有女神</p>
+<pre data-code="var girl Girl
+DB.Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+
+DB.Create(&amp;Boy{
+  Name: &quot;李四&quot;,
+  Girl: girl,
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> girl</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"李四"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><h3 id="关联查询">关联查询</h3><p>查女神，连带把他的舔狗也查出来</p>
+<pre data-code="var girl Girl
+  DB.Preload(&quot;BoyList&quot;).Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+  fmt.Println(girl)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> girl</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>带条件的Preload</p>
+<pre data-code="girl = Girl{}
+  DB.Preload(&quot;BoyList&quot;, &quot;name = ?&quot;, &quot;枫枫&quot;).Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+  fmt.Println(girl)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"枫枫"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>查女神的舔狗列表</p>
+<pre data-code="girl = Girl{}
+  DB.Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+  var bodyList []Boy
+  DB.Model(girl).Association(&quot;BoyList&quot;).Find(&amp;bodyList)
+  fmt.Println(bodyList)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> bodyList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Find</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">bodyList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">bodyList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>查女神的舔狗总数</p>
+<pre data-code="count := DB.Model(girl).Association(&quot;BoyList&quot;).Count()
+  fmt.Println(count)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">count</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Count</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">count</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h3 id="关联操作">关联操作</h3><p>1，2号不舔了，换成了3号</p>
+<pre data-code="var b3 = Boy{
+  ID: 3,
+}
+girl := Girl{}
+DB.Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+
+DB.Model(&amp;girl).Association(&quot;BoyList&quot;).Replace([]Boy{b3})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> b3</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Replace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">b3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><p>都不舔了</p>
+<pre data-code="girl := Girl{}
+  DB.Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+  DB.Model(&amp;girl).Association(&quot;BoyList&quot;).Clear()" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Clear</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span></code></pre><p>1，3号又开始舔了</p>
+<pre data-code="girl := Girl{}
+  DB.Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+  DB.Model(&amp;girl).Association(&quot;BoyList&quot;).Append([]Boy{{ID: 1}, {ID: 3}})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Append</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{{</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}, {</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}})</span></span></code></pre><p>只有3号退出了</p>
+<pre data-code="girl := Girl{}
+  DB.Take(&amp;girl, &quot;name = ?&quot;, &quot;露露&quot;)
+  DB.Model(&amp;girl).Association(&quot;BoyList&quot;).Delete([]Boy{{ID: 3}})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"name = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"露露"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">girl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"BoyList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Delete</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#C18401;--shiki-dark:#E5C07B">Boy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{{</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}})</span></span></code></pre><h2 id="多对多关系">多对多关系</h2><p>生活中多对多关系就更多了</p>
+<p>文章和标签</p>
+<p>书和作者</p>
+<p>舔狗和女神</p>
+<p>多对多关系就必须借助第三张表来进行关联</p>
+<p>例如文章和 标签</p>
+<table class="ne-table" id="dxS58"><tbody><tr><td width="250"></td><td width="250"></td><td width="250"></td></tr><tr><td width="250"><p class="ne-p" id="uff78ced2"><span class="ne-text">id</span></p></td><td width="250"><p class="ne-p" id="ucc1674ad"><span class="ne-text">article_id</span></p></td><td width="250"><p class="ne-p" id="u1a8f4b60"><span class="ne-text">tag_id</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u59cc9ec5"><span class="ne-text">1</span></p></td><td width="250"><p class="ne-p" id="u9bcafc28"><span class="ne-text">1</span></p></td><td width="250"><p class="ne-p" id="uf7b43c39"><span class="ne-text">1</span></p></td></tr><tr><td width="250"><p class="ne-p" id="ub9b5f9f3"><span class="ne-text">2</span></p></td><td width="250"><p class="ne-p" id="uc7c59644"><span class="ne-text">1</span></p></td><td width="250"><p class="ne-p" id="u6f4e653e"><span class="ne-text">2</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u4d3c5a04"><span class="ne-text">3</span></p></td><td width="250"><p class="ne-p" id="u3bd8c5ac"><span class="ne-text">2</span></p></td><td width="250"><p class="ne-p" id="ub073c3af"><span class="ne-text">1</span></p></td></tr></tbody></table>
+
+<p>很容易看出来，文章1有两个标签，分别是1和2，文章2有一个标签是1</p>
+<p>所以在gorm中，如何实现呢？</p>
+<pre data-code="type Article struct {
+  ID      int64
+  Title   string `gorm:&quot;size:32&quot;`
+  TagList []Tag  `gorm:&quot;many2many:article_tags;&quot;`
+}
+
+type Tag struct {
+  ID          int64
+  Title       int64     `gorm:&quot;size:32&quot;`
+  ArticleList []Article `gorm:&quot;many2many:article_tags;&quot;`
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Article</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">      int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Title</span><span style="color:#A626A4;--shiki-dark:#C678DD">   string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  TagList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Tag</span><span style="color:#50A14F;--shiki-dark:#98C379">  `gorm:"many2many:article_tags;"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Tag</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">          int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Title</span><span style="color:#A626A4;--shiki-dark:#C678DD">       int64</span><span style="color:#50A14F;--shiki-dark:#98C379">     `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ArticleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Article</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"many2many:article_tags;"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h3 id="插入数据-3">插入数据</h3><p>创建文章，并创建标签</p>
+<pre data-code="article := Article{Title: &quot;文章1&quot;, TagList: []Tag{
+    {Title: &quot;go&quot;},
+    {Title: &quot;python&quot;},
+  }}
+  DB.Create(&amp;article)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">article</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Article</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"文章1"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">TagList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Tag</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"go"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"python"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">article</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>创建文章，选择已有标签</p>
+<pre data-code="tagIDList := []int64{1, 2}
+  var tagList []Tag
+  DB.Find(&amp;tagList, &quot;id in ?&quot;, tagIDList)
+
+  DB.Create(&amp;Article{
+    Title:   &quot;文章2&quot;,
+    TagList: tagList,
+  })" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">tagIDList</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#A626A4;--shiki-dark:#C678DD">int64</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  var</span><span style="color:#E45649;--shiki-dark:#E06C75"> tagList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Tag</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Find</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">tagList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"id in ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">tagIDList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Article</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:   </span><span style="color:#50A14F;--shiki-dark:#98C379">"文章2"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    TagList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">tagList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span></code></pre><h3 id="关联查询-2">关联查询</h3><p>查文章列表，并把标签带出来</p>
+<pre data-code="var articleList []Article
+  DB.Preload(&quot;TagList&quot;).Find(&amp;articleList)
+  fmt.Println(articleList)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> articleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Article</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"TagList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Find</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">articleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">articleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><h3 id="关联操作-2">关联操作</h3><p>更新一篇文章的标签列表</p>
+<pre data-code="var article Article
+  DB.Take(&amp;article, &quot;title = ?&quot;, &quot;文章1&quot;)
+
+  DB.Model(&amp;article).Association(&quot;TagList&quot;).Replace([]Tag{
+    {ID: 1},
+    {Title: &quot;后端&quot;},
+  })" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> article</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Article</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Take</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">article</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"title = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"文章1"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">article</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Association</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"TagList"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Replace</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([]</span><span style="color:#C18401;--shiki-dark:#E5C07B">Tag</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"后端"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span></code></pre><h3 id="自定义第三张表">自定义第三张表</h3><p>以用户收藏文章为例</p>
+<p>就是用户与文章的多对多关系</p>
+<p>如果用默认的第三张表，用户想知道什么时候收藏的某一篇文章，就没办法了</p>
+<p>表结构</p>
+<pre data-code="type UserModel struct {
+  ID              int64
+  Name            string
+  CollArticleList []Article1Model `gorm:&quot;many2many:user2_article_models;joinForeignKey:UserID;JoinReferences:ArticleID&quot;`
+}
+type ArticleModel struct {
+  ID    int64
+  Title string `gorm:&quot;size:32&quot;`
+  /如果后期需要实现反向查询的功能的时候需要加下方的字段 
+  /CollArticle1List []User1Model `gorm:&quot;many2many:user2_article_models;joinForeignKey:ArticleID;JoinReferences:UserID&quot;`
+}
+type User2ArticleModel struct {
+//创建主键 + 外键 ; 
+  UserID       int64        `gorm:&quot;primaryKey&quot;`
+  UserModel    UserModel    `gorm:&quot;foreignKey:UserID&quot;`
+  ArticleID    int64        `gorm:&quot;primaryKey&quot;`
+  ArticleModel ArticleModel `gorm:&quot;foreignKey:ArticleID&quot;`
+  CreatedAt    time.Time    `json:&quot;createdAt&quot;`
+}
+
+② joinForeignKey:ArticleID
+含义：中间表里，保存「当前模型」ID 的字段叫什么。
+你现在写在 User 结构体里
+当前模型 = User
+joinForeignKey:ArticleID → ❗❌ 名字写反了，容易搞混！
+正确理解方式（最稳记忆）：
+joinForeignKey = 中间表里 → 「本表」的外键字段名
+本表是 User → 中间表里存 UserID 的字段 → 默认叫 user_id
+你写 ArticleID 会让中间表用 article_id 存 User 的 ID，逻辑别扭但语法允许
+
+③ joinReferences:UserID
+含义：中间表里，保存「对方模型」ID 的字段叫什么。
+对方模型是 ArticleModel
+joinReferences:UserID → 中间表里存 Article ID 的字段叫 user_id
+同样：名字写反了，只是能跑而已" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">              int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">            string</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  CollArticleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">Article1Model</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"many2many:user2_article_models;joinForeignKey:UserID;JoinReferences:ArticleID"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> ArticleModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ID</span><span style="color:#A626A4;--shiki-dark:#C678DD">    int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Title</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"size:32"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">  /</span><span style="color:#C18401;--shiki-dark:#E5C07B">如果后期需要实现反向查询的功能的时候需要加下方的字段</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">  /</span><span style="color:#E45649;--shiki-dark:#E06C75">CollArticle1List</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">User1Model</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"many2many:user2_article_models;joinForeignKey:ArticleID;JoinReferences:UserID"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> User2ArticleModel</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//创建主键 + 外键 ; </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserID</span><span style="color:#A626A4;--shiki-dark:#C678DD">       int64</span><span style="color:#50A14F;--shiki-dark:#98C379">        `gorm:"primaryKey"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  UserModel</span><span style="color:#C18401;--shiki-dark:#E5C07B">    UserModel</span><span style="color:#50A14F;--shiki-dark:#98C379">    `gorm:"foreignKey:UserID"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ArticleID</span><span style="color:#A626A4;--shiki-dark:#C678DD">    int64</span><span style="color:#50A14F;--shiki-dark:#98C379">        `gorm:"primaryKey"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  ArticleModel</span><span style="color:#C18401;--shiki-dark:#E5C07B"> ArticleModel</span><span style="color:#50A14F;--shiki-dark:#98C379"> `gorm:"foreignKey:ArticleID"`</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  CreatedAt</span><span style="color:#C18401;--shiki-dark:#E5C07B">    time</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Time</span><span style="color:#50A14F;--shiki-dark:#98C379">    `json:"createdAt"`</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">② </span><span style="color:#E45649;--shiki-dark:#E06C75">joinForeignKey</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span><span style="color:#E45649;--shiki-dark:#E06C75">ArticleID</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">含义</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">中间表里</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">保存</span><span style="color:#383A42;--shiki-dark:#ABB2BF">「</span><span style="color:#E45649;--shiki-dark:#E06C75">当前模型</span><span style="color:#383A42;--shiki-dark:#ABB2BF">」</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#E45649;--shiki-dark:#E06C75"> 的字段叫什么</span><span style="color:#383A42;--shiki-dark:#ABB2BF">。</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">你现在写在</span><span style="color:#E45649;--shiki-dark:#E06C75"> User</span><span style="color:#E45649;--shiki-dark:#E06C75"> 结构体里</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">当前模型</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> User</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">joinForeignKey</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span><span style="color:#E45649;--shiki-dark:#E06C75">ArticleID</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> → ❗❌ </span><span style="color:#E45649;--shiki-dark:#E06C75">名字写反了</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">容易搞混</span><span style="color:#383A42;--shiki-dark:#ABB2BF">！</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">正确理解方式</span><span style="color:#383A42;--shiki-dark:#ABB2BF">（</span><span style="color:#E45649;--shiki-dark:#E06C75">最稳记忆</span><span style="color:#383A42;--shiki-dark:#ABB2BF">）：</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">joinForeignKey</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> 中间表里</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> → 「</span><span style="color:#E45649;--shiki-dark:#E06C75">本表</span><span style="color:#383A42;--shiki-dark:#ABB2BF">」</span><span style="color:#E45649;--shiki-dark:#E06C75">的外键字段名</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">本表是</span><span style="color:#E45649;--shiki-dark:#E06C75"> User</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> → </span><span style="color:#E45649;--shiki-dark:#E06C75">中间表里存</span><span style="color:#E45649;--shiki-dark:#E06C75"> UserID</span><span style="color:#E45649;--shiki-dark:#E06C75"> 的字段</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> → </span><span style="color:#E45649;--shiki-dark:#E06C75">默认叫</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">你写</span><span style="color:#E45649;--shiki-dark:#E06C75"> ArticleID</span><span style="color:#E45649;--shiki-dark:#E06C75"> 会让中间表用</span><span style="color:#E45649;--shiki-dark:#E06C75"> article_id</span><span style="color:#E45649;--shiki-dark:#E06C75"> 存</span><span style="color:#E45649;--shiki-dark:#E06C75"> User</span><span style="color:#E45649;--shiki-dark:#E06C75"> 的</span><span style="color:#E45649;--shiki-dark:#E06C75"> ID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">逻辑别扭但语法允许</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">③ </span><span style="color:#E45649;--shiki-dark:#E06C75">joinReferences</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span><span style="color:#E45649;--shiki-dark:#E06C75">UserID</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">含义</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">中间表里</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">保存</span><span style="color:#383A42;--shiki-dark:#ABB2BF">「</span><span style="color:#E45649;--shiki-dark:#E06C75">对方模型</span><span style="color:#383A42;--shiki-dark:#ABB2BF">」</span><span style="color:#E45649;--shiki-dark:#E06C75">ID</span><span style="color:#E45649;--shiki-dark:#E06C75"> 的字段叫什么</span><span style="color:#383A42;--shiki-dark:#ABB2BF">。</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">对方模型是</span><span style="color:#E45649;--shiki-dark:#E06C75"> ArticleModel</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">joinReferences</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span><span style="color:#E45649;--shiki-dark:#E06C75">UserID</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> → </span><span style="color:#E45649;--shiki-dark:#E06C75">中间表里存</span><span style="color:#E45649;--shiki-dark:#E06C75"> Article</span><span style="color:#E45649;--shiki-dark:#E06C75"> ID</span><span style="color:#E45649;--shiki-dark:#E06C75"> 的字段叫</span><span style="color:#E45649;--shiki-dark:#E06C75"> user_id</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">同样</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span><span style="color:#E45649;--shiki-dark:#E06C75">名字写反了</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">只是能跑而已</span></span></code></pre><p>重点是many2many:生成表的名称要和第三张表的名称要对上</p>
+<p>然后joinForeignKey对应的是本表的ID，例如用户表的joinForeignKey就是UserID</p>
+<p>JoinReferences对应的是对方表的ID，用户表的JoinReferences就是ArticleID</p>
+<p>然后就是要添加SetupJoinTable，不然是不会走第三张表的创建钩子</p>
+<pre data-code="// 必须要加这个才会走第三张表的创建钩子
+  DB.SetupJoinTable(&amp;UserModel{}, &quot;CollArticleList&quot;, &amp;User2ArticleModel{})" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>// 必须要加这个才会走第三张表的创建钩子</span></span>
+<span class="line"><span>  DB.SetupJoinTable(&#x26;UserModel{}, "CollArticleList", &#x26;User2ArticleModel{})</span></span></code></pre><p>然后创建，删除就和之前是一样的了</p>
+<pre data-code="DB.Create(&amp;UserModel{
+  Name: &quot;张三&quot;,
+  CollArticleList: []ArticleModel{
+    {Title: &quot;文章1&quot;},
+    {Title: &quot;文章2&quot;},
+  },
+})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Create</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"张三"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  CollArticleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: []</span><span style="color:#C18401;--shiki-dark:#E5C07B">ArticleModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"文章1"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    {</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"文章2"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">},</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><pre data-code="var user UserModel
+DB.Take(&amp;user)
+DB.Select(&quot;CollArticleList&quot;).Delete(&amp;user)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>var user UserModel</span></span>
+<span class="line"><span>DB.Take(&#x26;user)</span></span>
+<span class="line"><span>DB.Select("CollArticleList").Delete(&#x26;user)</span></span></code></pre><p>查询</p>
+<p>查询不能直接用Preload了，因为Preload出来的是对方表，是没有收藏时间的</p>
+<p>所以常规操作是直接查第三张表</p>
+<p>先要实现预加载前面的一二张表, 最后查询的信息从第三章表中获取 ;</p>
+<pre data-code="type UserCollArticleResponse struct {
+    Name         string
+    UserID       int64
+    ArticleTitle string
+    ArticleID    int64
+    Date         time.Time
+  }
+
+var userID = 4
+var userArticleList []models.User2ArticleModel
+var collList []UserCollArticleResponse
+global.DB.Preload(&quot;UserModel&quot;).Preload(&quot;ArticleModel&quot;).Find(&amp;userArticleList, &quot;user_id = ?&quot;, userID)
+for _, model := range userArticleList {
+  collList = append(collList, UserCollArticleResponse{
+    Name:         model.UserModel.Name,
+    UserID:       model.UserID,
+    ArticleTitle: model.ArticleModel.Title,
+    ArticleID:    model.ArticleID,
+    Date:         model.CreatedAt,
+  })
+}
+fmt.Println(collList) " data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">type</span><span style="color:#C18401;--shiki-dark:#E5C07B"> UserCollArticleResponse</span><span style="color:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#A626A4;--shiki-dark:#C678DD">         string</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserID</span><span style="color:#A626A4;--shiki-dark:#C678DD">       int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ArticleTitle</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ArticleID</span><span style="color:#A626A4;--shiki-dark:#C678DD">    int64</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Date</span><span style="color:#C18401;--shiki-dark:#E5C07B">         time</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Time</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> userID</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 4</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> userArticleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">models</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">User2ArticleModel</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">var</span><span style="color:#E45649;--shiki-dark:#E06C75"> collList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> []</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCollArticleResponse</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">global</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"UserModel"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Preload</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"ArticleModel"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Find</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#C678DD">&#x26;</span><span style="color:#E45649;--shiki-dark:#E06C75">userArticleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"user_id = ?"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">userID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">for</span><span style="color:#E45649;--shiki-dark:#E06C75"> _</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> range</span><span style="color:#E45649;--shiki-dark:#E06C75"> userArticleList</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  collList</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> append</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">collList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#C18401;--shiki-dark:#E5C07B">UserCollArticleResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:         </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    UserID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:       </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ArticleTitle</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ArticleModel</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    ArticleID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:    </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">ArticleID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    Date</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:         </span><span style="color:#E45649;--shiki-dark:#E06C75">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">CreatedAt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  })</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">collList</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span></span></code></pre><h4 id="清除关联关系">清除关联关系</h4><p>注意下面的这些命令是不会删除 初始信息的那两张表的 :</p>
+<p>global.DB.Model(&amp;user).Association(&quot;CollArticlelist &quot;).Clear() ;</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-274158928","config":{"title":"GORM：表关联与预加载","tags":["Goland","GORM"],"date":"2026-06-16T14:15:29.000Z","createdAt":"2026-06-16T14:15:29.000Z","updatedAt":"2026-06-21T14:00:02.000Z","contentUpdatedAt":"2026-06-21T13:59:38.000Z","firstPublishedAt":"2026-06-16T14:17:44.473Z","publishedAt":"2026-06-21T14:00:02.000Z","summary":"xuexi在学习mysql多表关系的时候我们都知道有一对一关系，一对多关系，多对多关系我们不按照gorm的BelongsTo和Has Many去理解","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":274158928,"slug":"wpfsksxw7fy3v9y9","directory":["GORM","表结构"],"status":1,"empty":false,"bodySha256":"6cf465d984703b6976506f06cd8f1f693794b51f45add220e54ec8fc607b9593","missingImageReferences":[]}},"html":"$17","toc":[{"id":"一对一关系","text":"一对一关系","level":2},{"id":"插入数据","text":"插入数据","level":3},{"id":"查询数据","text":"查询数据","level":3},{"id":"删除数据","text":"删除数据","level":3},{"id":"一对多关系舔狗与女神版","text":"一对多关系（舔狗与女神版）","level":2},{"id":"插入数据-2","text":"插入数据","level":3},{"id":"关联查询","text":"关联查询","level":3},{"id":"关联操作","text":"关联操作","level":3},{"id":"多对多关系","text":"多对多关系","level":2},{"id":"插入数据-3","text":"插入数据","level":3},{"id":"关联查询-2","text":"关联查询","level":3},{"id":"关联操作-2","text":"关联操作","level":3},{"id":"自定义第三张表","text":"自定义第三张表","level":3},{"id":"清除关联关系","text":"清除关联关系","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-274158928","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

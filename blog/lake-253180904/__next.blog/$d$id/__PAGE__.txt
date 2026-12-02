@@ -1,37 +1,107 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1b:"ViewportBoundary"
 1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
 1d:"MetadataBoundary"
 1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+1f:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-253180904","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:Tc73,<ul>
+<li>栈和队列</li>
+</ul>
+<p>接口之间的继承关系 : Deque&lt;T&gt;( 双端队列 ) -&gt; Queue&lt;T&gt;( 队列 ) -&gt; Collection&lt;T&gt; -&gt; Iterable&lt;T&gt; ( 实现迭代器的创建方法的接口 ) { 子类 -&gt; 父类 }</p>
+<ol>
+<li>LinkedList实现的接口 :</li>
+</ol>
+<p>List&lt;T&gt;</p>
+<p>Deque&lt;T&gt;</p>
+<p>Cloneable</p>
+<p>java.io.Serializable ;</p>
+<ol start="2">
+<li>ArrayList实现的接口 :</li>
+</ol>
+<p>List&lt;T&gt;</p>
+<p>RandomAccess</p>
+<p>Cloneable</p>
+<p>java.io.Serializable ;</p>
+<p>数组 和 栈的具体实现 : LinkedList创建</p>
+<p>接口中实现的队列操作 :</p>
+<p>boolean add( T t ) 尾插( LIst也是尾插 ) , 插入失败会抛出异常 ;</p>
+<p>boolean offer 添加 , 但插入失败不会抛出异常</p>
+<p>T remove() 实现移除 队首元素 : 队列为空 , 抛出异常 ;</p>
+<p>T poll() : 移除队首元素 , 队列为空 , return null ;</p>
+<p>T elements() ; 获取队首元素 ; 队列为空时抛出异常 ;</p>
+<p>T peek() 获取队首元素 , 队列为空 , return null ;</p>
+<ul>
+<li>双端队列Deque :</li>
+</ul>
+<p>队首插 : addFrist(T t ) ;</p>
+<p>队尾插 : addLast(T t ) ;</p>
+<p>offer替换add实现即可 ;</p>
+<p>队首移除 : T removeFrist() ;</p>
+<p>队尾移除 : T removeLast() ;</p>
+<p>poll 替换 remove即可 ;</p>
+<p>get + Frist / Last 实现在双端队列的前后获取数值 ;</p>
+<p>peek替换get即可 ;</p>
+<p>新增方法 : Boolean类型 :</p>
+<p>removeFristOccurrence(T t )实现删除第一个出现的指定元素 ;</p>
+<p>removeLastOccurrence( T t )实现删除最后一次出现的指定元素 ;</p>
+<p>可以实现 栈 的push() , pop() 操作 ;</p>
+<p>生成反向迭代器单向迭代 , 后 -&gt; 前遍历 : Iterator&lt;T&gt; descendingIterator( ); 基本没有区别 , while实现迭代的条件也不会发生改变 ;</p>
+<p>优先级队列 :</p>
+<p>Queue&lt;Integer&gt;queue = new PriorityQueue&lt;&gt;((i1 , i2 )-&gt; i2 - i1) ; 自定义实现出队的先后顺序 ;</p>
+<p>queue.offer() ;</p>
+<p>queue.offer() ;</p>
+<ul>
+<li>Set集合</li>
+</ul>
+<p>Set集合基本就是直接从Collection继承来的方法 ( List , queue , deque ), 但对方法有更加特殊的定义 ; 不会维护顺序</p>
+<p>内部方法全为继承</p>
+<p>自动实现去重 ; Set&lt;String&gt; set = new HashSet&lt;&gt;() ;</p>
+<p>HashSet&lt;&gt;() 方法是使用哈希表进行实现 : 不支持随机访问 , 按数据的哈希值进行存储实现 ;</p>
+<p>发生哈希冲突 , 使用链表形式 拼接;</p>
+<p>在实现add , remove都是直接将元素本身传入进行操作 ;</p>
+<p>输出: 直接输出set即可 ;</p>
+<p>实现在Set中实现维持顺序 : 会自动维护</p>
+<p>使用 LinkedHashSet ;</p>
+<p>底层不再是哈希map, 而是 Linked 哈希 Map</p>
+<p>可以借用链表实现记忆传值的顺序 ;</p>
+<p>但本质还是哈希 , 就是不可以实现下标访问 ;</p>
+<ul>
+<li>TreeSet: 在元素插入时进行排序 ;</li>
+</ul>
+<p>可以自己定义排序顺序 , 本身的排序是按照数字的大小来排序 ;</p>
+<p>Set&lt;Integer&gt; set = new TreeSet&lt;&gt;((i1 ,i2 ) -&gt; i2 -i1) ;</p>
+<p>set.add( 数字 ) ;</p>
+<p>可以实现按序</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-253180904","config":{"title":"Java 集合：栈、队列、Deque 与 Set","tags":["JAVA","java学习路线"],"date":"2026-01-15T01:16:42.000Z","createdAt":"2026-01-15T01:16:42.000Z","updatedAt":"2026-01-15T05:48:01.000Z","contentUpdatedAt":"2026-01-15T05:47:34.000Z","firstPublishedAt":"2026-01-15T01:17:05.564Z","publishedAt":"2026-01-15T05:48:00.000Z","summary":"栈和队列接口之间的继承关系 : Deque( 双端队列 ) -&gt; Queue( 队列 ) -&gt; Collection -&gt; Iterable ( 实现迭代器的创建方法的接口 ) { 子类 -&gt; 父类 }LinkedList实现的接口 : List Deque...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":253180904,"slug":"bouc5815841sc32c","directory":["java学习路线","基础语法学习","第十八天学习"],"status":1,"empty":false,"bodySha256":"0b46e497580a186b03fbebf91ad831ad8b819f160c37fa7932cb9f0c1959dba9","missingImageReferences":[]}},"html":"$17","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}],"$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-253180904","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"FsRMWgDbfAHPElOd_Q9F9"}
+23:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+22:true
 e:300
+24:null
 e:C
-20:0
+21:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
+20:"$undefined"
 1a:"$undefined"

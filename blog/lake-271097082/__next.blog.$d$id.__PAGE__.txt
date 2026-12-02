@@ -1,37 +1,77 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-271097082","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T1993,<p>安装下载适用 Gin 框架 :</p>
+<pre data-code="go get -u github.com/gin-gonic/gin" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#986801;--shiki-dark:#D19A66"> -u</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/gin-gonic/gin</span></span></code></pre><p>type H map[string]interface{} 内部提前封装</p>
+<ul>
+<li>内层 JSON 里的 code：业务自定义码</li>
+</ul>
+<p>作用：描述业务逻辑执行结果。</p>
+<p>HTTP 状态码太少，无法区分复杂业务场景，所以前后端约定一套自定义编码，前端根据这个码 做 页面交互、逻辑跳转。</p>
+<p>约定示例（通用规则）</p>
+<p>200 = 业务成功</p>
+<p>1001 = 账号不存在</p>
+<p>1002 = 密码错误</p>
+<p>1003 = 权限不足</p>
+<ul>
+<li>实现对 any 这种泛型的 传空, 由于前端要写为 gin.H{} 或者是 map[string]{}</li>
+</ul>
+<p>使用 GIn 切换到Release 发布状态 :</p>
+<p>gin.SetMode(&quot;release&quot;)</p>
+<p>使用 GET 的基本模式</p>
+<p>r := gin.Default() ; 创建并初始化 Gin 引擎实例</p>
+<pre data-code="等价于：
+go
+运行
+r := gin.New()
+r.Use(gin.Logger(), gin.Recovery())
+● gin.New()：纯空引擎，无中间件
+● gin.Logger()：日志中间件，打印请求日志
+● gin.Recovery()：崩溃恢复，panic 不导致服务宕机" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">等价于</span><span style="color:#383A42;--shiki-dark:#ABB2BF">：</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">go</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">运行</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">r</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Use</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Logger</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(), </span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Recovery</span><span style="color:#383A42;--shiki-dark:#ABB2BF">())</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()：</span><span style="color:#E45649;--shiki-dark:#E06C75">纯空引擎</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">无中间件</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Logger</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()：</span><span style="color:#E45649;--shiki-dark:#E06C75">日志中间件</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">打印请求日志</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">● </span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Recovery</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()：</span><span style="color:#E45649;--shiki-dark:#E06C75">崩溃恢复</span><span style="color:#383A42;--shiki-dark:#ABB2BF">，</span><span style="color:#E45649;--shiki-dark:#E06C75">panic</span><span style="color:#E45649;--shiki-dark:#E06C75"> 不导致服务宕机</span></span></code></pre><pre data-code="r.GET(&quot;/索引地址&quot; , 处理函数(c *gin.Context){})
+*gin.Context     Gin 框架的核心上下文对象  " data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">GET</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/索引地址"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , </span><span style="color:#4078F2;--shiki-dark:#61AFEF">处理函数</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){})</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#E45649;--shiki-dark:#E06C75">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Context</span><span style="color:#E45649;--shiki-dark:#E06C75">     Gin</span><span style="color:#E45649;--shiki-dark:#E06C75"> 框架的核心上下文对象</span><span style="color:#383A42;--shiki-dark:#ABB2BF">  </span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-271097082","config":{"title":"Gin 入门：引擎与响应状态码","tags":["Goland","Gin-Web框架"],"date":"2026-05-24T03:18:47.000Z","createdAt":"2026-05-24T03:18:47.000Z","updatedAt":"2026-05-29T14:55:56.000Z","contentUpdatedAt":"2026-05-28T04:59:35.000Z","firstPublishedAt":"2026-05-24T03:19:02.666Z","publishedAt":"2026-05-28T04:59:35.000Z","summary":"安装下载适用 Gin 框架 : go get -u github.com/gin-gonic/gintype H map[string]interface{} 内部提前封装","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":271097082,"slug":"xwpfp9ueb0tgxznh","directory":["Gin-Web框架","gin响应"],"status":1,"empty":false,"bodySha256":"adcebdfe6a5d4858d38434f46f4e673497901a5eb87f1985397ca9f1d649b14f","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-271097082","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

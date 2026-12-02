@@ -1,37 +1,512 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-280554822","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T129a6,<h1 id="casbin-适配详解渡隅-v1-作业版">Casbin 适配详解：渡隅 V1 / 作业版</h1><p>这次不是用 Casbin 替换 JWT，而是让两者分工：</p>
+<pre data-code="JWT：证明“当前请求是谁发出的”
+Casbin：判断“这个人能不能访问这个接口”
+Service：判断“这个人能不能操作这一条具体数据”" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>JWT：证明“当前请求是谁发出的”</span></span>
+<span class="line"><span>Casbin：判断“这个人能不能访问这个接口”</span></span>
+<span class="line"><span>Service：判断“这个人能不能操作这一条具体数据”</span></span></code></pre><p>例如用户 <code>user:5</code> 请求取消活动 <code>id=12</code>：</p>
+<pre data-code="1. JWT 解析出 userID = 5
+2. Casbin 判断 user:5 是否有取消活动接口的权限
+3. ActivityService 判断 activity.created_id 是否等于 5
+4. 两层都通过，才真正取消活动" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>1. JWT 解析出 userID = 5</span></span>
+<span class="line"><span>2. Casbin 判断 user:5 是否有取消活动接口的权限</span></span>
+<span class="line"><span>3. ActivityService 判断 activity.created_id 是否等于 5</span></span>
+<span class="line"><span>4. 两层都通过，才真正取消活动</span></span></code></pre><p>这样可以防止两类问题：</p>
+<ul>
+<li>普通用户直接调用创建、发布接口；</li>
+<li>一个主办方调用接口去修改、取消别人的活动。</li>
+</ul>
+<hr>
+<h2 id="一当前角色设计">一、当前角色设计</h2><p>当前版本有三个实际使用的 Casbin 角色：</p>
+<table class="ne-table" id="Pe4Ci"><tbody><tr><td width="250"><p class="ne-p" id="u9c91202d"><span class="ne-text">Casbin 角色</span></p></td><td width="250"><p class="ne-p" id="uf11871ff"><span class="ne-text">角色含义</span></p></td><td width="250"><p class="ne-p" id="ua5a47072"><span class="ne-text">能力</span></p></td></tr><tr><td width="250"><p class="ne-p" id="ubb8391d9"><code class="ne-code"><span class="ne-text">ordinary_user</span></code></p></td><td width="250"><p class="ne-p" id="u4581d130"><span class="ne-text">普通登录用户</span></p></td><td width="250"><p class="ne-p" id="u179fef39"><span class="ne-text">查看自己的资料、绑定手机号、查看自己的报名记录</span></p></td></tr><tr><td width="250"><p class="ne-p" id="udd77e496"><code class="ne-code"><span class="ne-text">verified_user</span></code></p></td><td width="250"><p class="ne-p" id="uf6e542ec"><span class="ne-text">已绑定合法手机号的报名者</span></p></td><td width="250"><p class="ne-p" id="ua7802a64"><span class="ne-text">报名、取消自己的报名</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u2e19d4af"><code class="ne-code"><span class="ne-text">organizer</span></code></p></td><td width="250"><p class="ne-p" id="ub7be21c2"><span class="ne-text">已认证后的主办方角色</span></p></td><td width="250"><p class="ne-p" id="u83259703"><span class="ne-text">创建、编辑、发布、取消自己的活动，查看报名名单</span></p></td></tr></tbody></table>
+
+<p>注意：绑定手机号后，同一个用户会同时拥有：</p>
+<pre data-code="ordinary_user
+verified_user
+organizer" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>ordinary_user</span></span>
+<span class="line"><span>verified_user</span></span>
+<span class="line"><span>organizer</span></span></code></pre><p>所以你原来的“已认证用户可以创建和认领任务”逻辑仍然成立，只是权限现在由 Casbin 明确管理。</p>
+<p>目前没有给任何用户自动授予全局 <code>admin</code>。后续真的需要管理员后台时，再为指定用户增加：</p>
+<pre data-code="g, user:1, admin" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g, user:1, admin</span></span></code></pre><p>并添加管理员策略即可。</p>
+<hr>
+<h1 id="二第一步安装依赖">二、第一步：安装依赖</h1><p>两个项目都已加入：</p>
+<pre data-code="go get github.com/casbin/casbin/v3 github.com/casbin/gorm-adapter/v3" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/casbin/casbin/v3</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/casbin/gorm-adapter/v3</span></span></code></pre><p>作用：</p>
+<pre data-code="github.com/casbin/casbin/v3
+    Casbin 核心授权引擎
+
+github.com/casbin/gorm-adapter/v3
+    让 Casbin 使用已有 GORM + PostgreSQL 保存策略" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>github.com/casbin/casbin/v3</span></span>
+<span class="line"><span>    Casbin 核心授权引擎</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>github.com/casbin/gorm-adapter/v3</span></span>
+<span class="line"><span>    让 Casbin 使用已有 GORM + PostgreSQL 保存策略</span></span></code></pre><p>当前版本写入 <code>go.mod</code> 的核心依赖是：</p>
+<pre data-code="github.com/casbin/casbin/v3 v3.11.0
+github.com/casbin/gorm-adapter/v3 v3.41.0" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>github.com/casbin/casbin/v3 v3.11.0</span></span>
+<span class="line"><span>github.com/casbin/gorm-adapter/v3 v3.41.0</span></span></code></pre><p>你不需要额外创建第二个 PostgreSQL 数据库。Casbin 直接使用现在的 <code>duyu</code> 数据库。</p>
+<hr>
+<h1 id="三第二步理解-casbin-模型文件">三、第二步：理解 Casbin 模型文件</h1><p>新增文件：</p>
+<p>[casbin_model.conf](C:\\Users\\17hwliao\\Desktop\\Duyu\\configs\\casbin_model.conf)</p>
+<p>内容：</p>
+<pre data-code="[request_definition]
+r = sub, obj, act
+
+[policy_definition]
+p = sub, obj, act
+
+[role_definition]
+g = _, _
+
+[policy_effect]
+e = some(where (p.eft == allow))
+
+[matchers]
+m = g(r.sub, p.sub) &amp;&amp; keyMatch2(r.obj, p.obj) &amp;&amp; r.act == p.act" data-language="ini" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[request_definition]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">r</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> sub, obj, act</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[policy_definition]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">p</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> sub, obj, act</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[role_definition]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">g</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> _, _</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[policy_effect]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">e</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> some(where (</span><span style="color:#E45649;--shiki-dark:#C678DD">p.eft</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379">= allow))</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[matchers]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">m</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> g(r.sub, p.sub) &#x26;&#x26; keyMatch2(r.obj, p.obj) &#x26;&#x26; </span><span style="color:#E45649;--shiki-dark:#C678DD">r.act</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379">= p.act</span></span></code></pre><p>逐段理解。</p>
+<h2 id="1-请求定义">1. 请求定义</h2><pre data-code="[request_definition]
+r = sub, obj, act" data-language="ini" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[request_definition]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">r</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> sub, obj, act</span></span></code></pre><p>每一次权限判断都传入三个参数：</p>
+<pre data-code="sub：谁在访问，例如 user:5
+obj：访问什么资源，例如 /api/v1/activities/12/publish
+act：做什么操作，例如 POST" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>sub：谁在访问，例如 user:5</span></span>
+<span class="line"><span>obj：访问什么资源，例如 /api/v1/activities/12/publish</span></span>
+<span class="line"><span>act：做什么操作，例如 POST</span></span></code></pre><p>因此 Casbin 最终相当于判断：</p>
+<pre data-code="Enforce(&quot;user:5&quot;, &quot;/api/v1/activities/:id/publish&quot;, &quot;POST&quot;)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Enforce("user:5", "/api/v1/activities/:id/publish", "POST")</span></span></code></pre><hr>
+<h2 id="2-策略定义">2. 策略定义</h2><pre data-code="[policy_definition]
+p = sub, obj, act" data-language="ini" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[policy_definition]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">p</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> sub, obj, act</span></span></code></pre><p>策略也有三个字段：</p>
+<pre data-code="角色、接口路径、HTTP 方法" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>角色、接口路径、HTTP 方法</span></span></code></pre><p>例如：</p>
+<pre data-code="p, organizer, /api/v1/activities/:id/publish, POST" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>p, organizer, /api/v1/activities/:id/publish, POST</span></span></code></pre><p>含义是：</p>
+<p><code>organizer</code> 角色可以调用发布活动接口。</p>
+<hr>
+<h2 id="3-用户和角色的关系">3. 用户和角色的关系</h2><pre data-code="[role_definition]
+g = _, _" data-language="ini" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[role_definition]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">g</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> _, _</span></span></code></pre><p><code>g</code> 表示用户属于哪个角色。</p>
+<p>例如：</p>
+<pre data-code="g, user:5, ordinary_user
+g, user:5, verified_user
+g, user:5, organizer" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g, user:5, ordinary_user</span></span>
+<span class="line"><span>g, user:5, verified_user</span></span>
+<span class="line"><span>g, user:5, organizer</span></span></code></pre><p>含义是：</p>
+<p>ID 为 5 的用户，既是普通登录用户、已认证报名者，也是主办方。</p>
+<p>这里统一用 <code>user:5</code>，而不是单独写 <code>5</code>，是为了避免数字 ID 和角色名称混淆。</p>
+<p>对应代码在：</p>
+<p>[casbin.go](C:\\Users\\17hwliao\\Desktop\\Duyu\\internal\\authorization\\casbin.go)</p>
+<pre data-code="func Subject(userID uint64) string {
+	return &quot;user:&quot; + strconv.FormatUint(userID, 10)
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Subject</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">userID</span><span style="color:#A626A4;--shiki-dark:#C678DD"> uint64</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">string</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	return</span><span style="color:#50A14F;--shiki-dark:#98C379"> "user:"</span><span style="color:#383A42;--shiki-dark:#C678DD"> +</span><span style="color:#E45649;--shiki-dark:#E06C75"> strconv</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">FormatUint</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">userID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">10</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><hr>
+<h2 id="4-策略效果">4. 策略效果</h2><pre data-code="[policy_effect]
+e = some(where (p.eft == allow))" data-language="ini" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[policy_effect]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">e</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> some(where (</span><span style="color:#E45649;--shiki-dark:#C678DD">p.eft</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379">= allow))</span></span></code></pre><p>含义是：</p>
+<p>只要存在至少一条匹配的 <code>allow</code> 策略，就允许访问。</p>
+<p>没有匹配策略，默认拒绝。</p>
+<p>这正符合后端权限设计原则：</p>
+<pre data-code="默认拒绝，显式授权。" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>默认拒绝，显式授权。</span></span></code></pre><hr>
+<h2 id="5-匹配规则">5. 匹配规则</h2><pre data-code="[matchers]
+m = g(r.sub, p.sub) &amp;&amp; keyMatch2(r.obj, p.obj) &amp;&amp; r.act == p.act" data-language="ini" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">[matchers]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#C678DD">m</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379"> g(r.sub, p.sub) &#x26;&#x26; keyMatch2(r.obj, p.obj) &#x26;&#x26; </span><span style="color:#E45649;--shiki-dark:#C678DD">r.act</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> =</span><span style="color:#383A42;--shiki-dark:#98C379">= p.act</span></span></code></pre><p>拆开看：</p>
+<pre data-code="g(r.sub, p.sub)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g(r.sub, p.sub)</span></span></code></pre><p>判断用户是否拥有策略要求的角色。</p>
+<pre data-code="keyMatch2(r.obj, p.obj)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>keyMatch2(r.obj, p.obj)</span></span></code></pre><p>匹配路由参数。</p>
+<p>例如策略写的是：</p>
+<pre data-code="/api/v1/activities/:id/publish" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/api/v1/activities/:id/publish</span></span></code></pre><p>真实请求可能是：</p>
+<pre data-code="/api/v1/activities/12/publish" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/api/v1/activities/12/publish</span></span></code></pre><p><code>keyMatch2</code> 可以认为它们匹配。</p>
+<pre data-code="r.act == p.act" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>r.act == p.act</span></span></code></pre><p>HTTP 方法必须一致。</p>
+<p>例如：</p>
+<pre data-code="POST /api/v1/activities/12/publish" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>POST /api/v1/activities/12/publish</span></span></code></pre><p>不能因为有 <code>GET</code> 权限就被允许。</p>
+<hr>
+<h1 id="四第三步在-postgresql-创建策略表">四、第三步：在 PostgreSQL 创建策略表</h1><p>新增迁移文件：</p>
+<p>[000007_add_casbin_rules.up.sql](C:\\Users\\17hwliao\\Desktop\\Duyu\\migrations\\000007_add_casbin_rules.up.sql)</p>
+<p>它创建：</p>
+<pre data-code="casbin_rule" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>casbin_rule</span></span></code></pre><p>表的大致结构：</p>
+<pre data-code="id
+ptype
+v0
+v1
+v2
+v3
+v4
+v5" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>id</span></span>
+<span class="line"><span>ptype</span></span>
+<span class="line"><span>v0</span></span>
+<span class="line"><span>v1</span></span>
+<span class="line"><span>v2</span></span>
+<span class="line"><span>v3</span></span>
+<span class="line"><span>v4</span></span>
+<span class="line"><span>v5</span></span></code></pre><p>Casbin 用通用字段保存不同类型的规则。</p>
+<p>例如接口权限策略：</p>
+<p><img src="/blogs/_assets/lakebook/0f46b23403f0b55da0e8a9e9.png" alt=""></p>
+<table class="ne-table" id="uKGbO"><tbody><tr><td width="187"><p class="ne-p" id="u3dbde393"><span class="ne-text">ptype</span></p></td><td width="187"><p class="ne-p" id="u63bee9d1"><span class="ne-text">v0</span></p></td><td width="187"><p class="ne-p" id="u15800808"><span class="ne-text">v1</span></p></td><td width="187"><p class="ne-p" id="u7e36ccbf"><span class="ne-text">v2</span></p></td></tr><tr><td width="187"><p class="ne-p" id="u73750e28"><code class="ne-code"><span class="ne-text">p</span></code></p></td><td width="187"><p class="ne-p" id="u4146d073"><code class="ne-code"><span class="ne-text">organizer</span></code></p></td><td width="187"><p class="ne-p" id="uda505117"><code class="ne-code"><span class="ne-text">/api/v1/activities</span></code></p></td><td width="187"><p class="ne-p" id="u1f591a64"><code class="ne-code"><span class="ne-text">POST</span></code></p></td></tr><tr><td width="187"><p class="ne-p" id="ude3e688b"><code class="ne-code"><span class="ne-text">p</span></code></p></td><td width="187"><p class="ne-p" id="u6da6ece4"><code class="ne-code"><span class="ne-text">verified_user</span></code></p></td><td width="187"><p class="ne-p" id="u2f5dd39f"><code class="ne-code"><span class="ne-text">/api/v1/activities/:id/registrations</span></code></p></td><td width="187"><p class="ne-p" id="u56a712a9"><code class="ne-code"><span class="ne-text">POST</span></code></p></td></tr></tbody></table>
+
+<p>用户角色关系：</p>
+<table class="ne-table" id="vsLVz"><tbody><tr><td width="250"><p class="ne-p" id="u931251d9"><span class="ne-text">ptype</span></p></td><td width="250"><p class="ne-p" id="u7a8faed6"><span class="ne-text">v0</span></p></td><td width="250"><p class="ne-p" id="u88786346"><span class="ne-text">v1</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u1ee30b88"><code class="ne-code"><span class="ne-text">g</span></code></p></td><td width="250"><p class="ne-p" id="u9ab821c1"><code class="ne-code"><span class="ne-text">user:5</span></code></p></td><td width="250"><p class="ne-p" id="uca102770"><code class="ne-code"><span class="ne-text">ordinary_user</span></code></p></td></tr><tr><td width="250"><p class="ne-p" id="ua427d1c1"><code class="ne-code"><span class="ne-text">g</span></code></p></td><td width="250"><p class="ne-p" id="u185c8574"><code class="ne-code"><span class="ne-text">user:5</span></code></p></td><td width="250"><p class="ne-p" id="uba616a51"><code class="ne-code"><span class="ne-text">verified_user</span></code></p></td></tr><tr><td width="250"><p class="ne-p" id="uee0c9978"><code class="ne-code"><span class="ne-text">g</span></code></p></td><td width="250"><p class="ne-p" id="u254b5e65"><code class="ne-code"><span class="ne-text">user:5</span></code></p></td><td width="250"><p class="ne-p" id="u1070b3ba"><code class="ne-code"><span class="ne-text">organizer</span></code></p></td></tr></tbody></table>
+
+<p>你已经执行过迁移。如果以后在新电脑、新数据库中启动项目，需要执行：</p>
+<pre data-code="Get-Content -Raw migrations\000007_add_casbin_rules.up.sql `
+  | docker exec -i postgresql psql -U postgres -d duyu" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Get-Content -Raw migrations\000007_add_casbin_rules.up.sql `</span></span>
+<span class="line"><span>  | docker exec -i postgresql psql -U postgres -d duyu</span></span></code></pre><p>Casbin GORM Adapter 启动时也会检查 <code>casbin_rule</code> 表；但保留迁移 SQL 是更规范、可追溯的做法。</p>
+<hr>
+<h1 id="五第四步初始化-casbin">五、第四步：初始化 Casbin</h1><p>新增文件：</p>
+<p>[internal/authorization/casbin.go](C:\\Users\\17hwliao\\Desktop\\Duyu\\internal\\authorization\\casbin.go)</p>
+<p>核心初始化代码：</p>
+<pre data-code="func New(db *gorm.DB, modelPath string) (*Service, error) {
+	adapter, err := gormadapter.NewAdapterByDB(db)
+	if err != nil {
+		return nil, fmt.Errorf(&quot;create casbin adapter: %w&quot;, err)
+	}
+
+	enforcer, err := casbin.NewEnforcer(modelPath, adapter)
+	if err != nil {
+		return nil, fmt.Errorf(&quot;create casbin enforcer: %w&quot;, err)
+	}
+
+	service := &amp;Service{enforcer: enforcer}
+	if err := service.seedPolicies(); err != nil {
+		return nil, err
+	}
+	return service, nil
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">db</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">gorm</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">DB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">modelPath</span><span style="color:#A626A4;--shiki-dark:#C678DD"> string</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) (</span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">Service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	adapter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> gormadapter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewAdapterByDB</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">		return</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Errorf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"create casbin adapter: </span><span style="color:#986801;--shiki-dark:#D19A66">%w</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	enforcer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> casbin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">NewEnforcer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">modelPath</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">adapter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">		return</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">fmt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Errorf</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"create casbin enforcer: </span><span style="color:#986801;--shiki-dark:#D19A66">%w</span><span style="color:#50A14F;--shiki-dark:#98C379">"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	service</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#383A42;--shiki-dark:#C678DD"> &#x26;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#E45649;--shiki-dark:#E06C75">enforcer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">enforcer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">seedPolicies</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(); </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">		return</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	return</span><span style="color:#E45649;--shiki-dark:#E06C75"> service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">nil</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>这段代码做了四件事：</p>
+<pre data-code="1. 复用项目已有的 GORM PostgreSQL 连接
+2. 创建 Casbin 的 PostgreSQL Adapter
+3. 读取 configs/casbin_model.conf
+4. 从 casbin_rule 读取策略，并补充默认策略" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>1. 复用项目已有的 GORM PostgreSQL 连接</span></span>
+<span class="line"><span>2. 创建 Casbin 的 PostgreSQL Adapter</span></span>
+<span class="line"><span>3. 读取 configs/casbin_model.conf</span></span>
+<span class="line"><span>4. 从 casbin_rule 读取策略，并补充默认策略</span></span></code></pre><p>在程序入口中初始化：</p>
+<p>[main.go](C:\\Users\\17hwliao\\Desktop\\Duyu\\cmd\\server\\main.go)</p>
+<pre data-code="authorizer, err := authorization.New(db, &quot;configs/casbin_model.conf&quot;)
+if err != nil {
+	zap.L().Error(&quot;initialize casbin failed&quot;, zap.Error(err))
+	return
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">authorizer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> authorization</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">New</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">db</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"configs/casbin_model.conf"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	zap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">L</span><span style="color:#383A42;--shiki-dark:#ABB2BF">().</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"initialize casbin failed"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">zap</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#ABB2BF">))</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>然后把 <code>authorizer</code> 传给：</p>
+<pre data-code="AuthService
+Router
+Casbin Middleware" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>AuthService</span></span>
+<span class="line"><span>Router</span></span>
+<span class="line"><span>Casbin Middleware</span></span></code></pre><hr>
+<h1 id="六第五步写入默认策略">六、第五步：写入默认策略</h1><p>Casbin 初始化时会调用：</p>
+<pre data-code="service.seedPolicies()" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>service.seedPolicies()</span></span></code></pre><p>当前写入 13 条默认接口策略。</p>
+<p>例如普通用户：</p>
+<pre data-code="{RoleOrdinary, &quot;/api/v1/users/me&quot;, &quot;GET&quot;},
+{RoleOrdinary, &quot;/api/v1/users/me/phone&quot;, &quot;PUT&quot;},
+{RoleOrdinary, &quot;/api/v1/users/me/registrations&quot;, &quot;GET&quot;}," data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>{RoleOrdinary, "/api/v1/users/me", "GET"},</span></span>
+<span class="line"><span>{RoleOrdinary, "/api/v1/users/me/phone", "PUT"},</span></span>
+<span class="line"><span>{RoleOrdinary, "/api/v1/users/me/registrations", "GET"},</span></span></code></pre><p>已认证报名者：</p>
+<pre data-code="{RoleVerified, &quot;/api/v1/activities/:id/registrations&quot;, &quot;POST&quot;},
+{RoleVerified, &quot;/api/v1/activities/:id/registrations/me&quot;, &quot;DELETE&quot;}," data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>{RoleVerified, "/api/v1/activities/:id/registrations", "POST"},</span></span>
+<span class="line"><span>{RoleVerified, "/api/v1/activities/:id/registrations/me", "DELETE"},</span></span></code></pre><p>主办方：</p>
+<pre data-code="{RoleOrganizer, &quot;/api/v1/activities&quot;, &quot;POST&quot;},
+{RoleOrganizer, &quot;/api/v1/activities/:id&quot;, &quot;PUT&quot;},
+{RoleOrganizer, &quot;/api/v1/activities/:id/publish&quot;, &quot;POST&quot;},
+{RoleOrganizer, &quot;/api/v1/activities/:id/cancel&quot;, &quot;POST&quot;},
+{RoleOrganizer, &quot;/api/v1/activities/:id/registrations&quot;, &quot;GET&quot;}," data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>{RoleOrganizer, "/api/v1/activities", "POST"},</span></span>
+<span class="line"><span>{RoleOrganizer, "/api/v1/activities/:id", "PUT"},</span></span>
+<span class="line"><span>{RoleOrganizer, "/api/v1/activities/:id/publish", "POST"},</span></span>
+<span class="line"><span>{RoleOrganizer, "/api/v1/activities/:id/cancel", "POST"},</span></span>
+<span class="line"><span>{RoleOrganizer, "/api/v1/activities/:id/registrations", "GET"},</span></span></code></pre><p>写入方式是：</p>
+<pre data-code="s.enforcer.AddPolicy(policy[0], policy[1], policy[2])" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>s.enforcer.AddPolicy(policy[0], policy[1], policy[2])</span></span></code></pre><p><code>AddPolicy</code> 是幂等的：</p>
+<pre data-code="策略不存在：插入数据库
+策略已存在：跳过，不重复插入" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>策略不存在：插入数据库</span></span>
+<span class="line"><span>策略已存在：跳过，不重复插入</span></span></code></pre><p>因此每次重启项目都不会出现重复策略。</p>
+<hr>
+<h1 id="七第六步注册登录绑定手机号时同步角色">七、第六步：注册、登录、绑定手机号时同步角色</h1><p>原先你只有：</p>
+<pre data-code="手机号通过格式校验
+→ User.Role() 返回 verified_user" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>手机号通过格式校验</span></span>
+<span class="line"><span>→ User.Role() 返回 verified_user</span></span></code></pre><p>现在增加为：</p>
+<pre data-code="手机号通过格式校验
+→ users 表更新 phone、phone_verified_at
+→ Casbin 增加 verified_user
+→ Casbin 增加 organizer" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>手机号通过格式校验</span></span>
+<span class="line"><span>→ users 表更新 phone、phone_verified_at</span></span>
+<span class="line"><span>→ Casbin 增加 verified_user</span></span>
+<span class="line"><span>→ Casbin 增加 organizer</span></span></code></pre><p>核心方法：</p>
+<pre data-code="func (s *Service) SyncUserRoles(user *model.User) error" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">s </span><span style="color:#383A42;--shiki-dark:#C678DD">*</span><span style="color:#C18401;--shiki-dark:#E5C07B">Service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#4078F2;--shiki-dark:#61AFEF">SyncUserRoles</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">user</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">User</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">error</span></span></code></pre><p>逻辑是：</p>
+<pre data-code="s.enforcer.AddRoleForUser(Subject(user.ID), RoleOrdinary)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>s.enforcer.AddRoleForUser(Subject(user.ID), RoleOrdinary)</span></span></code></pre><p>任何注册用户都先获得：</p>
+<pre data-code="ordinary_user" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>ordinary_user</span></span></code></pre><p>如果用户手机号已认证：</p>
+<pre data-code="s.enforcer.AddRoleForUser(Subject(user.ID), RoleVerified)
+s.enforcer.AddRoleForUser(Subject(user.ID), RoleOrganizer)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>s.enforcer.AddRoleForUser(Subject(user.ID), RoleVerified)</span></span>
+<span class="line"><span>s.enforcer.AddRoleForUser(Subject(user.ID), RoleOrganizer)</span></span></code></pre><hr>
+<h2 id="1-注册时同步">1. 注册时同步</h2><p>在：</p>
+<p>[auth_service.go](C:\\Users\\17hwliao\\Desktop\\Duyu\\internal\\service\\auth_service.go)</p>
+<p>注册用户写入数据库后：</p>
+<pre data-code="if err := s.authz.SyncUserRoles(user); err != nil {
+	return dto.UserResponse{}, err
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">authz</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">SyncUserRoles</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	return</span><span style="color:#C18401;--shiki-dark:#E5C07B"> dto</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>因此新用户注册成功后，数据库会有：</p>
+<pre data-code="g, user:新用户ID, ordinary_user" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g, user:新用户ID, ordinary_user</span></span></code></pre><hr>
+<h2 id="2-登录时同步">2. 登录时同步</h2><p>登录成功、签发 JWT 前：</p>
+<pre data-code="if err := s.authz.SyncUserRoles(user); err != nil {
+	return dto.LoginResponse{}, err
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">authz</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">SyncUserRoles</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	return</span><span style="color:#C18401;--shiki-dark:#E5C07B"> dto</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">LoginResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>为什么登录时还要同步？</p>
+<p>因为项目可能在接入 Casbin 前已经有旧用户。旧用户没有 <code>g</code> 角色记录，但只要重新登录一次，就会根据自己的手机号状态补齐 Casbin 角色。</p>
+<hr>
+<h2 id="3-绑定手机号时同步">3. 绑定手机号时同步</h2><p>手机号绑定成功后，原代码会重新查询用户：</p>
+<pre data-code="user, err := s.users.FindByID(ctx, userID)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">users</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">FindByID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">ctx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">userID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>然后：</p>
+<pre data-code="if err := s.authz.SyncUserRoles(user); err != nil {
+	return dto.UserResponse{}, err
+}" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">authz</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">SyncUserRoles</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">user</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">	return</span><span style="color:#C18401;--shiki-dark:#E5C07B"> dto</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">UserResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{}, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>所以绑定手机号后的数据库结果会变成：</p>
+<pre data-code="g, user:5, ordinary_user
+g, user:5, verified_user
+g, user:5, organizer" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g, user:5, ordinary_user</span></span>
+<span class="line"><span>g, user:5, verified_user</span></span>
+<span class="line"><span>g, user:5, organizer</span></span></code></pre><hr>
+<h1 id="八第七步在-gin-中间件执行-casbin">八、第七步：在 Gin 中间件执行 Casbin</h1><p>新增文件：</p>
+<p>[internal/middleware/casbin.go](C:\\Users\\17hwliao\\Desktop\\Duyu\\internal\\middleware\\casbin.go)</p>
+<p>核心逻辑：</p>
+<pre data-code="claims, ok := CurrentUser(c)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">claims</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">ok</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> CurrentUser</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>先从 JWT 中拿当前用户：</p>
+<pre data-code="claims.UserID" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>claims.UserID</span></span></code></pre><p>然后执行 Casbin：</p>
+<pre data-code="allowed, err := authorizer.Enforce(
+	claims.UserID,
+	c.FullPath(),
+	c.Request.Method,
+)" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">allowed</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> authorizer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Enforce</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	claims</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">UserID</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">FullPath</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(),</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">	c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Request</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">Method</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span></code></pre><p>这里非常重要：</p>
+<pre data-code="c.FullPath()" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>c.FullPath()</span></span></code></pre><p>拿到的是 Gin 路由模板：</p>
+<pre data-code="/api/v1/activities/:id/publish" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/api/v1/activities/:id/publish</span></span></code></pre><p>而不是请求中的实际地址：</p>
+<pre data-code="/api/v1/activities/12/publish" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/api/v1/activities/12/publish</span></span></code></pre><p>这样更容易与 Casbin 策略统一匹配。</p>
+<p>没有权限时：</p>
+<pre data-code="response.Forbidden(c, &quot;permission denied&quot;)
+c.Abort()
+return" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>response.Forbidden(c, "permission denied")</span></span>
+<span class="line"><span>c.Abort()</span></span>
+<span class="line"><span>return</span></span></code></pre><p>最终 Apifox 会收到：</p>
+<pre data-code="{
+  &quot;code&quot;: 20003,
+  &quot;message&quot;: &quot;permission denied&quot;
+}" data-language="json" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "code"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">20003</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "message"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"permission denied"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>HTTP 状态码是：</p>
+<pre data-code="403 Forbidden" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>403 Forbidden</span></span></code></pre><hr>
+<h1 id="九第八步控制中间件执行顺序">九、第八步：控制中间件执行顺序</h1><p>路由文件：</p>
+<p>[router.go](C:\\Users\\17hwliao\\Desktop\\Duyu\\internal\\router\\router.go)</p>
+<p>原来受保护路由只有：</p>
+<pre data-code="protected.Use(middleware.Auth(jwtManager))" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>protected.Use(middleware.Auth(jwtManager))</span></span></code></pre><p>现在变为：</p>
+<pre data-code="protected.Use(
+	middleware.Auth(jwtManager),
+	middleware.Casbin(authorizer),
+)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>protected.Use(</span></span>
+<span class="line"><span>	middleware.Auth(jwtManager),</span></span>
+<span class="line"><span>	middleware.Casbin(authorizer),</span></span>
+<span class="line"><span>)</span></span></code></pre><p>顺序不能反过来。</p>
+<p>正确顺序：</p>
+<pre data-code="Auth
+  ↓
+解析 JWT
+  ↓
+把 claims 放进 Gin Context
+  ↓
+Casbin
+  ↓
+从 Context 取 userID
+  ↓
+判断权限" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Auth</span></span>
+<span class="line"><span>  ↓</span></span>
+<span class="line"><span>解析 JWT</span></span>
+<span class="line"><span>  ↓</span></span>
+<span class="line"><span>把 claims 放进 Gin Context</span></span>
+<span class="line"><span>  ↓</span></span>
+<span class="line"><span>Casbin</span></span>
+<span class="line"><span>  ↓</span></span>
+<span class="line"><span>从 Context 取 userID</span></span>
+<span class="line"><span>  ↓</span></span>
+<span class="line"><span>判断权限</span></span></code></pre><p>如果先执行 Casbin：</p>
+<pre data-code="Casbin 拿不到当前用户 ID
+→ 无法鉴权" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Casbin 拿不到当前用户 ID</span></span>
+<span class="line"><span>→ 无法鉴权</span></span></code></pre><p>公开接口没有加入这两个中间件：</p>
+<pre data-code="v1.GET(&quot;/activities&quot;, activityHandler.List)
+v1.GET(&quot;/activities/:id&quot;, activityHandler.Get)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>v1.GET("/activities", activityHandler.List)</span></span>
+<span class="line"><span>v1.GET("/activities/:id", activityHandler.Get)</span></span></code></pre><p>因此游客依然可以浏览已发布活动。</p>
+<hr>
+<h1 id="十为什么仍保留-service-层权限校验">十、为什么仍保留 Service 层权限校验</h1><p>Casbin 当前判断的是：</p>
+<pre data-code="organizer 是否能访问“取消活动接口”" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>organizer 是否能访问“取消活动接口”</span></span></code></pre><p>但 Casbin 不知道：</p>
+<pre data-code="这个 organizer 是否就是活动创建者" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>这个 organizer 是否就是活动创建者</span></span></code></pre><p>例如：</p>
+<pre data-code="user:5 是 organizer
+user:8 创建了活动 12" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">user:5 是 organizer</span></span>
+<span class="line"><span style="color:#50A14F;--shiki-dark:#98C379">user:8 创建了活动 12</span></span></code></pre><p>Casbin 会允许 <code>user:5</code> 访问取消接口，因为他确实是主办方。</p>
+<p>但 <code>ActivityService.Cancel</code> 还会继续判断：</p>
+<pre data-code="if activity.OrganizerID != organizerID {
+	return dto.ActivityResponse{}, ErrNotActivityOwner
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>if activity.OrganizerID != organizerID {</span></span>
+<span class="line"><span>	return dto.ActivityResponse{}, ErrNotActivityOwner</span></span>
+<span class="line"><span>}</span></span></code></pre><p>所以最终仍会返回：</p>
+<pre data-code="403 activity owner required" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>403 activity owner required</span></span></code></pre><p>职责分层如下：</p>
+<table class="ne-table" id="mlrDJ"><tbody><tr><td width="375"><p class="ne-p" id="u11b21311"><span class="ne-text">层</span></p></td><td width="375"><p class="ne-p" id="u80ae4b2d"><span class="ne-text">判断内容</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u21efc151"><span class="ne-text">JWT</span></p></td><td width="375"><p class="ne-p" id="u69c5ed4f"><span class="ne-text">Token 是否有效、当前用户是谁</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u3359ada5"><span class="ne-text">Casbin</span></p></td><td width="375"><p class="ne-p" id="uf0f08d0a"><span class="ne-text">当前用户的角色能否访问该接口</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u69cc46c4"><span class="ne-text">Service</span></p></td><td width="375"><p class="ne-p" id="ucd53eac8"><span class="ne-text">当前用户能否操作这一条具体活动数据</span></p></td></tr><tr><td width="375"><p class="ne-p" id="uabad3574"><span class="ne-text">Repository</span></p></td><td width="375"><p class="ne-p" id="u8abacc94"><span class="ne-text">数据库查询、事务、行锁、写入</span></p></td></tr></tbody></table>
+
+<p>这就是比较规范的后端权限设计。</p>
+<hr>
+<h1 id="十一你在-apifox-中如何验证-casbin">十一、你在 Apifox 中如何验证 Casbin</h1><h2 id="场景一普通用户不能创建活动">场景一：普通用户不能创建活动</h2><ol>
+<li>注册普通用户。</li>
+<li>登录并保存 Token。</li>
+<li>不绑定手机号。</li>
+<li>请求：</li>
+</ol>
+<pre data-code="POST /api/v1/activities
+Authorization: Bearer {{user_token}}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>POST /api/v1/activities</span></span>
+<span class="line"><span>Authorization: Bearer {{user_token}}</span></span></code></pre><p>预期：</p>
+<pre data-code="HTTP 403" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>HTTP 403</span></span></code></pre><pre data-code="{
+  &quot;code&quot;: 20003,
+  &quot;message&quot;: &quot;permission denied&quot;
+}" data-language="json" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "code"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">20003</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  "message"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"permission denied"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>这一步拦截发生在 Casbin 中间件，还没有进入 <code>ActivityHandler.Create</code>。</p>
+<hr>
+<h2 id="场景二绑定手机号后可以创建活动">场景二：绑定手机号后可以创建活动</h2><p>调用：</p>
+<pre data-code="PUT /api/v1/users/me/phone
+Authorization: Bearer {{user_token}}
+Content-Type: application/json
+
+{
+  &quot;phone&quot;: &quot;13800138000&quot;
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>PUT /api/v1/users/me/phone</span></span>
+<span class="line"><span>Authorization: Bearer {{user_token}}</span></span>
+<span class="line"><span>Content-Type: application/json</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>{</span></span>
+<span class="line"><span>  "phone": "13800138000"</span></span>
+<span class="line"><span>}</span></span></code></pre><p>绑定成功后，再调用创建活动接口。</p>
+<p>预期：</p>
+<pre data-code="HTTP 200" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>HTTP 200</span></span></code></pre><p>因为用户已经同步获得：</p>
+<pre data-code="verified_user
+organizer" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>verified_user</span></span>
+<span class="line"><span>organizer</span></span></code></pre><hr>
+<h2 id="场景三主办方不能修改别人的活动">场景三：主办方不能修改别人的活动</h2><ol>
+<li>用户 A 绑定手机号，创建活动。</li>
+<li>用户 B 也绑定手机号。</li>
+<li>用户 B 调用：</li>
+</ol>
+<pre data-code="PUT /api/v1/activities/{{activity_id}}
+Authorization: Bearer {{user_b_token}}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>PUT /api/v1/activities/{{activity_id}}</span></span>
+<span class="line"><span>Authorization: Bearer {{user_b_token}}</span></span></code></pre><p>Casbin 的结果：</p>
+<pre data-code="允许进入接口" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>允许进入接口</span></span></code></pre><p>因为 B 也是 <code>organizer</code>。</p>
+<p>Service 的结果：</p>
+<pre data-code="拒绝" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>拒绝</span></span></code></pre><p>因为：</p>
+<pre data-code="activity.organizer_id != user_b_id" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>activity.organizer_id != user_b_id</span></span></code></pre><p>这能证明你的系统不是只靠接口权限，而是还有资源所有权校验。</p>
+<hr>
+<h1 id="十二数据库中看到-13-条策略正常吗">十二、数据库中看到 13 条策略正常吗？</h1><p>正常。</p>
+<p>启动后你可以查询：</p>
+<pre data-code="docker exec postgresql psql -U postgres -d duyu `
+  -c &quot;SELECT ptype, v0, v1, v2 FROM casbin_rule ORDER BY id;&quot;" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">docker</span><span style="color:#50A14F;--shiki-dark:#98C379"> exec</span><span style="color:#50A14F;--shiki-dark:#98C379"> postgresql</span><span style="color:#50A14F;--shiki-dark:#98C379"> psql</span><span style="color:#986801;--shiki-dark:#D19A66"> -U</span><span style="color:#50A14F;--shiki-dark:#98C379"> postgres</span><span style="color:#986801;--shiki-dark:#D19A66"> -d</span><span style="color:#50A14F;--shiki-dark:#98C379"> duyu</span><span style="color:#50A14F;--shiki-dark:#98C379"> `</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  -c</span><span style="color:#50A14F;--shiki-dark:#98C379"> "SELECT ptype, v0, v1, v2 FROM casbin_rule ORDER BY id;"</span></span></code></pre><p>当前会看到 13 条 <code>p</code> 类型策略，例如：</p>
+<pre data-code="p | ordinary_user | /api/v1/users/me | GET
+p | verified_user | /api/v1/activities/:id/registrations | POST
+p | organizer | /api/v1/activities/:id/publish | POST" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>p | ordinary_user | /api/v1/users/me | GET</span></span>
+<span class="line"><span>p | verified_user | /api/v1/activities/:id/registrations | POST</span></span>
+<span class="line"><span>p | organizer | /api/v1/activities/:id/publish | POST</span></span></code></pre><p>如果当前数据库没有用户，则：</p>
+<pre data-code="casbin_role_mappings = 0" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>casbin_role_mappings = 0</span></span></code></pre><p>也是正常的。</p>
+<p>当用户注册后，会增加：</p>
+<pre data-code="g | user:1 | ordinary_user" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g | user:1 | ordinary_user</span></span></code></pre><p>绑定手机号后，再增加：</p>
+<pre data-code="g | user:1 | verified_user
+g | user:1 | organizer" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>g | user:1 | verified_user</span></span>
+<span class="line"><span>g | user:1 | organizer</span></span></code></pre><hr>
+<h1 id="十三这次实际修改了什么">十三、这次实际修改了什么</h1><p>两个项目均已同步以下核心改动：</p>
+<pre data-code="configs/casbin_model.conf
+internal/authorization/casbin.go
+internal/middleware/casbin.go
+migrations/000007_add_casbin_rules.up.sql
+migrations/000007_add_casbin_rules.down.sql
+cmd/server/main.go
+internal/router/router.go
+internal/service/auth_service.go
+go.mod
+go.sum" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>configs/casbin_model.conf</span></span>
+<span class="line"><span>internal/authorization/casbin.go</span></span>
+<span class="line"><span>internal/middleware/casbin.go</span></span>
+<span class="line"><span>migrations/000007_add_casbin_rules.up.sql</span></span>
+<span class="line"><span>migrations/000007_add_casbin_rules.down.sql</span></span>
+<span class="line"><span>cmd/server/main.go</span></span>
+<span class="line"><span>internal/router/router.go</span></span>
+<span class="line"><span>internal/service/auth_service.go</span></span>
+<span class="line"><span>go.mod</span></span>
+<span class="line"><span>go.sum</span></span></code></pre><p>说明文档也已同步更新：</p>
+<ul>
+<li>[原项目 README](C:\\Users\\17hwliao\\Desktop\\Duyu\\README.md)</li>
+<li>[原项目 API 文档](C:\\Users\\17hwliao\\Desktop\\Duyu\\docs\\api.md)</li>
+<li>[原项目需求说明](C:\\Users\\17hwliao\\Desktop\\Duyu\\docs\\requirements.md)</li>
+<li>[作业 README](C:\\Users\\17hwliao\\Desktop\\后端设计\\README.md)</li>
+<li>[作业答辩指南](C:\\Users\\17hwliao\\Desktop\\后端设计\\作业答辩对照与演示指南.md)</li>
+</ul>
+<p>两个项目均已通过：</p>
+<pre data-code="go test ./..." data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> test</span><span style="color:#50A14F;--shiki-dark:#98C379"> ./...</span></span></code></pre><p>Casbin 的 RBAC 模型、角色映射和数据库 Adapter 的设计可参考官方文档：<a href="https://www.casbin.org/docs/rbac">Casbin RBAC</a>，<a href="https://v3.casbin.org/docs/adapters">Casbin Adapter</a>。</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-280554822","config":{"title":"Casbin 实战：RBAC 与资源权限","tags":["Goland","Casbin权限鉴别框架"],"date":"2026-08-07T13:09:05.000Z","createdAt":"2026-08-07T13:09:05.000Z","updatedAt":"2026-08-07T13:59:21.000Z","contentUpdatedAt":"2026-08-07T13:59:21.000Z","firstPublishedAt":"2026-08-07T13:09:29.926Z","publishedAt":"2026-08-07T13:59:21.000Z","summary":"Casbin 适配详解：渡隅 V1 / 作业版这次不是用 Casbin 替换 JWT，而是让两者分工：JWT：证明“当前请求是谁发出的” Casbin：判断“这个人能不能访问这个接口” Service：判断“这个人能不能操作这一条具体数据”例如用户 user:5 请求取消活动 id=12：1....","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":280554822,"slug":"plrd9ipvpqab5qye","directory":["Casbin权限鉴别框架","项目使用"],"status":1,"empty":false,"bodySha256":"07bc9bc25a5a442b921248e6b02bbe55b1e474824894c0b407ef34e4bcffe20a","missingImageReferences":[]}},"html":"$17","toc":[{"id":"casbin-适配详解渡隅-v1-作业版","text":"Casbin 适配详解：渡隅 V1 / 作业版","level":1},{"id":"一当前角色设计","text":"一、当前角色设计","level":2},{"id":"二第一步安装依赖","text":"二、第一步：安装依赖","level":1},{"id":"三第二步理解-casbin-模型文件","text":"三、第二步：理解 Casbin 模型文件","level":1},{"id":"1-请求定义","text":"1\\. 请求定义","level":2},{"id":"2-策略定义","text":"2\\. 策略定义","level":2},{"id":"3-用户和角色的关系","text":"3\\. 用户和角色的关系","level":2},{"id":"4-策略效果","text":"4\\. 策略效果","level":2},{"id":"5-匹配规则","text":"5\\. 匹配规则","level":2},{"id":"四第三步在-postgresql-创建策略表","text":"四、第三步：在 PostgreSQL 创建策略表","level":1},{"id":"五第四步初始化-casbin","text":"五、第四步：初始化 Casbin","level":1},{"id":"六第五步写入默认策略","text":"六、第五步：写入默认策略","level":1},{"id":"七第六步注册登录绑定手机号时同步角色","text":"七、第六步：注册、登录、绑定手机号时同步角色","level":1},{"id":"1-注册时同步","text":"1\\. 注册时同步","level":2},{"id":"2-登录时同步","text":"2\\. 登录时同步","level":2},{"id":"3-绑定手机号时同步","text":"3\\. 绑定手机号时同步","level":2},{"id":"八第七步在-gin-中间件执行-casbin","text":"八、第七步：在 Gin 中间件执行 Casbin","level":1},{"id":"九第八步控制中间件执行顺序","text":"九、第八步：控制中间件执行顺序","level":1},{"id":"十为什么仍保留-service-层权限校验","text":"十、为什么仍保留 Service 层权限校验","level":1},{"id":"十一你在-apifox-中如何验证-casbin","text":"十一、你在 Apifox 中如何验证 Casbin","level":1},{"id":"场景一普通用户不能创建活动","text":"场景一：普通用户不能创建活动","level":2},{"id":"场景二绑定手机号后可以创建活动","text":"场景二：绑定手机号后可以创建活动","level":2},{"id":"场景三主办方不能修改别人的活动","text":"场景三：主办方不能修改别人的活动","level":2},{"id":"十二数据库中看到-13-条策略正常吗","text":"十二、数据库中看到 13 条策略正常吗？","level":1},{"id":"十三这次实际修改了什么","text":"十三、这次实际修改了什么","level":1}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-280554822","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

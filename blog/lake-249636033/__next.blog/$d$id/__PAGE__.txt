@@ -1,37 +1,137 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-249636033","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T1168,<ul>
+<li>标签 :</li>
+</ul>
+<p>可以将类里面的方法使用一个标签全部打包后</p>
+<p>break + 标签（跳出指定代码区）</p>
+<p>continue + 标签（跳到指定代码区）</p>
+<p>outer : 放在外层循环</p>
+<p>运用 break outer 可以实现直接跳出外层循环</p>
+<p>运用 continue outer 可以实现开始下一外层循环</p>
+<ul>
+<li>this 关键字的使用: 1. 区分成员变量和局部变量</li>
+</ul>
+<p>2.调用类中的方法</p>
+<ol>
+<li>参数名与成员变量名相同 → <strong>必须使用this</strong></li>
+</ol>
+<p>着重代表此变量为当前对象本身内部的变量</p>
+<ol start="2">
+<li>参数名与成员变量名不同 → 可不使用this</li>
+</ol>
+<p>3.实现找出</p>
+<ul>
+<li>方法重载</li>
+</ul>
+<ol>
+<li>同一类中方法名相同</li>
+<li>实现功能类似但不是必须相同</li>
+<li>编译器通过实现查看变量传入的 参数类型 , 顺序 和 数量 来判断不同类的方法 ( 返回值类型不同不构成重载 )</li>
+</ol>
+<ul>
+<li>方法的互调和递归</li>
+</ul>
+<p>同一个类中可以实现方法之间的相互调用</p>
+<p>方法自己调用自己实现递归调用 ( 区别: 不是用return 实现递归 );</p>
+<p>动态规划 实现斐波那契数列</p>
+<ul>
+<li>构造器</li>
+</ul>
+<p>类都会自带一个无参数的构造方法</p>
+<p>实际new Person()的时候就是调用构造方法创建对象</p>
+<p>下面通过定义了构造无参数方法 ;</p>
+<ol>
+<li>直接初始化 对象内部资源 ;</li>
+</ol>
+<pre data-code="Person. class : 
+Person(){
+    name = &quot;xiao_ming&quot; ;
+    age = 18 ;
+    gender = &quot;nan&quot; ;
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Person. class : </span></span>
+<span class="line"><span>Person(){</span></span>
+<span class="line"><span>    name = "xiao_ming" ;</span></span>
+<span class="line"><span>    age = 18 ;</span></span>
+<span class="line"><span>    gender = "nan" ;</span></span>
+<span class="line"><span>}</span></span></code></pre><ol start="2">
+<li>创建有参构造 : 实现在初始化的时候传入变量值</li>
+</ol>
+<pre data-code="Person.class : 
+Person(String name , int age , String gender){
+    this.name = name ;
+    this.age = age ;
+    this.gender = gender ;
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Person.class : </span></span>
+<span class="line"><span>Person(String name , int age , String gender){</span></span>
+<span class="line"><span>    this.name = name ;</span></span>
+<span class="line"><span>    this.age = age ;</span></span>
+<span class="line"><span>    this.gender = gender ;</span></span>
+<span class="line"><span>}</span></span></code></pre><pre data-code="Person(String name , String gender){
+    this(name , 16) ;
+    this.gender = gender ;
+    this.age = 187 ;
+}
+
+Person(String name , int age ){
+    this.name = name ;
+    this.age = age ;
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Person(String name , String gender){</span></span>
+<span class="line"><span>    this(name , 16) ;</span></span>
+<span class="line"><span>    this.gender = gender ;</span></span>
+<span class="line"><span>    this.age = 187 ;</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Person(String name , int age ){</span></span>
+<span class="line"><span>    this.name = name ;</span></span>
+<span class="line"><span>    this.age = age ;</span></span>
+<span class="line"><span>}</span></span></code></pre><p>上述代码中会发生初始化 age的覆盖 : 187 ;</p>
+<p>存在代码块特殊形式</p>
+<p>在调用方法前按顺序运行</p>
+<p><strong>创建对象实例时</strong>（无论使用哪个构造函数）</p>
+<p><strong>调用方法时不会运行实例代码块。</strong></p>
+<p>{ 在大括号内直接进行编码 }</p>
+<ul>
+<li>final 关键词 : 在变量前加上final后此变量不会受后续的赋值操作更改</li>
+<li>初始化加上final 必须赋值为空</li>
+</ul>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-249636033","config":{"title":"Java：循环标签、重载与构造器","tags":["JAVA","java学习路线"],"date":"2025-12-20T05:24:05.000Z","createdAt":"2025-12-20T05:24:05.000Z","updatedAt":"2026-04-02T02:18:01.000Z","contentUpdatedAt":"2025-12-21T02:14:31.000Z","firstPublishedAt":"2025-12-20T05:24:16.100Z","publishedAt":"2025-12-21T02:14:31.000Z","summary":"标签 : 可以将类里面的方法使用一个标签全部打包后break + 标签（跳出指定代码区）continue + 标签（跳到指定代码区）outer : 放在外层循环 运用 break outer 可以实现直接跳出外层循环运用 continue","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":249636033,"slug":"vlr96503gzwcbvy0","directory":["java学习路线","基础语法学习","for(标签) +方法重载 + 类的构造器"],"status":1,"empty":false,"bodySha256":"4306b50722e3e1284d0c9daf242f0929207db7e1b81a3404e5763919906efb81","missingImageReferences":[]}},"html":"$17","toc":[]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-249636033","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

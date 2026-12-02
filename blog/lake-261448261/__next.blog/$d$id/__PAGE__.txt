@@ -1,37 +1,140 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-261448261","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T2743,<p>设置最大的数 : 0x3f3f3f3f</p>
+<p>lambda 表达式 : (a , b) -&gt; {return a - b } ; 具体排序规则见下表中汇总 ; \</p>
+<p>总结 : 负数 + 0 为假 , 不会换位置 , 正数 为真, 会实现换位 ;</p>
+<p>C++ 中对数组自定义排序 ;</p>
+<pre data-code="sort(arr.begin(), arr.end(), [](const vector&lt;int&gt;&amp; x, const vector&lt;int&gt;&amp; y) {
+        // 第一优先级：第一个元素降序
+        if (x[0] != y[0]) {
+            return x[0] &gt; y[0];  // 降序：大的在前
+        }
+        // 第二优先级：第二个元素升序
+        if (x[1] != y[1]) {
+            return x[1] &lt; y[1];  // 升序：小的在前
+        }
+        // 第三优先级：第三个元素降序
+        return x[2] &gt; y[2];  // 降序：大的在前
+    });" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>sort(arr.begin(), arr.end(), [](const vector&#x3C;int>&#x26; x, const vector&#x3C;int>&#x26; y) {</span></span>
+<span class="line"><span>        // 第一优先级：第一个元素降序</span></span>
+<span class="line"><span>        if (x[0] != y[0]) {</span></span>
+<span class="line"><span>            return x[0] > y[0];  // 降序：大的在前</span></span>
+<span class="line"><span>        }</span></span>
+<span class="line"><span>        // 第二优先级：第二个元素升序</span></span>
+<span class="line"><span>        if (x[1] != y[1]) {</span></span>
+<span class="line"><span>            return x[1] &#x3C; y[1];  // 升序：小的在前</span></span>
+<span class="line"><span>        }</span></span>
+<span class="line"><span>        // 第三优先级：第三个元素降序</span></span>
+<span class="line"><span>        return x[2] > y[2];  // 降序：大的在前</span></span>
+<span class="line"><span>    });</span></span></code></pre><h3 id="2-返回值规则">2. <strong>返回值规则</strong></h3><table class="ne-table" id="IEUAU"><tbody><tr><td width="250"><p class="ne-p" id="u44a25ace"><span class="ne-text">返回值</span></p></td><td width="250"><p class="ne-p" id="ubecc3575"><span class="ne-text">含义</span></p></td><td width="250"><p class="ne-p" id="u0007ab17"><span class="ne-text">结果</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uf806715e"><strong><span class="ne-text">负数</span></strong><span class="ne-text"> </span><span class="ne-text">(&lt; 0)</span></p></td><td width="250"><p class="ne-p" id="u27815d2b"><span class="ne-text">a 应该排在 b 前面</span></p></td><td width="250"><p class="ne-p" id="ud83c9fa9"><span class="ne-text">保持 a, b 顺序</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uc2d422c4"><strong><span class="ne-text">0</span></strong></p></td><td width="250"><p class="ne-p" id="ufa00cf85"><span class="ne-text">a 和 b 相等</span></p></td><td width="250"><p class="ne-p" id="u05ed23bf"><span class="ne-text">顺序不变</span></p></td></tr><tr><td width="250"><p class="ne-p" id="uf1b4014a"><strong><span class="ne-text">正数</span></strong><span class="ne-text"> </span><span class="ne-text">(&gt; 0)</span></p></td><td width="250"><p class="ne-p" id="u9242c535"><span class="ne-text">a 应该排在 b 后面</span></p></td><td width="250"><p class="ne-p" id="u1a7d176b"><span class="ne-text">交换 a, b 顺序</span></p></td></tr></tbody></table>
+
+<pre data-code="for (Map.Entry&lt;String, Integer&gt; entry : map.entrySet()) {
+            if (entry.getValue() &lt; 3) {
+                entry.setValue(entry.getValue() * 10);  // 直接修改
+            }
+        }" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>for (Map.Entry&#x3C;String, Integer> entry : map.entrySet()) {</span></span>
+<span class="line"><span>            if (entry.getValue() &#x3C; 3) {</span></span>
+<span class="line"><span>                entry.setValue(entry.getValue() * 10);  // 直接修改</span></span>
+<span class="line"><span>            }</span></span>
+<span class="line"><span>        }</span></span></code></pre><p>listIterator() 双向迭代器支持增删改查 操作;</p>
+<p>建议使用迭代器 : // 后面转lambda 表达式 :</p>
+<p>直接使用lambda 表达式 : list.removeIf(item -&gt; item.equals(&quot;B&quot;));</p>
+<pre data-code="Integer&lt;String&gt; it = list.iterator() ; 
+while (it.hasNext()){
+    String item = it.next();
+    if(item.equals(&quot;A&quot;)){
+        it.remove() ; 
+    }
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Integer&#x3C;String> it = list.iterator() ; </span></span>
+<span class="line"><span>while (it.hasNext()){</span></span>
+<span class="line"><span>    String item = it.next();</span></span>
+<span class="line"><span>    if(item.equals("A")){</span></span>
+<span class="line"><span>        it.remove() ; </span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>}</span></span></code></pre><p>可以直接使用for(var it : list) 实现直接遍历容器 , 但不能实现修改list 操作 : 增删查改等</p>
+<p>while( T --&gt; 0) 先执行 1 . 判断 T == 0 ; 2 . 然后 T -- ; 类似C++ 中while( T-- )</p>
+<p>Arrays.asList({数组} , 普通数组) ;</p>
+<p>面对需要取mod的情况时候 , 需要使用Math.toIntExact() 约束 , 防止超出限制,防止报错</p>
+<pre data-code="// 确保结果能安全转回int，否则抛出异常
+long temp = (res * i) % Origin.mod;
+res = Math.toIntExact(temp);  // 如果temp超出int范围，抛出ArithmeticException" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>// 确保结果能安全转回int，否则抛出异常</span></span>
+<span class="line"><span>long temp = (res * i) % Origin.mod;</span></span>
+<span class="line"><span>res = Math.toIntExact(temp);  // 如果temp超出int范围，抛出ArithmeticException</span></span></code></pre><p>调用HashMap 需要头文件HashMap(实现类) , Map( 实现接口 , 实现put, get , Entry&lt;&gt;接口 //使用Set类型存储) ,</p>
+<p>一个文件可以有多个class ,但只能有一个public class, 必须与文件名一致 ;</p>
+<pre data-code="class Origin{
+    public static long mod = 1000000007L;
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>class Origin{</span></span>
+<span class="line"><span>    public static long mod = 1000000007L;</span></span>
+<span class="line"><span>}</span></span></code></pre><p>会占空间 ArrayList&lt;String&gt; list = new ArrayList&lt;&gt;(); 创建动态数组 ;</p>
+<p>.indexof() == .find() ; .add() ;</p>
+<p>储存数值 : &lt;= 1e7</p>
+<pre data-code="Arrays  →  Array + s      → 处理数组
+Collections → Collection + s  → 处理所有集合" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Arrays  →  Array + s      → 处理数组</span></span>
+<span class="line"><span>Collections → Collection + s  → 处理所有集合</span></span></code></pre><p>数组输出Arrays.toString ;</p>
+<p>String 获取下标调用 .charAt( ) ;</p>
+<p>int[][] matrix = new int[3][4];</p>
+<p>max = Math.max(max, num);</p>
+<p>return new int[]{1, 2, 3};</p>
+<pre data-code="return new int[][]{
+            {1, 2, 3},
+            {4, 5, 6},
+            {7, 8, 9}
+        };" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>return new int[][]{</span></span>
+<span class="line"><span>            {1, 2, 3},</span></span>
+<span class="line"><span>            {4, 5, 6},</span></span>
+<span class="line"><span>            {7, 8, 9}</span></span>
+<span class="line"><span>        };</span></span></code></pre><p>int index = Arrays.binarySearch(arr, target); == lower_bound () ;</p>
+<p>Arrays.binarySearch 支持数组 , 找到返回下标 , 未找到返回 - (插入点) - 1 ; ( Math.abs() - 1 )</p>
+<p>.get(0 获取数值O(1) ;</p>
+<p>char[] arr = str.toCharArray(); string -&gt; char[] ;</p>
+<p>String s = new String(arr) ;</p>
+<p>set.contains(c) ; ( n &lt; 2 ) ( return bool)</p>
+<p>Map&lt;Integer,Integer&gt; map = new HashMap&lt;&gt;() ; //使用map存储 键值对 ,底层实现 数组(下标访问) , 链表 , 红黑树 (这俩都是解决哈希冲突 ) ;</p>
+<p>使用containKey( int a ) 实现O(1) 的查询 ;</p>
+<p>Set&lt;Map.Entry&lt;String, Integer&gt;&gt; entries = map.entrySet(); 实现获取键值对</p>
+<p>Map.Entry()//内部接口 ; 键值对的内部构造方法 ; 需要返回set() ; 类型 , 需要使用entrySet转化格式实现接口对用</p>
+<pre data-code="for (Map.Entry&lt;String, Integer&gt; entry : map.entrySet()) {
+    // 处理 entry   //getvalue() ; / getkey() ; 
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>for (Map.Entry&#x3C;String, Integer> entry : map.entrySet()) {</span></span>
+<span class="line"><span>    // 处理 entry   //getvalue() ; / getkey() ; </span></span>
+<span class="line"><span>}</span></span></code></pre><p>Integer missing = map.get(&quot;grape&quot;); 直接调用.get() 方法直接获取键对应的值即可 ;</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-261448261","config":{"title":"Java 集合速记：排序与遍历","tags":["JAVA","java学习路线"],"date":"2026-03-16T12:32:17.000Z","createdAt":"2026-03-16T12:32:17.000Z","updatedAt":"2026-03-23T04:04:21.000Z","contentUpdatedAt":"2026-03-23T04:04:21.000Z","firstPublishedAt":"2026-03-16T12:34:11.971Z","publishedAt":"2026-03-23T04:04:21.000Z","summary":"设置最大的数 : 0x3f3f3f3flambda 表达式 : (a , b) -&gt; {return a - b } ; 具体排序规则见下表中汇总 ; \\总结 : 负数 + 0 为假 , 不会换位置 , 正数 为真, 会实现换位 ; C++ 中对数组自定义排序 ; sort(arr.begin","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":261448261,"slug":"kf3k8f27zaeiu23y","directory":["java学习路线","memory"],"status":1,"empty":false,"bodySha256":"f5a1f1e6addfbdf9b035057db09e19413fc7acda6500f71a9cdbfd2fbea4841d","missingImageReferences":[]}},"html":"$17","toc":[{"id":"2-返回值规则","text":"2\\. **返回值规则**","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-261448261","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

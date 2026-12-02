@@ -1,37 +1,252 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"agent-memory-wiki-dreaming","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T47ae,<blockquote>
+<p>学习来源：Anthropic Engineering，<a href="https://www.anthropic.com/research/components-of-agent-memory">The components of agent memory</a>，2026-11-06。本文是读后的个人拆解，实验数字来自原文与官方 cookbook，未在本机复现。</p>
+</blockquote>
+<p>我最初理解的 RAG 很直接：把文档切块，算成向量，提问时召回最相似的几块，再交给模型回答。这条路径解决的是“资料在哪里”，但它没有解决另一个问题：<strong>同一批资料被反复提问时，模型每次都要重新读、重新理解、重新处理冲突。</strong></p>
+<p>Anthropic 在 2026 年 11 月写的《The components of agent memory》，讨论的正是后者。它没有把记忆做成一个更大的向量库，而是把记忆拆成四层，并用一个叫 dreaming 的过程在会话之间整理。这篇笔记按“怎么存、怎么建、怎么查”三个问题拆一遍。</p>
+<h2 id="一记忆不是一层而是四层">一、记忆不是一层，而是四层</h2><p>原文的图里，一次会话从左边进入，经过 dreaming，再进入下一次会话。中间是四层记忆：</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>存什么</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Transcripts</td>
+<td>完整会话事件日志，包括工具调用和返回</td>
+<td>最全、最原始，也是校验记忆的事实来源</td>
+</tr>
+<tr>
+<td>Memory notes</td>
+<td>会话中判断“值得记”的观察、规则和踩坑</td>
+<td>短、可读，但可能错，也可能过时</td>
+</tr>
+<tr>
+<td>Memory representations</td>
+<td>从 transcript 和 notes 计算出的结构化表示，例如 wiki</td>
+<td>负责导航和跨文档综合</td>
+</tr>
+<tr>
+<td>Injected context</td>
+<td>每次会话自动加载的记忆</td>
+<td>最贵，必须小，错误会被带进每一次会话</td>
+</tr>
+</tbody></table>
+<p>这四层的共同点是：<strong>越往上越精炼，越往下越完整。</strong></p>
+<p>最底层是冷存储，保留全量事实；中间是热数据，只记“重新推导很贵”的东西；再往上是索引，负责告诉你“知识在哪里”；最顶层是缓存，只放每次都必须知道的最小集合。</p>
+<p>一个很实用的判断标准是：</p>
+<blockquote>
+<p>能随时从环境重新读到的事实不要记；记那些不写下来就会永久消失的判断。</p>
+</blockquote>
+<h2 id="二dreaming把整理放到会话之外">二、Dreaming：把整理放到会话之外</h2><p>Dreaming 可以理解为模型的“睡眠期计算”：两次会话之间，模型回看这段经历，把短期经验整理成长期知识。</p>
+<p>它主要做五件事：</p>
+<ul>
+<li><strong>修正错误</strong>：拿记忆去对照原始 transcript，发现记错就改。</li>
+<li><strong>创建笔记</strong>：从多次会话里提炼共同模式、有效规则和陷阱。</li>
+<li><strong>构建表示</strong>：增量维护 wiki，合并重复页、补缺失页、修断链。</li>
+<li><strong>向上提升</strong>：把最稳定、最重要的结论放进 injected context。</li>
+<li><strong>按目标塑形</strong>：通过“记忆应该为什么服务”的指令，决定哪些信息值得长期保留。</li>
+</ul>
+<p>原文里有一个很能说明问题的 Pokémon 实验。Sonnet 3.7 玩了约 1 万步，写了 413 个记忆文件、225 个文件夹，只拿到 1 枚徽章；Fable 5 只写了 9 个文件、2 个文件夹，外加一个 <code>global.md</code>，拿到 4 枚徽章。</p>
+<p>差别不在“记得多不多”，而在“记什么”。Sonnet 3.7 把屏幕上每回合都能重新读到的位置、金钱、遭遇都记了下来，这些记忆很快过时，还要花时间翻找。Fable 5 记的是策略、计划、验证过的规则，以及游戏不会直接告诉它的东西。</p>
+<p>另一个例子是 Mt. Moon。Claude 把 PokéCenter 的位置记错，导致反复走错路。Dreaming 拿着原始 transcript 回查，发现笔记和事实不符，改正后它才走回洞穴并到达下一个城市。</p>
+<p>这也是“记忆”与“摘要”的区别：<strong>摘要是把过去压缩成一段话，记忆是让未来还能验证这段话。</strong></p>
+<p>原文还给了两组规模更大的数据：</p>
+<ul>
+<li>在约 35 万个文件、4.2 亿 token 的内部文档语料上，dreaming 从 2 轮扩展到 128 轮，25 道题的得分从 13% 提升到 48%。</li>
+<li>当 wiki 和搜索一起使用时，综合得分从 54% 提升到 61%，每题还节省约 2 万 token。</li>
+</ul>
+<p>但 wiki 不是在所有任务上都更好。如果答案本来就能从单篇文档里搜到，wiki 的收益不明显；有一个任务里，wiki 甚至长得比原始文档还大，等于画了一张和帝国一样大的地图，失去了抽象的意义。</p>
+<h2 id="三wiki-是怎么建出来的">三、Wiki 是怎么建出来的</h2><p>Wiki 不是一次 prompt 生成的，而是一条多阶段流水线，核心是 <strong>schema 约束 + 并行抽取 + 回读校验 + 全局整理</strong>。</p>
+<h3 id="1-先定-schema">1. 先定 schema</h3><p>在写任何内容之前，先放一个 <code>_schema.md</code>，规定目录结构、文件命名、frontmatter 字段、事实格式和链接规则。例如：</p>
+<pre data-code="entities/&lt;slug&gt;.md      一个实体一个文件
+relations/&lt;doc-slug&gt;.md 一份文档里的关系
+metrics/&lt;doc-slug&gt;.md   一份文档里的指标
+open_questions/&lt;doc-slug&gt;.md 尚未解决的问题
+_index.md               全局目录
+SKILL.md                怎么读这座 wiki" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>entities/&#x3C;slug>.md      一个实体一个文件</span></span>
+<span class="line"><span>relations/&#x3C;doc-slug>.md 一份文档里的关系</span></span>
+<span class="line"><span>metrics/&#x3C;doc-slug>.md   一份文档里的指标</span></span>
+<span class="line"><span>open_questions/&#x3C;doc-slug>.md 尚未解决的问题</span></span>
+<span class="line"><span>_index.md               全局目录</span></span>
+<span class="line"><span>SKILL.md                怎么读这座 wiki</span></span></code></pre><p>每个文件开头是 YAML frontmatter：</p>
+<pre data-code="---
+name: payment-service
+description: 支付服务的重试与降级策略
+aliases: [&quot;pay-svc&quot;, &quot;支付网关&quot;]
+metadata:
+  type: service
+---" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">---</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">payment-service</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">description</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">支付服务的重试与降级策略</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">aliases</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: [</span><span style="color:#50A14F;--shiki-dark:#98C379">"pay-svc"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"支付网关"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">metadata</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">service</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">---</span></span></code></pre><p>正文一行一条事实，每条事实末尾带出处：</p>
+<pre data-code="## Current picture
+- 当前重试上限 3 次，超限进入死信队列 [source: run-2026-11-12 | as-of: 2026-11-12]
+
+## Failure handling
+- 网关超时后重试 3 次，仍失败进入死信队列 [source: run-2026-11-12 | as-of: 2026-11-12]
+- 早期版本重试 5 次，因重复扣款降为 3 次 [source: incident-0918 | as-of: 2026-09-18]" data-language="markdown" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">## Current picture</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">-</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> 当前重试上限 3 次，超限进入死信队列 [source: run-2026-11-12 | as-of: 2026-11-12]</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">## Failure handling</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">-</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> 网关超时后重试 3 次，仍失败进入死信队列 [source: run-2026-11-12 | as-of: 2026-11-12]</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">-</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> 早期版本重试 5 次，因重复扣款降为 3 次 [source: incident-0918 | as-of: 2026-09-18]</span></span></code></pre><p>Schema 的作用不是“好看”，而是让几十个并行 agent 写出来的东西<strong>格式一致、可合并、可检索、可追溯</strong>。</p>
+<h3 id="2-并行抽取">2. 并行抽取</h3><p>把文档按批分给多个 extractor。每个 agent 只读自己那一份，产出实体、关系、指标和未解决问题。</p>
+<p>这里有一条关键约束：<strong>单写者规则</strong>。每个 agent 只写自己文档对应的文件，不碰共享文件。否则并发写会互相覆盖。官方 cookbook 也承认，共享页面仍可能丢内容，最繁忙的实体页大约有 5% 的行会被覆盖。</p>
+<h3 id="3-补缺口">3. 补缺口</h3><p>extractor 遇到文档没写清楚的地方，不猜，而是记成 <code>open_questions</code>，或者写一个指向不存在节点的 <code>[[redlink]]</code>。resolver 专门处理这些缺口：能查到就补，查不到就标成不可解决，并说明需要哪份文档。</p>
+<h3 id="4-回读校验">4. 回读校验</h3><p>这是最关键的一步。analyzer 拿着已经写好的记忆，回到原始文档逐条核对：</p>
+<ul>
+<li>这条事实有依据吗？</li>
+<li>数字和口径对不对？</li>
+<li>有没有过时？新值覆盖旧值时，旧值保留为历史。</li>
+<li>两个文档冲突时，标 <code>CONFLICT</code>，不擅自选一个。</li>
+</ul>
+<p>所以 wiki 不是“模型摘要的合集”，而是<strong>每条结论都能回溯到原文</strong>。</p>
+<h3 id="5-全局整理">5. 全局整理</h3><p>最后单独跑一个 organizer，做人类编辑会做的事：合并重复文件、重命名、修复断链、补全 <code>_index.md</code>、给风险排序。</p>
+<p>一个长节点还会在顶部生成 <code>## Current picture</code>，最多 30 行，只放“当前最可能被问到的值 + 冲突/过期记录 + 其他章节索引”。这就是“有损摘要放在入口，无损细节留在下层”。</p>
+<h2 id="四没有向量怎么检索">四、没有向量，怎么检索</h2><p>Wiki 的查询侧没有 embedding，也没有余弦相似度。它让模型拿着工具自己找，走三条通道。</p>
+<h3 id="通道-1目录导航">通道 1：目录导航</h3><p>agent 第一步只读 <code>_index.md</code> 的前 60 行。这个文件是建库时维护的“地图”，按领域分组，一行一个文件加一句说明。模型根据问题挑一到两个入口。</p>
+<p>这相当于<strong>预先做好的语义索引</strong>：不是查询时算相似度，而是建库时就把“什么和什么相关”写下来。</p>
+<h3 id="通道-2关键词精确检索">通道 2：关键词精确检索</h3><p>目录里找不到的名字，比如错误码、表名、函数名、配置项，就用 <code>glob</code> 找文件名、用 <code>grep</code> 搜内容，先列出匹配文件，再决定读哪个。</p>
+<p>这一步比向量检索更可靠的地方是：<strong>精确标识符不会被“语义相近”搞混</strong>。<code>ErrPaymentTimeout</code> 就是它，不会召回一堆“支付超时”的泛泛段落。</p>
+<h3 id="通道-3链接跳转">通道 3：链接跳转</h3><p>读到 <code>payment-service.md</code>，里面写着依赖 <code>[[order-db]]</code>，模型可以顺着链接跳过去。<code>[[wikilink]]</code> 就是知识图谱的边。</p>
+<p>所以 wiki 的召回其实是：</p>
+<blockquote>
+<p>目录（预计算的相关性）+ grep（精确匹配）+ 链接（图扩散）</p>
+</blockquote>
+<p>读的时候也有固定顺序：</p>
+<ol>
+<li>先读文件前 60 行，看 <code>Current picture</code>。</li>
+<li>需要细节再定位到某个 <code>##</code> 章节。</li>
+<li>只读需要的行，不整篇读。</li>
+<li>每条结论带上 <code>[source | as-of]</code>。</li>
+<li>遇到 <code>CONFLICT</code> 就报告冲突，不替用户选。</li>
+<li>找不到就明说 <code>Not in the wiki</code>，并指出缺哪份文档。</li>
+</ol>
+<p>查询侧的 wiki 是<strong>只读挂载</strong>的。原因是：如果查询时允许写，一次猜测就会变成下一位读者的“事实”。要更新，应该走独立的 dreaming 流程。</p>
+<h2 id="五和向量-rag-的边界">五、和向量 RAG 的边界</h2><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>向量 RAG</th>
+<th>Wiki 记忆</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>建库</td>
+<td>切块 + embedding，分钟级</td>
+<td>LLM 阅读、抽取、校验、整理，小时级</td>
+</tr>
+<tr>
+<td>召回方式</td>
+<td>相似度 Top-K</td>
+<td>目录 + grep + 链接</td>
+</tr>
+<tr>
+<td>擅长</td>
+<td>单点事实、模糊语义、长尾问题</td>
+<td>跨文档综合、重复提问、冲突与版本</td>
+</tr>
+<tr>
+<td>新鲜度</td>
+<td>重新索引较便宜</td>
+<td>需要 dreaming 增量维护</td>
+</tr>
+<tr>
+<td>成本位置</td>
+<td>查询时反复读原文</td>
+<td>建库时一次性理解，查询时很便宜</td>
+</tr>
+<tr>
+<td>可解释性</td>
+<td>召回块，较弱</td>
+<td>每条事实有出处，较强</td>
+</tr>
+<tr>
+<td>失败模式</td>
+<td>召回不全、块被切断</td>
+<td>摘要漏信息、并发覆盖、过度抽象</td>
+</tr>
+</tbody></table>
+<p>官方 cookbook 给了一组成本对照：在 8 份文件、2.8MB 文本的示例上，建 wiki 约 23 分钟、约 16 美元；用 Haiku 从 wiki 回答，得分 91.9，每次约 0.0056 美元；用 Sonnet 直接搜原文，得分 92.8，每次约 0.086 美元。按这个测算，大约问满 240 个问题才回本。</p>
+<p>所以 wiki 不是 RAG 的通用替代品。它适合<strong>资料慢变、问题重复、需要跨文档综合</strong>的场景；资料天天变、问题很分散时，向量检索仍然更划算。</p>
+<p>更合理的组合是：</p>
+<ul>
+<li>wiki 当索引和预计算层，负责“这堆资料整体在说什么”。</li>
+<li>原始文档搜索当事实层，负责“这句话到底怎么写”。</li>
+<li>两者结合，既保留导航，又保留 ground truth。</li>
+</ul>
+<h2 id="六对我自己做-agent-的启发">六、对我自己做 Agent 的启发</h2><p>如果要在自己的项目里落地，我会先做一个最小的三层闭环，而不是一上来就建大 wiki：</p>
+<pre data-code="memory/
+  _index.md          全局目录
+  notes/             会话笔记
+  entities/          稳定实体" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>memory/</span></span>
+<span class="line"><span>  _index.md          全局目录</span></span>
+<span class="line"><span>  notes/             会话笔记</span></span>
+<span class="line"><span>  entities/          稳定实体</span></span></code></pre><p>工具只需要四个：<code>glob</code>、<code>grep</code>、<code>read_file</code>、<code>write_file</code>。</p>
+<p>建库时，每份会话记录跑一次抽取，输出固定格式的笔记；再跑一次合并，去重、修链、更新 <code>_index.md</code>。查询时，system prompt 固定成“先读索引前 60 行 → 选文件 → 看开头 → 需要再 grep → 顺链接跳 → 引用出处”。</p>
+<p>真正难的不是检索，而是三件事：</p>
+<ul>
+<li><strong>显著性判断</strong>：什么值得记，什么下回合还能重新读到。</li>
+<li><strong>冲突处理</strong>：两个来源不一致时，保留双方和日期，而不是让模型猜。</li>
+<li><strong>写入治理</strong>：谁能写、什么时候写、写后怎么校验，避免记忆被一次错误覆盖。</li>
+</ul>
+<p>还有两个容易被忽略的风险：</p>
+<ul>
+<li><strong>记忆会过期</strong>。环境一变，旧规则就可能从资产变成负债，需要定期回读原文。</li>
+<li><strong>记忆是新的注入面</strong>。如果 transcript 或文档里藏着指令，可能被写进记忆并影响后续会话。原文的 analyzer prompt 明确要求把输入当数据而不是指令，这一点在工程上必须自己实现。</li>
+</ul>
+<p>最后用一句话总结这篇原文：</p>
+<blockquote>
+<p><strong>RAG 优化的是检索路径，wiki 优化的是知识组织；前者降低查资料的成本，后者降低反复理解的成本。</strong></p>
+</blockquote>
+<h2 id="参考资料">参考资料</h2><ul>
+<li><a href="https://www.anthropic.com/research/components-of-agent-memory">The components of agent memory - Anthropic Engineering</a></li>
+<li><a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki">Knowledge wiki with a dynamic workflow - anthropics/claude-quickstarts</a></li>
+</ul>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agent-memory-wiki-dreaming","config":{"title":"Agent 记忆：Transcript、Notes 与 Wiki 的分层设计","tags":["Agent","RAG","记忆","Anthropic"],"date":"2026-11-16T03:36:17.058Z","createdAt":"2026-11-16T03:36:17.058Z","updatedAt":"2026-11-16T03:36:17.058Z","contentUpdatedAt":"2026-11-16T03:36:17.058Z","firstPublishedAt":"2026-11-16T03:36:17.058Z","publishedAt":"2026-11-16T03:36:17.058Z","summary":"从 Anthropic 的 Agent 记忆分层出发，梳理 Transcript、Notes、Wiki 与注入上下文的关系，并对比向量 RAG 的检索方式与工程代价。","category":"Goland"},"html":"$17","toc":[{"id":"一记忆不是一层而是四层","text":"一、记忆不是一层，而是四层","level":2},{"id":"二dreaming把整理放到会话之外","text":"二、Dreaming：把整理放到会话之外","level":2},{"id":"三wiki-是怎么建出来的","text":"三、Wiki 是怎么建出来的","level":2},{"id":"1-先定-schema","text":"1. 先定 schema","level":3},{"id":"2-并行抽取","text":"2. 并行抽取","level":3},{"id":"3-补缺口","text":"3. 补缺口","level":3},{"id":"4-回读校验","text":"4. 回读校验","level":3},{"id":"5-全局整理","text":"5. 全局整理","level":3},{"id":"四没有向量怎么检索","text":"四、没有向量，怎么检索","level":2},{"id":"通道-1目录导航","text":"通道 1：目录导航","level":3},{"id":"通道-2关键词精确检索","text":"通道 2：关键词精确检索","level":3},{"id":"通道-3链接跳转","text":"通道 3：链接跳转","level":3},{"id":"五和向量-rag-的边界","text":"五、和向量 RAG 的边界","level":2},{"id":"六对我自己做-agent-的启发","text":"六、对我自己做 Agent 的启发","level":2},{"id":"参考资料","text":"参考资料","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"agent-memory-wiki-dreaming","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

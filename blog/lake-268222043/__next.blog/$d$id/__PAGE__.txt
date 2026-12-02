@@ -1,37 +1,740 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-268222043","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T15740,<h2 id="一项目初始化">一、项目初始化</h2><p>基础床就按一个 vue 项目;</p>
+<pre data-code="# 1. 创建 Vue 项目（使用 Vite）
+npm create vue@版本号(3.3.4)
+建议创建的时候 保留使用 路由的配置
+
+# 2. 进入项目目录
+cd my-project
+
+# 3. 安装依赖
+npm install
+
+# 4. 安装 Element Plus（UI 组件库）
+npm install element-plus
+
+# 5. 安装 Vue Router（路由）(保留了就不需要这个了)
+npm install vue-router@4
+
+# 6. 启动项目
+npm run dev" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 1. 创建 Vue 项目（使用 Vite）</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">npm</span><span style="color:#50A14F;--shiki-dark:#98C379"> create</span><span style="color:#50A14F;--shiki-dark:#98C379"> vue@版本号</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">3.3.4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">建议创建的时候</span><span style="color:#50A14F;--shiki-dark:#98C379"> 保留使用</span><span style="color:#50A14F;--shiki-dark:#98C379"> 路由的配置</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 2. 进入项目目录</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">cd</span><span style="color:#50A14F;--shiki-dark:#98C379"> my-project</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 3. 安装依赖</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">npm</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 4. 安装 Element Plus（UI 组件库）</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">npm</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> element-plus</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 5. 安装 Vue Router（路由）(保留了就不需要这个了)</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">npm</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> vue-router@4</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"># 6. 启动项目</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">npm</span><span style="color:#50A14F;--shiki-dark:#98C379"> run</span><span style="color:#50A14F;--shiki-dark:#98C379"> dev</span></span></code></pre><h2 id="二完整目录结构">二、完整目录结构</h2><p>使用 vscode 打开创建出的 vue项目使用下面的框架实现路由开发</p>
+<pre data-code="my-project/
+├── index.html
+├── package.json
+├── vite.config.js
+├── src/
+│   ├── main.js
+│   ├── App.vue
+│   │
+│   ├── router/
+│   │   └── index.js              ← 路由配置
+│   │
+│   ├── views/
+│   │   ├── layout/               ← 布局文件夹
+│   │   │   └── index.vue         ← 布局组件（头+菜单+内容区）
+│   │   │
+│   │   ├── login/                ← 登录页（独立）
+│   │   │   └── index.vue
+│   │   │
+│   │   ├── index/                ← 首页
+│   │   │   └── index.vue
+│   │   │
+│   │   ├── clazz/                ← 班级管理
+│   │   │   └── index.vue
+│   │   │
+│   │   ├── stu/                  ← 学员管理
+│   │   │   └── index.vue
+│   │   │
+│   │   └── emp/                  ← 员工管理
+│   │       └── index.vue
+│   │
+│   └── styles/                   ← 全局样式（可选）
+│       └── global.css
+│
+└── .gitignore" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>my-project/</span></span>
+<span class="line"><span>├── index.html</span></span>
+<span class="line"><span>├── package.json</span></span>
+<span class="line"><span>├── vite.config.js</span></span>
+<span class="line"><span>├── src/</span></span>
+<span class="line"><span>│   ├── main.js</span></span>
+<span class="line"><span>│   ├── App.vue</span></span>
+<span class="line"><span>│   │</span></span>
+<span class="line"><span>│   ├── router/</span></span>
+<span class="line"><span>│   │   └── index.js              ← 路由配置</span></span>
+<span class="line"><span>│   │</span></span>
+<span class="line"><span>│   ├── views/</span></span>
+<span class="line"><span>│   │   ├── layout/               ← 布局文件夹</span></span>
+<span class="line"><span>│   │   │   └── index.vue         ← 布局组件（头+菜单+内容区）</span></span>
+<span class="line"><span>│   │   │</span></span>
+<span class="line"><span>│   │   ├── login/                ← 登录页（独立）</span></span>
+<span class="line"><span>│   │   │   └── index.vue</span></span>
+<span class="line"><span>│   │   │</span></span>
+<span class="line"><span>│   │   ├── index/                ← 首页</span></span>
+<span class="line"><span>│   │   │   └── index.vue</span></span>
+<span class="line"><span>│   │   │</span></span>
+<span class="line"><span>│   │   ├── clazz/                ← 班级管理</span></span>
+<span class="line"><span>│   │   │   └── index.vue</span></span>
+<span class="line"><span>│   │   │</span></span>
+<span class="line"><span>│   │   ├── stu/                  ← 学员管理</span></span>
+<span class="line"><span>│   │   │   └── index.vue</span></span>
+<span class="line"><span>│   │   │</span></span>
+<span class="line"><span>│   │   └── emp/                  ← 员工管理</span></span>
+<span class="line"><span>│   │       └── index.vue</span></span>
+<span class="line"><span>│   │</span></span>
+<span class="line"><span>│   └── styles/                   ← 全局样式（可选）</span></span>
+<span class="line"><span>│       └── global.css</span></span>
+<span class="line"><span>│</span></span>
+<span class="line"><span>└── .gitignore</span></span></code></pre><hr>
+<h2 id="三核心配置文件">三、核心配置文件</h2><p>1. src/main.js - 入口文件</p>
+<p>导入使用到的依赖 (后端为主)</p>
+<pre data-code="import { createApp } from &#39;vue&#39;
+import ElementPlus from &#39;element-plus&#39;
+import &#39;element-plus/dist/index.css&#39;        // Element Plus 样式
+import router from &#39;./router&#39;                // 导入路由配置
+import App from &#39;./App.vue&#39;
+
+const app = createApp(App)
+
+app.use(ElementPlus)    // 注册 Element Plus
+app.use(router)         // 注册路由
+app.mount(&#39;#app&#39;)       // 挂载到 index.html 的 #app" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>import { createApp } from 'vue'</span></span>
+<span class="line"><span>import ElementPlus from 'element-plus'</span></span>
+<span class="line"><span>import 'element-plus/dist/index.css'        // Element Plus 样式</span></span>
+<span class="line"><span>import router from './router'                // 导入路由配置</span></span>
+<span class="line"><span>import App from './App.vue'</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>const app = createApp(App)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>app.use(ElementPlus)    // 注册 Element Plus</span></span>
+<span class="line"><span>app.use(router)         // 注册路由</span></span>
+<span class="line"><span>app.mount('#app')       // 挂载到 index.html 的 #app</span></span></code></pre><h3 id="2-srcappvue---根组件只有一级路由出口">2. src/App.vue - 根组件（只有一级路由出口）</h3><p>实现渲染的目标 为XXX</p>
+<pre data-code="&lt;template&gt;
+  &lt;!-- 一级路由出口：根据 URL 显示 Layout 或 Login --&gt;
+  &lt;router-view /&gt;
+&lt;/template&gt;
+
+&lt;style&gt;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  width: 100%;
+}
+&lt;/style&gt;" data-language="css" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  &#x3C;!-- 一级路由出口：根据 URL 显示 Layout 或 Login --</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">router-view</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">*</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  margin: </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  padding: </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  box-sizing: </span><span style="color:#383A42;--shiki-dark:#D19A66">border-box</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">html</span><span style="color:#A626A4;--shiki-dark:#ABB2BF">,</span><span style="color:#E45649;--shiki-dark:#E06C75"> body</span><span style="color:#A626A4;--shiki-dark:#ABB2BF">,</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> #app</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  height: </span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">%</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  width: </span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">%</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><h3 id="3srcrouterindexjs---路由配置">3.src/router/index.js - 路由配置</h3><p>配置内部的路由跳转机制, 最好 直接使用嵌套类型的 页面布局. 直接就使用 compoment : 直接就定向好展示的视图 , 也可以后期使用redirect 实现重定向 ;</p>
+<p>javascript</p>
+<pre data-code="import { createRouter, createWebHistory } from &#39;vue-router&#39;
+import LayoutView from &#39;@/views/layout/index.vue&#39;
+
+const routes = [
+  {
+    path: &#39;/&#39;,
+    component: LayoutView,      // 登录后所有页面共用布局
+    redirect: &#39;/index&#39;,         // 默认重定向到首页
+    children: [
+      { path: &#39;index&#39;, name: &#39;index&#39;, component: () =&gt; import(&#39;@/views/index/index.vue&#39;) },
+      { path: &#39;clazz&#39;, name: &#39;clazz&#39;, component: () =&gt; import(&#39;@/views/clazz/index.vue&#39;) },
+      { path: &#39;stu&#39;, name: &#39;stu&#39;, component: () =&gt; import(&#39;@/views/stu/index.vue&#39;) },
+      { path: &#39;emp&#39;, name: &#39;emp&#39;, component: () =&gt; import(&#39;@/views/emp/index.vue&#39;) }
+    ]
+  },
+  {
+    path: &#39;/login&#39;,
+    name: &#39;login&#39;,
+    component: () =&gt; import(&#39;@/views/login/index.vue&#39;)  // 独立，全屏显示
+  }
+]
+
+const router = createRouter({
+  history: createWebHistory(),  // HTML5 历史模式，去除 URL 中的 #
+  routes
+})
+//不是纯前端补血; 
+// 路由守卫：检查登录状态
+router.beforeEach((to, from, next) =&gt; {
+  const token = localStorage.getItem(&#39;token&#39;)
+  if (to.path !== &#39;/login&#39; &amp;&amp; !token) {
+    // 未登录且不是去登录页，强制跳转到登录页
+    next(&#39;/login&#39;)
+  } else {
+    next()
+  }
+})
+
+export default router" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span><span style="color:#50A14F;--shiki-dark:#98C379"> createRouter,</span><span style="color:#50A14F;--shiki-dark:#98C379"> createWebHistory</span><span style="color:#50A14F;--shiki-dark:#98C379"> }</span><span style="color:#50A14F;--shiki-dark:#98C379"> from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'vue-router'</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> LayoutView</span><span style="color:#50A14F;--shiki-dark:#98C379"> from</span><span style="color:#50A14F;--shiki-dark:#98C379"> '@/views/layout/index.vue'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">const</span><span style="color:#50A14F;--shiki-dark:#98C379"> routes</span><span style="color:#50A14F;--shiki-dark:#98C379"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> [</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    path:</span><span style="color:#50A14F;--shiki-dark:#98C379"> '/',</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    component:</span><span style="color:#50A14F;--shiki-dark:#98C379"> LayoutView,</span><span style="color:#50A14F;--shiki-dark:#98C379">      //</span><span style="color:#50A14F;--shiki-dark:#98C379"> 登录后所有页面共用布局</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    redirect:</span><span style="color:#50A14F;--shiki-dark:#98C379"> '/index',</span><span style="color:#50A14F;--shiki-dark:#98C379">         //</span><span style="color:#50A14F;--shiki-dark:#98C379"> 默认重定向到首页</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    children:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> [</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      { </span><span style="color:#4078F2;--shiki-dark:#61AFEF">path:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'index',</span><span style="color:#50A14F;--shiki-dark:#98C379"> name:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'index',</span><span style="color:#50A14F;--shiki-dark:#98C379"> component:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () => import('@/views/index/index.vue') },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      { </span><span style="color:#4078F2;--shiki-dark:#61AFEF">path:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'clazz',</span><span style="color:#50A14F;--shiki-dark:#98C379"> name:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'clazz',</span><span style="color:#50A14F;--shiki-dark:#98C379"> component:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () => import('@/views/clazz/index.vue') },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      { </span><span style="color:#4078F2;--shiki-dark:#61AFEF">path:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'stu',</span><span style="color:#50A14F;--shiki-dark:#98C379"> name:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'stu',</span><span style="color:#50A14F;--shiki-dark:#98C379"> component:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () => import('@/views/stu/index.vue') },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      { </span><span style="color:#4078F2;--shiki-dark:#61AFEF">path:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'emp',</span><span style="color:#50A14F;--shiki-dark:#98C379"> name:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'emp',</span><span style="color:#50A14F;--shiki-dark:#98C379"> component:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () => import('@/views/emp/index.vue') }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    ]</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    path:</span><span style="color:#50A14F;--shiki-dark:#98C379"> '/login',</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    name:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'login',</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    component:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () => import(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">'@/views/login/index.vue'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)  // 独立，全屏显示</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">const</span><span style="color:#50A14F;--shiki-dark:#98C379"> router</span><span style="color:#50A14F;--shiki-dark:#98C379"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> createRouter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">({</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">  history</span><span style="color:#50A14F;--shiki-dark:#98C379">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> createWebHistory</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#50A14F;--shiki-dark:#98C379">,</span><span style="color:#50A14F;--shiki-dark:#98C379">  //</span><span style="color:#50A14F;--shiki-dark:#98C379"> HTML5</span><span style="color:#50A14F;--shiki-dark:#98C379"> 历史模式，去除</span><span style="color:#50A14F;--shiki-dark:#98C379"> URL</span><span style="color:#50A14F;--shiki-dark:#98C379"> 中的</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> #</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  routes</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//不是纯前端补血</span><span style="color:#383A42;--shiki-dark:#ABB2BF">; </span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 路由守卫：检查登录状态</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">router.beforeEach((to,</span><span style="color:#50A14F;--shiki-dark:#98C379"> from,</span><span style="color:#50A14F;--shiki-dark:#98C379"> next</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) => </span><span style="color:#50A14F;--shiki-dark:#98C379">{</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  const</span><span style="color:#50A14F;--shiki-dark:#98C379"> token</span><span style="color:#50A14F;--shiki-dark:#98C379"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> localStorage.getItem</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">'token'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#4078F2;--shiki-dark:#61AFEF">to.path</span><span style="color:#50A14F;--shiki-dark:#98C379"> !==</span><span style="color:#50A14F;--shiki-dark:#98C379"> '/login'</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> &#x26;&#x26; !</span><span style="color:#4078F2;--shiki-dark:#61AFEF">token</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    //</span><span style="color:#50A14F;--shiki-dark:#98C379"> 未登录且不是去登录页，强制跳转到登录页</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    next(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">'/login'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  } </span><span style="color:#A626A4;--shiki-dark:#C678DD">else</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    next</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">export</span><span style="color:#E45649;--shiki-dark:#E06C75"> default</span><span style="color:#E45649;--shiki-dark:#E06C75"> router</span></span></code></pre><h3 id="4-srcviewslayoutindexvue---布局组件">4. src/views/layout/index.vue - 布局组件</h3><pre data-code="&lt;template&gt;  //直接渲染展示的标签
+  &lt;div class=&quot;common-layout&quot;&gt;
+    &lt;el-container&gt;
+      &lt;!-- 头部区域 --&gt;
+      &lt;el-header class=&quot;header&quot;&gt;
+        &lt;span class=&quot;title&quot;&gt;智能学习辅助系统&lt;/span&gt;
+        &lt;span class=&quot;right-tool&quot;&gt;
+          &lt;a href=&quot;#&quot; @click.prevent=&quot;handleChangePwd&quot;&gt;
+            &lt;el-icon&gt;&lt;EditPen /&gt;&lt;/el-icon&gt; 修改密码
+          &lt;/a&gt;
+          &lt;span class=&quot;separator&quot;&gt;|&lt;/span&gt;
+          &lt;a href=&quot;#&quot; @click.prevent=&quot;handleLogout&quot;&gt;
+            &lt;el-icon&gt;&lt;SwitchButton /&gt;&lt;/el-icon&gt; 退出登录
+          &lt;/a&gt;
+        &lt;/span&gt;
+      &lt;/el-header&gt;
+
+      &lt;el-container&gt;
+        &lt;!-- 左侧菜单 --&gt;
+        &lt;el-aside width=&quot;220px&quot; class=&quot;aside&quot;&gt;
+          &lt;el-menu router :default-active=&quot;$route.path&quot;&gt;
+            &lt;!-- 首页 --&gt;
+            &lt;el-menu-item index=&quot;/index&quot;&gt;
+              &lt;el-icon&gt;&lt;Promotion /&gt;&lt;/el-icon&gt; 首页
+            &lt;/el-menu-item&gt;
+
+            &lt;!-- 班级学员管理（带子菜单） --&gt;
+            &lt;el-sub-menu index=&quot;manage&quot;&gt;
+              &lt;template #title&gt;
+                &lt;el-icon&gt;&lt;Menu /&gt;&lt;/el-icon&gt; 班级学员管理
+              &lt;/template&gt;
+              &lt;el-menu-item index=&quot;/clazz&quot;&gt;
+                &lt;el-icon&gt;&lt;HomeFilled /&gt;&lt;/el-icon&gt; 班级管理
+              &lt;/el-menu-item&gt;
+              &lt;el-menu-item index=&quot;/stu&quot;&gt;
+                &lt;el-icon&gt;&lt;UserFilled /&gt;&lt;/el-icon&gt; 学员管理
+              &lt;/el-menu-item&gt;
+            &lt;/el-sub-menu&gt;
+
+            &lt;!-- 员工管理 --&gt;
+            &lt;el-menu-item index=&quot;/emp&quot;&gt;
+              &lt;el-icon&gt;&lt;Avatar /&gt;&lt;/el-icon&gt; 员工管理
+            &lt;/el-menu-item&gt;
+          &lt;/el-menu&gt;
+        &lt;/el-aside&gt;
+
+        &lt;!-- 右侧内容区域（二级路由出口） --&gt;
+        &lt;el-main&gt;
+          &lt;router-view /&gt;
+        &lt;/el-main&gt;
+      &lt;/el-container&gt;
+    &lt;/el-container&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+
+&lt;script setup&gt;
+import { useRouter } from &#39;vue-router&#39;
+import { ElMessage } from &#39;element-plus&#39;
+
+const router = useRouter()
+
+const handleLogout = () =&gt; {
+  localStorage.removeItem(&#39;token&#39;)
+  router.push(&#39;/login&#39;)
+  ElMessage.success(&#39;已退出登录&#39;)
+}
+
+const handleChangePwd = () =&gt; {
+  // 跳转到修改密码页面或打开弹窗
+  router.push(&#39;/change-pwd&#39;)
+}
+&lt;/script&gt;
+
+&lt;style scoped&gt;
+.common-layout {
+  height: 100vh;
+  width: 100%;
+}
+
+.header {
+  background-image: linear-gradient(to right, #00547d, #007fa4, #00aaa0, #00d072, #a8eb12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: white;
+  font-size: 32px;
+  font-family: 楷体;
+  font-weight: bolder;
+}
+
+.right-tool {
+  color: white;
+}
+
+.right-tool a {
+  color: white;
+  text-decoration: none;
+}
+
+.separator {
+  margin: 0 12px;
+}
+
+.aside {
+  border-right: 1px solid #e6e6e6;
+  height: calc(100vh - 60px);
+}
+&lt;/style&gt;" data-language="vue" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>  //直接渲染展示的标签</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"common-layout"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-container</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">      &#x3C;!-- 头部区域 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-header</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"header"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">span</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"title"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>智能学习辅助系统&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">span</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">span</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"right-tool"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">a</span><span style="color:#986801;--shiki-dark:#D19A66"> href</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"#"</span><span style="color:#986801;--shiki-dark:#D19A66"> @click.prevent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"handleChangePwd"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">EditPen</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> />&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 修改密码</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">span</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"separator"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>|&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">span</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">a</span><span style="color:#986801;--shiki-dark:#D19A66"> href</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"#"</span><span style="color:#986801;--shiki-dark:#D19A66"> @click.prevent</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"handleLogout"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">SwitchButton</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> />&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 退出登录</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">a</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">span</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-header</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-container</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        &#x3C;!-- 左侧菜单 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-aside</span><span style="color:#986801;--shiki-dark:#D19A66"> width</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"220px"</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"aside"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu</span><span style="color:#986801;--shiki-dark:#D19A66"> router</span><span style="color:#986801;--shiki-dark:#D19A66"> :default-active</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"$route.path"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            &#x3C;!-- 首页 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#986801;--shiki-dark:#D19A66"> index</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"/index"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">Promotion</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> />&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 首页</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            &#x3C;!-- 班级学员管理（带子菜单） --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-sub-menu</span><span style="color:#986801;--shiki-dark:#D19A66"> index</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"manage"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> #</span><span style="color:#986801;--shiki-dark:#D19A66">title</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">Menu</span><span style="color:white;--shiki-dark:#FFFFFF"> /</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 班级学员管理</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#986801;--shiki-dark:#D19A66"> index</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"/clazz"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">HomeFilled</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> />&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 班级管理</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#986801;--shiki-dark:#D19A66"> index</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"/stu"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">UserFilled</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> />&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 学员管理</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-sub-menu</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            &#x3C;!-- 员工管理 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#986801;--shiki-dark:#D19A66"> index</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"/emp"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">              &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">Avatar</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> />&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-icon</span><span style="color:#383A42;--shiki-dark:#ABB2BF">> 员工管理</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu-item</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-menu</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-aside</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        &#x3C;!-- 右侧内容区域（二级路由出口） --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">router-view</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-main</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-container</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-container</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">script</span><span style="color:#986801;--shiki-dark:#D19A66"> setup</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#E45649;--shiki-dark:#E06C75">useRouter</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="color:#A626A4;--shiki-dark:#C678DD">from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'vue-router'</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#E45649;--shiki-dark:#E06C75">ElMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="color:#A626A4;--shiki-dark:#C678DD">from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'element-plus'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#986801;--shiki-dark:#E5C07B"> router</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> useRouter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> handleLogout</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () </span><span style="color:#A626A4;--shiki-dark:#C678DD">=></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">  localStorage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">removeItem</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'token'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">  router</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">push</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'/login'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">  ElMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'已退出登录'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> handleChangePwd</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () </span><span style="color:#A626A4;--shiki-dark:#C678DD">=></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // 跳转到修改密码页面或打开弹窗</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">  router</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">push</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'/change-pwd'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">script</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#986801;--shiki-dark:#D19A66"> scoped</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.common-layout</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  height: </span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">vh</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  width: </span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">%</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.header</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  background-image: </span><span style="color:#0184BC;--shiki-dark:#56B6C2">linear-gradient</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(to </span><span style="color:#383A42;--shiki-dark:#D19A66">right</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">00547d</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">007fa4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">00aaa0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">00d072</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">a8eb12</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  display: </span><span style="color:#383A42;--shiki-dark:#D19A66">flex</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  justify-content: </span><span style="color:#383A42;--shiki-dark:#D19A66">space-between</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  align-items: </span><span style="color:#383A42;--shiki-dark:#D19A66">center</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.title</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  color: </span><span style="color:#986801;--shiki-dark:#D19A66">white</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  font-size: </span><span style="color:#986801;--shiki-dark:#D19A66">32</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  font-family: 楷体;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  font-weight: </span><span style="color:#383A42;--shiki-dark:#D19A66">bolder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.right-tool</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  color: </span><span style="color:#986801;--shiki-dark:#D19A66">white</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.right-tool</span><span style="color:#E45649;--shiki-dark:#E06C75"> a</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  color: </span><span style="color:#986801;--shiki-dark:#D19A66">white</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  text-decoration: </span><span style="color:#383A42;--shiki-dark:#D19A66">none</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.separator</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  margin: </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#986801;--shiki-dark:#D19A66"> 12</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.aside</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  border-right: </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#D19A66"> solid</span><span style="color:#986801;--shiki-dark:#D19A66"> #</span><span style="color:#0184BC;--shiki-dark:#D19A66">e6e6e6</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  height: </span><span style="color:#0184BC;--shiki-dark:#56B6C2">calc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">vh</span><span style="color:#383A42;--shiki-dark:#56B6C2"> -</span><span style="color:#986801;--shiki-dark:#D19A66"> 60</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><h3 id="5-srcviewsloginindexvue---登录页">5. src/views/login/index.vue - 登录页</h3><pre data-code="&lt;template&gt;
+  &lt;div class=&quot;login-container&quot;&gt;
+    &lt;div class=&quot;login-box&quot;&gt;
+      &lt;h2&gt;用户登录&lt;/h2&gt;
+      &lt;el-input v-model=&quot;username&quot; placeholder=&quot;用户名&quot; /&gt;
+      &lt;el-input v-model=&quot;password&quot; type=&quot;password&quot; placeholder=&quot;密码&quot; /&gt;
+      &lt;el-button type=&quot;primary&quot; @click=&quot;handleLogin&quot;&gt;登录&lt;/el-button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+
+&lt;script setup&gt;
+import { ref } from &#39;vue&#39;
+import { useRouter } from &#39;vue-router&#39;
+import { ElMessage } from &#39;element-plus&#39;
+
+const router = useRouter()
+const username = ref(&#39;&#39;)
+const password = ref(&#39;&#39;)
+
+const handleLogin = async () =&gt; {  实现类同步, 方便维护代码
+  // 调用后端登录接口
+  // 假设登录成功
+  if (username.value &amp;&amp; password.value) {
+    localStorage.setItem(&#39;token&#39;, &#39;fake-token&#39;)
+    ElMessage.success(&#39;登录成功&#39;)
+    router.push(&#39;/index&#39;)
+  } else {
+    ElMessage.error(&#39;请输入用户名和密码&#39;)
+  }
+}
+&lt;/script&gt;
+
+&lt;style scoped&gt;
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-box {
+  width: 400px;
+  padding: 40px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 30px;
+}
+
+.login-box .el-input {
+  margin-bottom: 20px;
+}
+
+.login-box .el-button {
+  width: 100%;
+}
+&lt;/style&gt;" data-language="vue" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"login-container"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"login-box"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">h2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>用户登录&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">h2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-input</span><span style="color:#986801;--shiki-dark:#D19A66"> v-model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"username"</span><span style="color:#986801;--shiki-dark:#D19A66"> placeholder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"用户名"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-input</span><span style="color:#986801;--shiki-dark:#D19A66"> v-model</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"password"</span><span style="color:#986801;--shiki-dark:#D19A66"> type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"password"</span><span style="color:#986801;--shiki-dark:#D19A66"> placeholder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"密码"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">el-button</span><span style="color:#986801;--shiki-dark:#D19A66"> type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"primary"</span><span style="color:#986801;--shiki-dark:#D19A66"> @click</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"handleLogin"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>登录&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">el-button</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">script</span><span style="color:#986801;--shiki-dark:#D19A66"> setup</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#E45649;--shiki-dark:#E06C75">ref</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="color:#A626A4;--shiki-dark:#C678DD">from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'vue'</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#E45649;--shiki-dark:#E06C75">useRouter</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="color:#A626A4;--shiki-dark:#C678DD">from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'vue-router'</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="color:#E45649;--shiki-dark:#E06C75">ElMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="color:#A626A4;--shiki-dark:#C678DD">from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'element-plus'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#986801;--shiki-dark:#E5C07B"> router</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> useRouter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#986801;--shiki-dark:#E5C07B"> username</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> ref</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">''</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#986801;--shiki-dark:#E5C07B"> password</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> ref</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">''</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">const</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> handleLogin</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> async</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> () </span><span style="color:#A626A4;--shiki-dark:#C678DD">=></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {  </span><span style="color:#383A42;--shiki-dark:#E06C75">实现类同步</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#383A42;--shiki-dark:#E06C75">方便维护代码</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // 调用后端登录接口</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  // 假设登录成功</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  if</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#383A42;--shiki-dark:#E5C07B">username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">value</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> &#x26;&#x26;</span><span style="color:#383A42;--shiki-dark:#E5C07B"> password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">value</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">    localStorage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setItem</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'token'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">'fake-token'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">    ElMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'登录成功'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">    router</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">push</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'/index'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  } </span><span style="color:#A626A4;--shiki-dark:#C678DD">else</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">    ElMessage</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">'请输入用户名和密码'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">script</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#986801;--shiki-dark:#D19A66"> scoped</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.login-container</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  height: </span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">vh</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  display: </span><span style="color:#383A42;--shiki-dark:#D19A66">flex</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  justify-content: </span><span style="color:#383A42;--shiki-dark:#D19A66">center</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  align-items: </span><span style="color:#383A42;--shiki-dark:#D19A66">center</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  background: </span><span style="color:#0184BC;--shiki-dark:#56B6C2">linear-gradient</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">135</span><span style="color:#986801;--shiki-dark:#E06C75">deg</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">667eea</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#986801;--shiki-dark:#E06C75">%</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">#</span><span style="color:#0184BC;--shiki-dark:#D19A66">764ba2</span><span style="color:#986801;--shiki-dark:#D19A66"> 100</span><span style="color:#986801;--shiki-dark:#E06C75">%</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.login-box</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  width: </span><span style="color:#986801;--shiki-dark:#D19A66">400</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  padding: </span><span style="color:#986801;--shiki-dark:#D19A66">40</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  background: </span><span style="color:#986801;--shiki-dark:#D19A66">white</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  border-radius: </span><span style="color:#986801;--shiki-dark:#D19A66">8</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  box-shadow: </span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#986801;--shiki-dark:#D19A66"> 20</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> rgba</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66">0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66">0.1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  text-align: </span><span style="color:#383A42;--shiki-dark:#D19A66">center</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.login-box</span><span style="color:#E45649;--shiki-dark:#E06C75"> h2</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  margin-bottom: </span><span style="color:#986801;--shiki-dark:#D19A66">30</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.login-box</span><span style="color:#986801;--shiki-dark:#D19A66"> .el-input</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  margin-bottom: </span><span style="color:#986801;--shiki-dark:#D19A66">20</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.login-box</span><span style="color:#986801;--shiki-dark:#D19A66"> .el-button</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  width: </span><span style="color:#986801;--shiki-dark:#D19A66">100</span><span style="color:#986801;--shiki-dark:#E06C75">%</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><h3 id="6-普通页面示例srcviewsindexindexvue">6. 普通页面示例（src/views/index/index.vue）</h3><pre data-code="&lt;template&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;h1&gt;首页&lt;/h1&gt;
+    &lt;p&gt;欢迎使用智能学习辅助系统&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+
+&lt;style scoped&gt;
+.page {
+  padding: 24px;
+}
+&lt;/style&gt;" data-language="html" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"page"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">h1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>首页&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">h1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">p</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>欢迎使用智能学习辅助系统&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">p</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">div</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">template</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#986801;--shiki-dark:#D19A66"> scoped</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">.page</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  padding: </span><span style="color:#986801;--shiki-dark:#D19A66">24</span><span style="color:#986801;--shiki-dark:#E06C75">px</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">style</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><hr>
+<h2 id="四vite-配置可选">四、Vite 配置（可选）</h2><pre data-code="// vite.config.js
+import { defineConfig } from &#39;vite&#39;
+import vue from &#39;@vitejs/plugin-vue&#39;
+import path from &#39;path&#39;
+
+export default defineConfig({
+  plugins: [vue()],
+  resolve: {
+    alias: {
+      &#39;@&#39;: path.resolve(__dirname, &#39;./src&#39;)  // 配置 @ 别名
+    }
+  },
+  server: {
+    port: 5173,
+    proxy: {
+      &#39;/api&#39;: {
+        target: &#39;http://localhost:8080&#39;,   // 后端地址
+        changeOrigin: true,
+        rewrite: (path) =&gt; path.replace(/^\/api/, &#39;&#39;)
+      }
+    }
+  }
+})" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> vite.config.js</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span><span style="color:#50A14F;--shiki-dark:#98C379"> defineConfig</span><span style="color:#50A14F;--shiki-dark:#98C379"> }</span><span style="color:#50A14F;--shiki-dark:#98C379"> from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'vite'</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> vue</span><span style="color:#50A14F;--shiki-dark:#98C379"> from</span><span style="color:#50A14F;--shiki-dark:#98C379"> '@vitejs/plugin-vue'</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">import</span><span style="color:#50A14F;--shiki-dark:#98C379"> path</span><span style="color:#50A14F;--shiki-dark:#98C379"> from</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'path'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">export</span><span style="color:#E45649;--shiki-dark:#E06C75"> default</span><span style="color:#E45649;--shiki-dark:#E06C75"> defineConfig</span><span style="color:#383A42;--shiki-dark:#ABB2BF">({</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  plugins:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> [vue()],</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  resolve:</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span></span>
+<span class="line"><span style="color:#0184BC;--shiki-dark:#56B6C2">    alias</span><span style="color:#50A14F;--shiki-dark:#98C379">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">      '@'</span><span style="color:#0184BC;--shiki-dark:#56B6C2">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> path.resolve</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">__dirname,</span><span style="color:#50A14F;--shiki-dark:#98C379"> './src'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)  </span><span style="color:#50A14F;--shiki-dark:#98C379">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 配置</span><span style="color:#50A14F;--shiki-dark:#98C379"> @</span><span style="color:#50A14F;--shiki-dark:#98C379"> 别名</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  },</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">  server:</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    port:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 5173,</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    proxy:</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">      '/api'</span><span style="color:#0184BC;--shiki-dark:#56B6C2">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> {</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">        target:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'http://localhost:8080',</span><span style="color:#50A14F;--shiki-dark:#98C379">   //</span><span style="color:#50A14F;--shiki-dark:#98C379"> 后端地址</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">        changeOrigin:</span><span style="color:#986801;--shiki-dark:#D19A66"> true</span><span style="color:#50A14F;--shiki-dark:#98C379">,</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">        rewrite:</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (path) => path.replace(</span><span style="color:#4078F2;--shiki-dark:#61AFEF">/^\/api/,</span><span style="color:#50A14F;--shiki-dark:#98C379"> ''</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">      }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span></code></pre><hr>
+<h2 id="五完整运行逻辑流程图">五、完整运行逻辑流程图</h2><pre data-code="1. npm run dev
+       ↓
+2. 浏览器打开 http://localhost:5173
+       ↓
+3. index.html 加载，包含 &lt;div id=&quot;app&quot;&gt;&lt;/div&gt;
+       ↓
+4. main.js 执行
+   - 创建 Vue 应用
+   - 注册 Element Plus
+   - 注册 路由
+   - 挂载到 #app
+       ↓
+5. App.vue 渲染到 #app
+   - App.vue 中有 &lt;router-view /&gt;
+       ↓
+6. 路由匹配当前 URL
+   - 无 token → 跳转 /login → 显示 LoginView（全屏登录页）
+   - 有 token → 显示 LayoutView（布局组件）
+       ↓
+7. LayoutView 渲染
+   - 显示 头部 + 左侧菜单
+   - 内部 &lt;router-view /&gt; 显示子页面
+       ↓
+8. 用户点击菜单 → 路由跳转 → 只替换 LayoutView 中的子页面" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>1. npm run dev</span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>2. 浏览器打开 http://localhost:5173</span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>3. index.html 加载，包含 &#x3C;div id="app">&#x3C;/div></span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>4. main.js 执行</span></span>
+<span class="line"><span>   - 创建 Vue 应用</span></span>
+<span class="line"><span>   - 注册 Element Plus</span></span>
+<span class="line"><span>   - 注册 路由</span></span>
+<span class="line"><span>   - 挂载到 #app</span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>5. App.vue 渲染到 #app</span></span>
+<span class="line"><span>   - App.vue 中有 &#x3C;router-view /></span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>6. 路由匹配当前 URL</span></span>
+<span class="line"><span>   - 无 token → 跳转 /login → 显示 LoginView（全屏登录页）</span></span>
+<span class="line"><span>   - 有 token → 显示 LayoutView（布局组件）</span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>7. LayoutView 渲染</span></span>
+<span class="line"><span>   - 显示 头部 + 左侧菜单</span></span>
+<span class="line"><span>   - 内部 &#x3C;router-view /> 显示子页面</span></span>
+<span class="line"><span>       ↓</span></span>
+<span class="line"><span>8. 用户点击菜单 → 路由跳转 → 只替换 LayoutView 中的子页面</span></span></code></pre><h2 id="六实现测试">六.实现测试</h2><p>可以直接使用 APIfox 创建出一个可以实现访问 的接口,</p>
+<p>需要生成的随机响应数据 需要生成格式 :</p>
+<p>可以直接使用 接口文档 中的JSON 样例来实现生成随机的模板 :</p>
+<p>软件可以直接生成 云端的Mock 提供访问 ;</p>
+<h2 id="section"></h2>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268222043","config":{"title":"Vue：路由、布局与项目配置","tags":["JAVA","Web前端开发 + AI"],"date":"2026-05-03T06:20:08.000Z","createdAt":"2026-05-03T06:20:08.000Z","updatedAt":"2026-05-03T07:18:51.000Z","contentUpdatedAt":"2026-05-03T07:01:58.000Z","firstPublishedAt":"2026-05-03T06:20:16.241Z","publishedAt":"2026-05-03T07:01:58.000Z","summary":"一、项目初始化基础床就按一个 vue 项目; # 1. 创建 Vue 项目（使用 Vite） npm create vue@版本号(3.3.4) 建议创建的时候 保留使用 路由的配置 # 2. 进入项目目录 cd my-project # 3. 安装依赖 npm install # 4. 安装...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268222043,"slug":"ybq3y7xskn87al4r","directory":["Web前端开发 + AI","Vue3","Vue 工程化","Vue 工程化项目完整配置流程"],"status":1,"empty":false,"bodySha256":"1dcc41484a5499c73465598dfc157f4411681c8be2393ad1a078b2d3aaa8ba40","missingImageReferences":[]}},"html":"$17","toc":[{"id":"一项目初始化","text":"一、项目初始化","level":2},{"id":"二完整目录结构","text":"二、完整目录结构","level":2},{"id":"三核心配置文件","text":"三、核心配置文件","level":2},{"id":"2-srcappvue---根组件只有一级路由出口","text":"2\\. src/App\\.vue \\- 根组件（只有一级路由出口）","level":3},{"id":"3srcrouterindexjs---路由配置","text":"3\\.src/router/index\\.js \\- 路由配置","level":3},{"id":"4-srcviewslayoutindexvue---布局组件","text":"4\\. src/views/layout/index\\.vue \\- 布局组件","level":3},{"id":"5-srcviewsloginindexvue---登录页","text":"5\\. src/views/login/index\\.vue \\- 登录页","level":3},{"id":"6-普通页面示例srcviewsindexindexvue","text":"6\\. 普通页面示例（src/views/index/index\\.vue）","level":3},{"id":"四vite-配置可选","text":"四、Vite 配置（可选）","level":2},{"id":"五完整运行逻辑流程图","text":"五、完整运行逻辑流程图","level":2},{"id":"六实现测试","text":"六\\.实现测试","level":2},{"id":"section","text":"","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-268222043","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

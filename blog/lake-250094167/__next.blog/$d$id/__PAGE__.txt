@@ -1,37 +1,135 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-250094167","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T3757,<h3 id="1-object-是所有类的父类-超类">1. Object 是所有类的父类 : 超类</h3><p><code>public Object object</code> 是一个<strong>公有的 Object 类型成员变量声明</strong></p>
+<p>object = new Object(); 设计一个Object 对象 , 可以实现调用object内部所有函数</p>
+<p>设计函数传入类型为Object obj 可以在调用函数的时候传入任意数据</p>
+<ul>
+<li>深浅拷贝 :</li>
+</ul>
+<p>浅拷贝 : 只会基础 复制值传给拷贝对象 , 对引用型 只会传递对象地址 , 实际还是原来的对象;</p>
+<p>深拷贝 : 无论是引用还是基本类型 , 会将引用类型中的全部内容拷贝为一个新的对象 , 包含成员变量</p>
+<p>clone 拷贝方法 : 在主方法调用时需要在方法后加上 throws CloneNotSupportedException</p>
+<p>clone重写 : return super clone() ; 后要加上接口 : 直接加上 Cloneable</p>
+<p>拷贝出的对象 与 原对象 指向一个地址 : java 中的拷贝实现浅拷贝</p>
+<p>注意 :</p>
+<ol>
+<li><strong>对象是新对象</strong> ✓（内存地址不同）</li>
+<li><strong>基本类型字段</strong>：复制的是<strong>值</strong>（不是地址）</li>
+<li><strong>引用类型字段</strong>：复制的是<strong>引用地址</strong>（指向同一个对象）</li>
+</ol>
+<h3 id="2-java8后-接口中的默认方法">2. ( Java8后 )<strong>接口中的默认方法 :</strong></h3><p>在接口中实现默认方法 : 默认方法接口 和 父类中的方法会冲突( 会优先调用父类中的方法 ) ;</p>
+<pre data-code="default void  study(){
+    System.out.println(&quot;默认实现&quot;);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">default</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF">  study</span><span style="color:#383A42;--shiki-dark:#E06C75">(){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"默认实现"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>可以实现静态变量( 实则为常量 ) , 静态方法 : static( 系统会自己补 ) int a = 10 ; ( 加final 或者 static 都是多余的 )</p>
+<ul>
+<li>(java9后 )接口条件继续放宽　:</li>
+</ul>
+<p>允许private方法 : 只能内部使用 , 让其他内部的 public 和 static , default 使用</p>
+<ul>
+<li>枚举类 ( 基础类 )</li>
+</ul>
+<p>创建一个enum 枚举类 ;</p>
+<p>类中属性必须全部大写 : [ 静态常量 ]</p>
+<p>将类中的需要限制变量定义为枚举类型 , 传入数据 和 返回值 都要限制为枚举类型</p>
+<p>添加限制 , 实现控制输入合法性 : 传入对应方法的值只能为 枚举类 变量名 = 枚举类.属性名 ;</p>
+<p>直接状态 : s.setName(system.STUDY);</p>
+<p>已知状态的字符串获取关联词 : s.setName(system.valueOf(&quot;STUDY&quot;));</p>
+<p>可以内部创建方法 :</p>
+<pre data-code="public enum system {
+    SLEEP(&quot;dingyi&quot;), RUNNING(&quot;sau&quot;) , STUDY (&quot;hui&quot;) ;  //后面加上对应字段实现调用状态时写出对应状态的描述
+
+    String name ;    //内部创建参数
+
+    system(String name){     //构造枚举变量 : 实现关联词命名
+        this.name = name;
+    }
+
+    public String getName(){
+        return name ;
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> enum</span><span style="color:#C18401;--shiki-dark:#E5C07B"> system</span><span style="color:#383A42;--shiki-dark:#E06C75"> {</span></span>
+<span class="line"><span style="color:#986801;--shiki-dark:#D19A66">    SLEEP</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"dingyi"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66"> RUNNING</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"sau"</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66"> STUDY</span><span style="color:#383A42;--shiki-dark:#E06C75"> (</span><span style="color:#50A14F;--shiki-dark:#98C379">"hui"</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  //后面加上对应字段实现调用状态时写出对应状态的描述</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    String</span><span style="color:#E45649;--shiki-dark:#E06C75"> name </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //内部创建参数</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">    system</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){     </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//构造枚举变量 : 实现关联词命名</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        this</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">name</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> name;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> getName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> name ;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><pre data-code="Student s = new Student() ;
+s.setName(system.SLEEP);  得到枚举变量
+System.out.println(s.getName().getName());   第一个返回枚举变量, 第二个调用枚举类的函数进行输出
+System.out.println(system.STUDY.getName()); 和上面类似获取状态关联词" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">Student</span><span style="color:#E45649;--shiki-dark:#E06C75"> s </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Student</span><span style="color:#383A42;--shiki-dark:#E06C75">() </span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">system</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">SLEEP</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span><span style="color:#383A42;--shiki-dark:#E06C75">  得到枚举变量</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">s</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">().</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#383A42;--shiki-dark:#E06C75">   第一个返回枚举变量</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#383A42;--shiki-dark:#E06C75"> 第二个调用枚举类的函数进行输出</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">system</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">STUDY</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getName</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span><span style="color:#383A42;--shiki-dark:#E06C75"> 和上面类似获取状态关联词</span></span></code></pre><ul>
+<li>记录类型 : 实现记录一些不可变数据的类</li>
+</ul>
+<p>创建一个记录类 : 会自动编译出public get , equals , toString等方法 ;</p>
+<pre data-code="public record Dingdan(int id , String product , String adress) {
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> record</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dingdan</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#E06C75"> id </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#383A42;--shiki-dark:#E06C75"> product </span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#383A42;--shiki-dark:#E06C75"> adress) </span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><pre data-code="Dingdan m = new Dingdan(1 , &quot;chabaidao&quot; , &quot;xinan&quot;) ;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>Dingdan m = new Dingdan(1 , "chabaidao" , "xinan") ;</span></span></code></pre><p>这时候直接sout(m) 后者 sout(m.属性名) 输出 : Dingdan[id=1, product=chabaidao, adress=xinan]</p>
+<p>可以在记录类中实现重写方法 : equals 或者其他方法( 设计传入类型为Object obj )</p>
+<p>无法内部设计方法修改 传入的id名( final )</p>
+<ul>
+<li>( Java17 ) 密封类</li>
+</ul>
+<p>添加 final 关键词实现 防继承 ; ( 太激进 )</p>
+<p>添加 sealed 关键字 , 表示密封类 类名后添加 permits 允许记录的子类</p>
+<p>sealed 和 final 无法共存</p>
+<p>必须要有子类继承</p>
+<p>子类必须要标记为final , sealed 同父类 继续继承下去 或是 non-sealed ( 允许所有人继承 ; )类型</p>
+<pre data-code="[访问修饰符] [sealed/non-sealed/final] class 类名 
+[extends 父类] [implements 接口...] 
+[permits 子类...] {
+    // 类体
+}" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>[访问修饰符] [sealed/non-sealed/final] class 类名 </span></span>
+<span class="line"><span>[extends 父类] [implements 接口...] </span></span>
+<span class="line"><span>[permits 子类...] {</span></span>
+<span class="line"><span>    // 类体</span></span>
+<span class="line"><span>}</span></span></code></pre><p><strong>当第一个子类声明为</strong> <code>sealed</code> <strong>时，第二个子类继承的是第一个子类，而不是原始父类。</strong></p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-250094167","config":{"title":"Java 对象拷贝与类型设计：接口、枚举、record 和密封类","tags":["JAVA","java学习路线"],"date":"2025-12-23T11:38:56.000Z","createdAt":"2025-12-23T11:38:56.000Z","updatedAt":"2026-04-12T08:07:27.000Z","contentUpdatedAt":"2026-04-12T08:07:26.000Z","firstPublishedAt":"2025-12-23T11:40:04.900Z","publishedAt":"2026-04-12T08:07:26.000Z","summary":"1. Object 是所有类的父类 : 超类public Object object 是一个公有的 Object 类型成员变量声明object = new Object(); 设计一个Object 对象 , 可以实现调用object内部所有函数设计函数传入类型为Object obj 可以在调用...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":250094167,"slug":"dt7qd5w4fb3k0gs4","directory":["java学习路线","基础语法学习","第五天学习"],"status":1,"empty":false,"bodySha256":"836b0969d2052239a5b7afc2c4a7a21725bd59f7577e6f3b021027ae83b15707","missingImageReferences":[]}},"html":"$17","toc":[{"id":"1-object-是所有类的父类-超类","text":"1\\. Object 是所有类的父类 : 超类","level":3},{"id":"2-java8后-接口中的默认方法","text":"2\\. \\( Java8后 \\)**接口中的默认方法 :**","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-250094167","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

@@ -1,37 +1,124 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-274765747","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T29b5,<p>现代改动很大 :</p>
+<p>在现在创建 服务端 server 的时候 :</p>
+<p>创造的 结构体 中必须要加上 :</p>
+<ul>
+<li>结构体名字随便起（VideoServer / MyServer / 都行）</li>
+<li>rpc 方法名必须和 proto 一致（Say）</li>
+<li>新版 gRPC 接口强制带一个私有方法，包外写不了</li>
+<li><strong>唯一办法：嵌入 UnimplementedXXXServer，自动继承私有方法</strong></li>
+<li><strong>不是不让你自定义结构体，是接口里有个你写不出的私有方法</strong></li>
+</ul>
+<p><code>RPC</code>是<code>Remote Procedure Call</code>的简称，中文叫远程过程调用</p>
+<p>简单的说，就是调用远程方法和调用本地方法一样</p>
+<p>那么grpc就是由 <code>google</code>开发的一个高性能、通用的开源<code>RPC</code>框架</p>
+<h1 id="环境准备">环境准备</h1><p>只需要在windows上安装protoc转换工具</p>
+<p><a href="https://github.com/protocolbuffers/protobuf/releases/tag/v3.9.0">https://github.com/protocolbuffers/protobuf/releases/tag/v3.9.0</a></p>
+<pre data-code="https://github.com/protocolbuffers/protobuf/releases/download/v29.3/protoc-29.3-win64.zip
+// 都需要安装的依赖
+生成 Protobuf 消息代码（替代旧版 protoc-gen-go 的核心功能）
+bash运行go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.36.5
+生成 gRPC 服务代码（新版 gRPC 必须，旧版插件无法生成）
+bash运行go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.5.1
+go get github.com/golang/protobuf/proto
+go get google.golang.org/grpc
+" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">https://github.com/protocolbuffers/protobuf/releases/download/v29.3/protoc-29.3-win64.zip</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">//</span><span style="color:#50A14F;--shiki-dark:#98C379"> 都需要安装的依赖</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">生成</span><span style="color:#50A14F;--shiki-dark:#98C379"> Protobuf</span><span style="color:#50A14F;--shiki-dark:#98C379"> 消息代码（替代旧版</span><span style="color:#50A14F;--shiki-dark:#98C379"> protoc-gen-go</span><span style="color:#50A14F;--shiki-dark:#98C379"> 的核心功能）</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">bash运行go</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> google.golang.org/protobuf/cmd/protoc-gen-go@v1.36.5</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">生成</span><span style="color:#50A14F;--shiki-dark:#98C379"> gRPC</span><span style="color:#50A14F;--shiki-dark:#98C379"> 服务代码（新版</span><span style="color:#50A14F;--shiki-dark:#98C379"> gRPC</span><span style="color:#50A14F;--shiki-dark:#98C379"> 必须，旧版插件无法生成）</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">bash运行go</span><span style="color:#50A14F;--shiki-dark:#98C379"> install</span><span style="color:#50A14F;--shiki-dark:#98C379"> google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.5.1</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> github.com/golang/protobuf/proto</span></span>
+<span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">go</span><span style="color:#50A14F;--shiki-dark:#98C379"> get</span><span style="color:#50A14F;--shiki-dark:#98C379"> google.golang.org/grpc</span></span>
+<span class="line"></span></code></pre><p>安装好之后，需要将protoc的bin目录添加到环境变量中</p>
+<p>还需要将protoc-gen-go.exe的目录添加到环境变量中</p>
+<p>刚刚添加之后，可能需要重启电脑或者重启goland，才能在goland的terminal中使用</p>
+<h2 id="编写protobuf文件">编写protobuf文件</h2><p>现在还没有学过怎么编写，不用担心，先复制粘贴就行了</p>
+<p>主要是用于测试环境是否正常</p>
+<pre data-code="syntax = &quot;proto3&quot;;
+package hello_grpc;
+
+// 这里改成正确的 go_package
+// 方式1：完整模块路径（推荐）
+option go_package = &quot;hello-demo/hello_grpc&quot;;
+// 方式2：相对路径（配合 paths=source_relative）
+// option go_package = &quot;./hello_grpc&quot;;
+
+service HelloService {
+  rpc SayHello (HelloRequest) returns (HelloResponse) {}
+}
+
+message HelloRequest {
+  string name = 1;
+  string message = 2;
+}
+
+message HelloResponse {
+  string name = 1;
+  string message = 2;
+}" data-language="protobuf" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">syntax</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "proto3"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#50A14F;--shiki-dark:#98C379"> hello_grpc</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 这里改成正确的 go_package</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 方式1：完整模块路径（推荐）</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">option</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> go_package </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#50A14F;--shiki-dark:#98C379"> "hello-demo/hello_grpc"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 方式2：相对路径（配合 paths=source_relative）</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// option go_package = "./hello_grpc";</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">service</span><span style="color:#C18401;--shiki-dark:#E5C07B"> HelloService</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  rpc</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> SayHello</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">HelloRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">returns</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#C18401;--shiki-dark:#E5C07B">HelloResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {}</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> HelloRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> name</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> message</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">message</span><span style="color:#C18401;--shiki-dark:#E5C07B"> HelloResponse</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> name</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  string</span><span style="color:#E45649;--shiki-dark:#E06C75"> message</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>注意看我的路径</p>
+<p>在grpc路径下执行</p>
+<p>通过protobuf生成go文件</p>
+<pre data-code="protoc -I . --go_out=. --go_opt=paths=source_relative --go-grpc_out=. --go-grpc_opt=paths=source_relative hello.proto" data-language="shell" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">protoc</span><span style="color:#986801;--shiki-dark:#D19A66"> -I</span><span style="color:#50A14F;--shiki-dark:#98C379"> .</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go_opt=paths=source_relative</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_out=.</span><span style="color:#986801;--shiki-dark:#D19A66"> --go-grpc_opt=paths=source_relative</span><span style="color:#50A14F;--shiki-dark:#98C379"> hello.proto</span></span></code></pre><p>如果生成了这个文件，那么恭喜你，难倒50%人的环境问题已经搞定了</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-274765747","config":{"title":"gRPC 入门与环境配置","tags":["Goland","gRPC架构"],"date":"2026-06-22T08:37:24.000Z","createdAt":"2026-06-22T08:37:24.000Z","updatedAt":"2026-08-06T05:21:18.000Z","contentUpdatedAt":"2026-06-25T07:23:46.000Z","firstPublishedAt":"2026-06-22T08:37:51.062Z","publishedAt":"2026-06-25T07:23:46.000Z","summary":"现代改动很大 : 在现在创建 服务端 server 的时候 : 创造的 结构体 中必须要加上 : 结构体名字随便起（VideoServer / MyServer / 都行）rpc 方法名必须和 proto 一致","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":274765747,"slug":"kulp2qpukygtppam","directory":["gRPC架构","gRPC介绍"],"status":1,"empty":false,"bodySha256":"7b4ba922b3b5bd8e8c5ac6b77fc35e9bd042934c531ecebfdc59526d5a754d99","missingImageReferences":[]}},"html":"$17","toc":[{"id":"环境准备","text":"环境准备","level":1},{"id":"编写protobuf文件","text":"编写protobuf文件","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-274765747","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

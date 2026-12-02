@@ -1,37 +1,190 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-271097315","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T698a,<p>用于浏览器直接请求这个接口唤起下载</p>
+<pre data-code="c.Header(&quot;Content-Type&quot;, &quot;application/octet-stream&quot;)              // 表示是文件流，唤起浏览器下载，一般设置了这个，就要设置文件名
+c.Header(&quot;Content-Disposition&quot;, &quot;attachment; filename=3.文件下载.go&quot;) // 用来指定下载下来的文件名
+c.File(&quot;3.文件下载.go&quot;)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>c.Header("Content-Type", "application/octet-stream")              // 表示是文件流，唤起浏览器下载，一般设置了这个，就要设置文件名</span></span>
+<span class="line"><span>c.Header("Content-Disposition", "attachment; filename=3.文件下载.go") // 用来指定下载下来的文件名</span></span>
+<span class="line"><span>c.File("3.文件下载.go")</span></span></code></pre><ol>
+<li>要设置Content-Type，唤起浏览器下载</li>
+<li>只能是get请求</li>
+</ol>
+<p>前端请求后端接口，然后唤起浏览器下载</p>
+<pre data-code="c.Header(&quot;fileName&quot;, &quot;xxx.png&quot;)
+c.Header(&quot;msg&quot;, &quot;文件下载成功&quot;)
+c.File(&quot;uploads/12.png&quot;)" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>c.Header("fileName", "xxx.png")</span></span>
+<span class="line"><span>c.Header("msg", "文件下载成功")</span></span>
+<span class="line"><span>c.File("uploads/12.png")</span></span></code></pre><p>前端唤起浏览器下载的本质</p>
+<pre data-code="&lt;a href=&quot;文件地址&quot; download=&quot;文件名&quot;&gt;文件下载&lt;/a&gt;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>&#x3C;a href="文件地址" download="文件名">文件下载&#x3C;/a></span></span></code></pre><pre data-code="async downloadFile(row) {
+   this.$http({
+      method: &#39;post&#39;,
+      url: &#39;file/upload&#39;,
+      data:postData,
+      responseType: &quot;blob&quot;
+   }).then(res =&gt; {
+      const _res = res.data
+      let blob = new Blob([_res], {
+            type: &#39;application/png&#39;
+          });
+      let downloadElement = document.createElement(&quot;a&quot;);
+      let href = window.URL.createObjectURL(blob); //创建下载的链接
+      downloadElement.href = href;
+      downloadElement.download = res.headers[&quot;fileName&quot;]; //下载后文件名
+      document.body.appendChild(downloadElement);
+      downloadElement.click(); //点击下载
+      document.body.removeChild(downloadElement); //下载完成移除元素
+      window.URL.revokeObjectURL(href); //释放掉blob对象
+    })}" data-language="javascript" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">async</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> downloadFile</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#E06C75">row</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">   this</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">$http</span><span style="color:#383A42;--shiki-dark:#ABB2BF">({</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      method</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'post'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      url</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'file/upload'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      data</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#383A42;--shiki-dark:#E06C75">postData</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">      responseType</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> "blob"</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">   }).</span><span style="color:#4078F2;--shiki-dark:#61AFEF">then</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">res</span><span style="color:#A626A4;--shiki-dark:#C678DD"> =></span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">      const</span><span style="color:#986801;--shiki-dark:#E5C07B"> _res</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#E5C07B"> res</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">data</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">      let</span><span style="color:#383A42;--shiki-dark:#E06C75"> blob</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Blob</span><span style="color:#383A42;--shiki-dark:#ABB2BF">([</span><span style="color:#383A42;--shiki-dark:#E06C75">_res</span><span style="color:#383A42;--shiki-dark:#ABB2BF">], {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">            type</span><span style="color:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="color:#50A14F;--shiki-dark:#98C379"> 'application/png'</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          });</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">      let</span><span style="color:#383A42;--shiki-dark:#E06C75"> downloadElement</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#E5C07B"> document</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">createElement</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"a"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">      let</span><span style="color:#383A42;--shiki-dark:#E06C75"> href</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#E5C07B"> window</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">URL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">createObjectURL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#E06C75">blob</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//创建下载的链接</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">      downloadElement</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">href</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#E06C75"> href</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">      downloadElement</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">download</span><span style="color:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#E5C07B"> res</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">headers</span><span style="color:#383A42;--shiki-dark:#ABB2BF">[</span><span style="color:#50A14F;--shiki-dark:#98C379">"fileName"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">]; </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//下载后文件名</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">      document</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">body</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">appendChild</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#E06C75">downloadElement</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">      downloadElement</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">click</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(); </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//点击下载</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">      document</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">body</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">removeChild</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#E06C75">downloadElement</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//下载完成移除元素</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E5C07B">      window</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">URL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">revokeObjectURL</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-dark:#E06C75">href</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//释放掉blob对象</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    })}</span></span></code></pre><pre data-code="r.GET(&quot;/file/*filepath&quot;, func(c *gin.Context) {
+		fp := c.Param(&quot;filepath&quot;)
+		fp = strings.TrimPrefix(fp, &quot;/&quot;)
+		// 防止路径穿越
+		clean := filepath.Clean(fp)
+		if strings.Contains(clean, &quot;..&quot;) {
+			c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: &quot;invalid path&quot;})
+			return}
+		info, err := os.Stat(clean)
+		if err != nil {
+			c.JSON(http.StatusNotFound, gin.H{&quot;error&quot;: &quot;file not found&quot;})
+			return
+		}
+		if info.IsDir() {
+			c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: &quot;not a file&quot;})
+			return
+		}
+		c.File(clean)
+	})" data-language="go" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">r</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">GET</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/file/*filepath"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#A626A4;--shiki-dark:#C678DD">func</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic">c</span><span style="color:#383A42;--shiki-dark:#C678DD"> *</span><span style="color:#C18401;--shiki-dark:#E5C07B">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">Context</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		fp</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Param</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"filepath"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		fp</span><span style="color:#383A42;--shiki-dark:#E5C07B"> =</span><span style="color:#E45649;--shiki-dark:#E06C75"> strings</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">TrimPrefix</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">fp</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">"/"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">		// 防止路径穿越</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		clean</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> filepath</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Clean</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">fp</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">		if</span><span style="color:#E45649;--shiki-dark:#E06C75"> strings</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Contains</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">clean</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#50A14F;--shiki-dark:#98C379">".."</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">			c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">JSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">http</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">StatusBadRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#C18401;--shiki-dark:#E5C07B">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">H</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#50A14F;--shiki-dark:#98C379">"error"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"invalid path"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">			return</span><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#E45649;--shiki-dark:#E06C75">err</span><span style="color:#383A42;--shiki-dark:#E5C07B"> :=</span><span style="color:#E45649;--shiki-dark:#E06C75"> os</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Stat</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">clean</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">		if</span><span style="color:#E45649;--shiki-dark:#E06C75"> err</span><span style="color:#383A42;--shiki-dark:#56B6C2"> !=</span><span style="color:#986801;--shiki-dark:#D19A66"> nil</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">			c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">JSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">http</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">StatusNotFound</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#C18401;--shiki-dark:#E5C07B">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">H</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#50A14F;--shiki-dark:#98C379">"error"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"file not found"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">			return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">		}</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">		if</span><span style="color:#E45649;--shiki-dark:#E06C75"> info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">IsDir</span><span style="color:#383A42;--shiki-dark:#ABB2BF">() {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">			c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">JSON</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">http</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E06C75">StatusBadRequest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#C18401;--shiki-dark:#E5C07B">gin</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#C18401;--shiki-dark:#E5C07B">H</span><span style="color:#383A42;--shiki-dark:#ABB2BF">{</span><span style="color:#50A14F;--shiki-dark:#98C379">"error"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">"not a file"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">})</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">			return</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">		}</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">		c</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">File</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E06C75">clean</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">	})</span></span></code></pre><p>方法解读 :</p>
+<h3 id="1-stringstrimprefix">1. strings.TrimPrefix()</h3><p><strong>函数</strong>：<code>strings.TrimPrefix(s, prefix string) string</code><strong>作用</strong>：<strong>删除字符串开头指定前缀</strong></p>
+<ul>
+<li><p>本例：<code>strings.TrimPrefix(fp, &quot;/&quot;)</code></p>
+</li>
+<li><p>场景：路由拿到的路径可能自带开头 <code>/</code>，统一删掉</p>
+</li>
+<li><p>例子：</p>
+</li>
+<li><p><code>/a/b.txt</code> → <code>a/b.txt</code></p>
+</li>
+<li><p><code>file.txt</code> → 不变<strong>用途</strong>：统一路径格式，避免前缀斜杠干扰路径判断</p>
+</li>
+</ul>
+<h3 id="2-filepathclean">2. filepath.Clean()</h3><p><strong>函数</strong>：<code>filepath.Clean(path string) string</code><strong>核心功能（路径标准化）</strong></p>
+<ol>
+<li>消除 <code>.</code> 当前目录、<code>..</code> 上级目录</li>
+<li>合并多余连续斜杠</li>
+<li>去掉末尾多余 <code>/</code></li>
+<li>自动修正非法路径格式</li>
+</ol>
+<p><strong>示例</strong></p>
+<ul>
+<li><code>a/../b</code> → <code>b</code></li>
+<li><code>./upload//1.txt</code> → <code>upload/1.txt</code></li>
+<li><code>../../etc/passwd</code> → <code>../../etc/passwd</code>（<strong>不会自动删掉</strong>）</li>
+</ul>
+<p><strong>安全意义</strong>：把用户传入的<strong>杂乱路径转为系统标准路径</strong>，方便后续判断是否存在越界。</p>
+<h3 id="3-osstat">3. os.Stat()</h3><p><strong>函数</strong>：<code>os.Stat(name string) (FileInfo, error)</code><strong>作用</strong>：<strong>获取文件 / 目录元信息，不打开文件</strong> 返回两个值：</p>
+<ol>
+<li><code>FileInfo</code>：文件信息（大小、修改时间、是否文件夹）</li>
+<li><code>err</code>：错误（文件不存在、权限不足等）</li>
+</ol>
+<p><strong>常用判断</strong></p>
+<ul>
+<li><code>err != nil</code> → 文件不存在 → 返回 404</li>
+<li><code>info.IsDir()</code> → 是文件夹，拒绝访问</li>
+</ul>
+<p><strong>特点</strong>：轻量查询，只读属性，<strong>不读取文件内容</strong>。</p>
+<p>标准库中的方法汇总 :</p>
+<ul>
+<li><code>r.GET()</code>：注册 GET 请求路由</li>
+<li><code>c.Param()</code>：获取路由占位符参数</li>
+<li><code>c.JSON()</code>：返回 JSON 格式响应</li>
+<li><code>c.File()</code>：直接响应本地文件</li>
+<li><code>http.StatusXXX</code>：HTTP 状态码常量</li>
+<li><code>strings.TrimPrefix</code>：剔除前缀字符串</li>
+<li><code>filepath.Clean</code>：路径清洗标准化</li>
+<li><code>os.Stat</code>：获取文件状态信息</li>
+<li><code>info.IsDir()</code>：判断是否为目录</li>
+</ul>
+<p>最好的做法 :</p>
+<p>调下载接口的请求，后端不返回实际文件内容，而是生成一个临时下载地址</p>
+<p>前端构造a标签，再请求这个接口唤起浏览器下载</p>
+<h2 id="content-type-命令表">Content-Type 命令表</h2><p><strong>HTTP 报文头部字段</strong>，用来告诉客户端 / 服务端：<strong>本次传输的数据是什么格式</strong>，浏览器 / 服务器会根据它解析内容。</p>
+<table class="ne-table" id="sID03"><tbody><tr><td width="375"><p class="ne-p" id="uceabdcf4"><strong><span class="ne-text">取值</span></strong></p></td><td width="375"><p class="ne-p" id="u610ed2d0"><strong><span class="ne-text">用途</span></strong></p></td></tr><tr><td width="375"><p class="ne-p" id="u0794fd2b"><code class="ne-code"><span class="ne-text">text/html; charset=utf-8</span></code></p></td><td width="375"><p class="ne-p" id="ue13bfb53"><span class="ne-text">返回 HTML 页面</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u0e531203"><code class="ne-code"><span class="ne-text">application/json; charset=utf-8</span></code></p></td><td width="375"><p class="ne-p" id="u7490718d"><span class="ne-text">返回 JSON 数据</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u58800404"><code class="ne-code"><span class="ne-text">text/plain; charset=utf-8</span></code></p></td><td width="375"><p class="ne-p" id="u49a921c6"><span class="ne-text">纯文本</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u18bfe0cb"><code class="ne-code"><span class="ne-text">application/octet-stream</span></code></p></td><td width="375"><p class="ne-p" id="u47d3ae45"><span class="ne-text">二进制流，</span><strong><span class="ne-text">文件下载</span></strong></p></td></tr><tr><td width="375"><p class="ne-p" id="u4c4362d7"><code class="ne-code"><span class="ne-text">multipart/form-data</span></code></p></td><td width="375"><p class="ne-p" id="u927ba67a"><span class="ne-text">表单 + 文件上传（客户端用）</span></p></td></tr><tr><td width="375"><p class="ne-p" id="u8f980320"><code class="ne-code"><span class="ne-text">image/jpeg</span></code></p><p class="ne-p" id="u63801d9c"><span class="ne-text"> / </span><code class="ne-code"><span class="ne-text">image/png</span></code></p></td><td width="375"><p class="ne-p" id="u77d89afd"><span class="ne-text">图片</span></p></td></tr></tbody></table>
+
+<h2 id="content-disposition">Content-Disposition</h2><p>属于 <strong>HTTP 响应头</strong>，作用：告诉浏览器<strong>收到内容后，是直接展示还是当成文件下载</strong>。</p>
+<table class="ne-table" id="axZ4L"><tbody><tr><td width="250"><p class="ne-p" id="ubde28c78"><strong><span class="ne-text">固定取值</span></strong></p></td><td width="250"><p class="ne-p" id="u629f8a4b"><strong><span class="ne-text">用途</span></strong></p></td></tr><tr><td width="250"><p class="ne-p" id="u9bd2ee8a"><code class="ne-code"><span class="ne-text">inline</span></code></p></td><td width="250"><p class="ne-p" id="u6e3610aa"><span class="ne-text">内容在浏览器内直接打开</span></p></td></tr><tr><td width="250"><p class="ne-p" id="u34b17508"><code class="ne-code"><span class="ne-text">attachment; filename="xxx.xxx"</span></code></p></td><td width="250"><p class="ne-p" id="ude76bb74"><span class="ne-text">强制触发文件下载，指定默认文件名</span></p></td></tr></tbody></table>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-271097315","config":{"title":"Gin：文件响应与浏览器下载","tags":["Goland","Gin-Web框架"],"date":"2026-05-24T03:21:26.000Z","createdAt":"2026-05-24T03:21:26.000Z","updatedAt":"2026-06-30T14:00:49.000Z","contentUpdatedAt":"2026-06-30T13:52:52.000Z","firstPublishedAt":"2026-05-24T03:21:45.397Z","publishedAt":"2026-06-30T13:52:52.000Z","summary":"用于浏览器直接请求这个接口唤起下载Go复制代码c.Header(\"Content-Type\", \"application/octet-stream\") // 表示是文件流，唤起浏览器下载，一般设置了这个，就要设置文件名 c.Header(\"Content-Disposition\", \"atta...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":271097315,"slug":"km5rxlapoqxahtg2","directory":["Gin-Web框架","gin响应","响应文件"],"status":1,"empty":false,"bodySha256":"e90815676c5d8c61f3f7de33f61ffbc58d43ad2567104bb5d5649163a2fbdc59","missingImageReferences":[]}},"html":"$17","toc":[{"id":"1-stringstrimprefix","text":"1\\. strings\\.TrimPrefix\\(\\)","level":3},{"id":"2-filepathclean","text":"2\\. filepath\\.Clean\\(\\)","level":3},{"id":"3-osstat","text":"3\\. os\\.Stat\\(\\)","level":3},{"id":"content-type-命令表","text":"Content\\-Type 命令表","level":2},{"id":"content-disposition","text":"Content\\-Disposition","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-271097315","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"

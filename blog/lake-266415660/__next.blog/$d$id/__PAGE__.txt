@@ -1,37 +1,1337 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2nztwrf-zvi-u.js"
-4:"/_next/static/chunks/2nfb-2o7n19z8.js"
-5:"/_next/static/chunks/3nt17n5hcr2vh.js"
-6:"/_next/static/chunks/234ezw8bhdhyl.js"
-7:"/_next/static/chunks/3ed4jznc7nmlm.js"
-8:"/_next/static/chunks/2jzq1fvd9yqbw.js"
-9:"/_next/static/chunks/2qtskbreq20qe.js"
+3:"/_next/static/chunks/051ebs6kr9mcw.js"
+4:"/_next/static/chunks/3tq4-ze2n79bh.js"
+5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
+6:"/_next/static/chunks/3j-5v42s0_je0.js"
+7:"/_next/static/chunks/0zxlpo739xx6s.js"
+8:"/_next/static/chunks/3jetkl8807-4f.js"
+9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/21l6s40vh27qn.js"
-13:"/_next/static/chunks/2yzsmwrt4nq46.js"
-14:"/_next/static/chunks/1j77sw7jsrhxa.js"
+12:"/_next/static/chunks/2mp90m6jbodz0.js"
+13:"/_next/static/chunks/23944a9lago_g.js"
+14:"/_next/static/chunks/3-ai3axg3aj13.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[66221,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
-17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1b:"ViewportBoundary"
-1c:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/21l6s40vh27qn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yzsmwrt4nq46.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j77sw7jsrhxa.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
-f:[["children",{"s":{"n":"id","t":"d","k":"lake-266415660","s":["components","services"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
-1:[["children",{"s":"blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"PUuD080doyVu79SShzhkN"}
-19:null
-21:true
+17:T2af19,<h2 id="前言">前言</h2><p>前面的课程中，我们已经学习了Web开发的基础知识，包括像Maven、HTTP协议、SpringBootWeb基础、IOC、DI、MySQL、JDBC、Mybatis等。</p>
+<p>接下来呢，我们就要进入到后端Web实战篇的学习，在实战篇中，就要将前面学习的基础知识用起来，来完成一个大的综合案例 - Tlias智能学习辅助系统。</p>
+<p>那这个案例里面呢，包括以下功能：</p>
+<ul>
+<li>部门管理</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/f116779dfc4b1951a5efd0ee.png" alt=""></p>
+<ul>
+<li>员工管理</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/2663cc917a99e30bf4e4893b.png" alt=""></p>
+<ul>
+<li>员工信息统计</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/e416003923402cbb32e5a927.png" alt=""></p>
+<ul>
+<li>学员信息统计</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/d5391e4e449301747ee75ebc.png" alt=""></p>
+<ul>
+<li>班级、学员管理</li>
+</ul>
+<p><strong>在整个实战篇中，我们需要完成如下功能：</strong></p>
+<ul>
+<li><p>部门管理：查询、新增、修改、删除</p>
+</li>
+<li><p>员工管理：</p>
+</li>
+<li><p>查询、新增、修改、删除</p>
+</li>
+<li><p>文件上传</p>
+</li>
+<li><p>报表统计</p>
+</li>
+<li><p>登录认证</p>
+</li>
+<li><p>日志管理</p>
+</li>
+<li><p>班级管理（自己实战内容）</p>
+</li>
+<li><p>学员管理（自己实战内容）</p>
+</li>
+</ul>
+<p>那今天呢，我们就先来完成第一个模块：部门管理。</p>
+<h2 id="准备工作">准备工作</h2><h3 id="开发规范">开发规范</h3><h4 id="前后端分离开发">前后端分离开发</h4><p>在之前的课程中，我们介绍过，现在的企业项目开发有2种开发模式：<strong>前后台混合开发</strong>和<strong>前后台分离开发</strong>。d</p>
+<p>前后台混合开发，顾名思义就是前台后台代码混在一起开发，如下图所示：</p>
+<p><img src="/blogs/_assets/lakebook/e627d2938485947da7a4b607.png" alt=""></p>
+<p>这种开发模式有如下缺点：</p>
+<ul>
+<li>沟通成本高：后台人员发现前端有问题，需要找前端人员修改，前端修改成功，再交给后台人员使用</li>
+<li>分工不明确：后台开发人员需要开发后台代码，也需要开发部分前端代码。很难培养专业人才</li>
+<li>不便管理：所有的代码都在一个工程中</li>
+<li>难以维护：前端代码更新，和后台无关，但是需要整个工程包括后台一起重新打包部署。</li>
+</ul>
+<p>所以我们目前基本都是采用的前<strong>后台分离开发</strong>方式，如下图所示：</p>
+<p><img src="/blogs/_assets/lakebook/583813c67ef32dcbc51bd890.png" alt=""></p>
+<p>我们将原先的工程分为前端工程和后端工程这2个工程，然后前端工程交给专业的前端人员开发，后端工程交给专业的后端人员开发。</p>
+<p>前端页面需要数据，可以通过发送异步请求，从后台工程获取。但是，我们前后台是分开来开发的，那么前端人员怎么知道后台返回数据的格式呢？后端人员开发，怎么知道前端人员需要的数据格式呢？</p>
+<p>所以针对这个问题，我们前后台统一制定一套规范！我们前后台开发人员都需要遵循这套规范开发，这就是我们的<strong>接口****文档</strong>。</p>
+<p>接口文档有离线版和在线版本，接口文档示可以查询今天提供<strong>资料/接口文档</strong>里面的资料。</p>
+<p>那么接口文档的内容怎么来的呢？是我们后台开发者根据产品经理提供的产品原型和需求文档所撰写出来的，产品原型示例可以参考今天提供<strong>资料/页面原型</strong>里面的资料。</p>
+<p>那么基于前后台分离开发的模式下，我们后台开发者开发一个功能的具体流程如何呢？如下图所示：</p>
+<p><img src="/blogs/_assets/lakebook/3a730138c924a86a7994b6ef.png" alt=""></p>
+<ol>
+<li>需求分析：首先我们需要阅读需求文档，分析需求，理解需求。</li>
+<li>接口定义：查询接口文档中关于需求的接口的定义，包括地址，参数，响应数据类型等等</li>
+<li>前后台并行开发：各自按照接口文档进行开发，实现需求</li>
+<li>测试：前后台开发完了，各自按照接口文档进行测试</li>
+<li>前后段联调测试：前段工程请求后端工程，测试功能</li>
+</ol>
+<h4 id="restful风格">Restful风格</h4><p>我们的案例是基于当前最为主流的前后端分离模式进行开发。</p>
+<p><img src="/blogs/_assets/lakebook/5d3f5837b7a7b3eab02b77c5.png" alt=""></p>
+<p>在前后端分离的开发模式中，前后端开发人员都需要根据提前定义好的接口文档，来进行前后端功能的开发。</p>
+<p>后端开发人员：必须严格遵守提供的接口文档进行后端功能开发（保障开发的功能可以和前端对接）</p>
+<p>而在前后端进行交互的时候，我们需要基于当前主流的REST风格的API接口进行交互。</p>
+<p><strong>什么是REST风格呢?( POST , DELETE , PUT , GET ) 实现增删改查</strong></p>
+<ul>
+<li>REST（Representational State Transfer），表述性状态转换，它是一种软件架构风格。</li>
+</ul>
+<p><strong>传统URL风格如下：</strong></p>
+<ul>
+<li><a href="http://localhost:8080/user/getById?id%5C=1">http://localhost:8080/user/getById?id\=1</a> GET：查询id为1的用户</li>
+<li><a href="http://localhost:8080/user/saveUser">http://localhost:8080/user/saveUser</a> POST：新增用户</li>
+<li><a href="http://localhost:8080/user/updateUser">http://localhost:8080/user/updateUser</a> POST：修改用户</li>
+<li><a href="http://localhost:8080/user/deleteUser?id%5C=1">http://localhost:8080/user/deleteUser?id\=1</a> GET：删除id为1的用户</li>
+</ul>
+<p>我们看到，原始的传统URL呢，定义比较复杂，而且将资源的访问行为对外暴露出来了。而且，对于开发人员来说，每一个开发人员都有自己的命名习惯，就拿根据id查询用户信息来说的，不同的开发人员定义的路径可能是这样的：<code>getById</code>，<code>selectById</code>，<code>queryById</code>，<code>loadById</code>... 。 每一个人都有自己的命名习惯，如果都按照各自的习惯来，一个项目组，几十号或上百号人，那最终开发出来的项目，将会变得难以维护，没有一个统一的标准。</p>
+<p><strong>基于REST风格URL如下：</strong></p>
+<p><strong>极简风 , 实现的功能只和请求的方式有关 :</strong></p>
+<ul>
+<li><a href="http://localhost:8080/users/1">http://localhost:8080/users/1</a> GET：查询id为1的用户</li>
+<li><a href="http://localhost:8080/users">http://localhost:8080/users</a> POST：新增用户</li>
+<li><a href="http://localhost:8080/users">http://localhost:8080/users</a> PUT：修改用户</li>
+<li><a href="http://localhost:8080/users/1">http://localhost:8080/users/1</a> DELETE：删除id为1的用户</li>
+</ul>
+<p>其中总结起来，就一句话：通过URL定位要操作的资源，通过HTTP动词(请求方式)来描述具体的操作。</p>
+<p>在REST风格的URL中，通过四种请求方式，来操作数据的增删改查。</p>
+<ul>
+<li>GET ： 查询</li>
+<li>POST ：新增</li>
+<li>PUT ： 修改</li>
+<li>DELETE ：删除</li>
+</ul>
+<p>我们看到如果是基于REST风格，定义URL，URL将会<strong>更加简洁、更加规范、更加优雅</strong>。</p>
+<p><strong>注意事项：</strong></p>
+<ul>
+<li>REST是风格，是约定方式，约定不是规定，可以打破</li>
+<li>描述模块的功能通常使用复数，也就是加s的格式来描述，表示此类资源，而非单个资源。如：users、emps、books…</li>
+</ul>
+<h4 id="apifox">Apifox</h4><p>我们上面讲到，在这个案例中，我们将会基于Restful风格的接口进行交互，那么其中就涉及到常见的4中请求方式，包括：POST、DELETE、PUT、GET。</p>
+<p><img src="/blogs/_assets/lakebook/3c2fb2488ef08667e4a9d60e.png" alt=""></p>
+<p>因为在浏览器地中所发起的所有的请求，都是GET方式的请求。那大家就需要思考两个问题：</p>
+<ul>
+<li>前后端都在并行开发，后端开发完对应的接口之后，如何对接口进行请求测试呢？</li>
+<li>前后端都在并行开发，前端开发过程中，如何获取到数据，测试页面的渲染展示呢？</li>
+</ul>
+<p>那这里我们就可以借助一些接口测试工具，比如项：Postman、Apipost、Apifox等。</p>
+<p><img src="/blogs/_assets/lakebook/c9761fc67bb3e01938b63581.png" alt=""></p>
+<p>那这些工具的使用基本类似，只不过Apifox工具的功能更强强大、更加完善，所以在课程中，我们会采用功能更为强大的<strong>Apifox</strong>工具。</p>
+<h5 id="介绍">介绍</h5><p>介绍：Apifox是一款集成了Api文档、Api调试、Api Mock、Api测试的一体化协作平台。</p>
+<p>作用：接口文档管理、接口请求测试、Mock服务。</p>
+<p>官网： <a href="https://apifox%5C.com/">https://apifox\.com/</a></p>
+<p><img src="https://cdn.nlark.com/yuque/0/2026/png/63728767/1776558073882-9ddfbc26-e560-46a8-8205-7c921c977deb.png" alt=""></p>
+<h5 id="安装">安装</h5><p>下载Apifox的安装包（资料中已经提供），直接双击安装 。</p>
+<p><img src="/blogs/_assets/lakebook/1d316decb98c49d70679141a.png" alt=""></p>
+<p>安装完成之后，就可以扫码登录Apifox，就可以使用啦。。。</p>
+<p><img src="/blogs/_assets/lakebook/3cbc70a5faa43b2ecfaf0c91.png" alt=""></p>
+<p><img src="/blogs/_assets/lakebook/08837e48d0b70973952c1941.png" alt=""></p>
+<h3 id="工程搭建">工程搭建</h3><p><strong>1).</strong> *<em>创建SpringBoot工程，<strong><strong>并引入</strong></strong>web开发起步依赖、mybatis、mysql驱动、<strong><strong>lombok</strong></strong>。</em>*</p>
+<ul>
+<li>创建项目</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/86bb1fc0e0f896c5187a9ebb.png" alt=""></p>
+<p><strong>2).</strong> <strong>创建数据库及对应的表结构</strong><strong>，并在application.yml中配置数据库的基本信息。</strong></p>
+<ul>
+<li>创建<code>tlias</code>数据库，并准备<code>dept</code>部门表。 这一步实现在 Datagrip 中去实现 ;</li>
+</ul>
+<pre data-code="CREATE TABLE dept (
+  id int unsigned PRIMARY KEY AUTO_INCREMENT COMMENT &#39;ID, 主键&#39;,
+  name varchar(10) NOT NULL UNIQUE COMMENT &#39;部门名称&#39;,
+  create_time datetime DEFAULT NULL COMMENT &#39;创建时间&#39;,
+  update_time datetime DEFAULT NULL COMMENT &#39;修改时间&#39;
+) COMMENT &#39;部门表&#39;;
+
+INSERT INTO dept VALUES (1,&#39;学工部&#39;,&#39;2023-09-25 09:47:40&#39;,&#39;2024-07-25 09:47:40&#39;),
+                      (2,&#39;教研部&#39;,&#39;2023-09-25 09:47:40&#39;,&#39;2024-08-09 15:17:04&#39;),
+                      (3,&#39;咨询部&#39;,&#39;2023-09-25 09:47:40&#39;,&#39;2024-07-30 21:26:24&#39;),
+                      (4,&#39;就业部&#39;,&#39;2023-09-25 09:47:40&#39;,&#39;2024-07-25 09:47:40&#39;),
+                      (5,&#39;人事部&#39;,&#39;2023-09-25 09:47:40&#39;,&#39;2024-07-25 09:47:40&#39;),
+                      (6,&#39;行政部&#39;,&#39;2023-11-30 20:56:37&#39;,&#39;2024-07-30 20:56:37&#39;);" data-language="sql" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">CREATE</span><span style="color:#A626A4;--shiki-dark:#C678DD"> TABLE</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  id </span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> unsigned </span><span style="color:#A626A4;--shiki-dark:#C678DD">PRIMARY KEY</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> AUTO_INCREMENT COMMENT </span><span style="color:#50A14F;--shiki-dark:#98C379">'ID, 主键'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">  name</span><span style="color:#A626A4;--shiki-dark:#C678DD"> varchar</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#986801;--shiki-dark:#D19A66">10</span><span style="color:#383A42;--shiki-dark:#ABB2BF">) </span><span style="color:#A626A4;--shiki-dark:#C678DD">NOT NULL</span><span style="color:#A626A4;--shiki-dark:#C678DD"> UNIQUE</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> COMMENT </span><span style="color:#50A14F;--shiki-dark:#98C379">'部门名称'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  create_time </span><span style="color:#A626A4;--shiki-dark:#C678DD">datetime</span><span style="color:#A626A4;--shiki-dark:#C678DD"> DEFAULT</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NULL</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> COMMENT </span><span style="color:#50A14F;--shiki-dark:#98C379">'创建时间'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">  update_time </span><span style="color:#A626A4;--shiki-dark:#C678DD">datetime</span><span style="color:#A626A4;--shiki-dark:#C678DD"> DEFAULT</span><span style="color:#A626A4;--shiki-dark:#C678DD"> NULL</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> COMMENT </span><span style="color:#50A14F;--shiki-dark:#98C379">'修改时间'</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">) COMMENT </span><span style="color:#50A14F;--shiki-dark:#98C379">'部门表'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">INSERT INTO</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> dept </span><span style="color:#A626A4;--shiki-dark:#C678DD">VALUES</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'学工部'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2023-09-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2024-07-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                      (</span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'教研部'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2023-09-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2024-08-09 15:17:04'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                      (</span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'咨询部'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2023-09-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2024-07-30 21:26:24'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                      (</span><span style="color:#986801;--shiki-dark:#D19A66">4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'就业部'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2023-09-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2024-07-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                      (</span><span style="color:#986801;--shiki-dark:#D19A66">5</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'人事部'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2023-09-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2024-07-25 09:47:40'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">),</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">                      (</span><span style="color:#986801;--shiki-dark:#D19A66">6</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'行政部'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2023-11-30 20:56:37'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#50A14F;--shiki-dark:#98C379">'2024-07-30 20:56:37'</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span></code></pre><ul>
+<li>在 <code>application.yml</code> 配置文件中配置数据库的连接信息。</li>
+<li>注意格式 : .yml 文件的格式要求十分严格</li>
+</ul>
+<pre data-code="spring:  
+  application:
+    name: tlias-web-management
+  #mysql连接配置
+  datasource:
+  #下面配置的type: 操作的是操作数据库时,使用的数据库连接池中的相关配置,好的连接池子有连接的超时防护
+    type: com.alibaba.druid.pool.DruidDataSource 可以内部配置运行的 
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/自己数据库下的表 : 这个路径需要自己了解
+    username: root
+    password: 1234
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">spring</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:  </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  application</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">tlias-web-management</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  #mysql连接配置</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  datasource</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">  #下面配置的type: 操作的是操作数据库时,使用的数据库连接池中的相关配置,好的连接池子有连接的超时防护</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    type</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">com.alibaba.druid.pool.DruidDataSource 可以内部配置运行的</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    driver-class-name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">com.mysql.cj.jdbc.Driver</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    url</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#E45649;--shiki-dark:#E06C75">jdbc:mysql://localhost:3306/自己数据库下的表</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> : </span><span style="color:#50A14F;--shiki-dark:#98C379">这个路径需要自己了解</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    username</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">root</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    password</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">1234</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">mybatis</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  configuration</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    log-impl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#50A14F;--shiki-dark:#98C379">org.apache.ibatis.logging.stdout.StdOutImpl</span></span></code></pre><p><strong>3). 准备基础包结构，并引入实体类Dept及统一的响应结果封装类Result</strong></p>
+<ul>
+<li>准备基础包结构</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/63a1ad393664bfb0dc493cbf.png" alt=""></p>
+<ul>
+<li>实体类Dept</li>
+</ul>
+<pre data-code="package com.itheima.pojo;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDateTime;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Dept {
+    private Integer id;
+    private String name;
+    private LocalDateTime createTime;
+    private LocalDateTime updateTime;
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#383A42;--shiki-dark:#C678DD"> com.itheima.pojo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> lombok.AllArgsConstructor</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> lombok.Data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> lombok.NoArgsConstructor</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> java.time.LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Data</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">NoArgsConstructor</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">AllArgsConstructor</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Integer</span><span style="color:#E45649;--shiki-dark:#E06C75"> id</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#E45649;--shiki-dark:#E06C75"> name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> LocalDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> createTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> LocalDateTime</span><span style="color:#E45649;--shiki-dark:#E06C75"> updateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li>统一响应结果Result</li>
+</ul>
+<pre data-code="package com.itheima.pojo;
+
+import lombok.Data;
+import java.io.Serializable;
+
+/**
+ * 后端统一返回结果
+ */
+@Data
+public class Result {
+
+    private Integer code; //编码：1成功，0为失败
+    private String msg; //错误信息
+    private Object data; //数据
+
+    public static Result success() {
+        Result result = new Result();
+        result.code = 1;
+        result.msg = &quot;success&quot;;
+        return result;
+    }
+
+    public static Result success(Object object) {
+        Result result = new Result();
+        result.data = object;
+        result.code = 1;
+        result.msg = &quot;success&quot;;
+        return result;
+    }
+
+    public static Result error(String msg) {
+        Result result = new Result();
+        result.msg = msg;
+        result.code = 0;
+        return result;
+    }
+
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#383A42;--shiki-dark:#C678DD"> com.itheima.pojo</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> lombok.Data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> java.io.Serializable</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 后端统一返回结果</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Data</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Integer</span><span style="color:#E45649;--shiki-dark:#E06C75"> code</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> //编码：1成功，0为失败</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> String</span><span style="color:#E45649;--shiki-dark:#E06C75"> msg</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> //错误信息</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Object</span><span style="color:#E45649;--shiki-dark:#E06C75"> data</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> //数据</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        Result</span><span style="color:#E45649;--shiki-dark:#E06C75"> result</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">code</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">msg</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "success"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> result;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Object</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> object</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        Result</span><span style="color:#E45649;--shiki-dark:#E06C75"> result</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">data</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> object;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">code</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">msg</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "success"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> result;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> error</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">String</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> msg</span><span style="color:#383A42;--shiki-dark:#ABB2BF">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        Result</span><span style="color:#E45649;--shiki-dark:#E06C75"> result</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#A626A4;--shiki-dark:#C678DD"> new</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">msg</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> msg;</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">code</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> result;</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li>基础代码结构</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/83e0bb73f79d140151809415.png" alt=""></p>
+<ul>
+<li>DeptMapper</li>
+</ul>
+<pre data-code="package com.itheima.mapper;
+
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface DeptMapper {
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#383A42;--shiki-dark:#C678DD"> com.itheima.mapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> org.apache.ibatis.annotations.Mapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Mapper</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li>DeptService</li>
+</ul>
+<pre data-code="package com.itheima.service;
+
+public interface DeptService {
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#383A42;--shiki-dark:#C678DD"> com.itheima.service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li>DeptServiceImpl</li>
+</ul>
+<pre data-code="package com.itheima.service.impl;
+
+import com.itheima.service.DeptService;
+import org.springframework.stereotype.Service;
+
+@Service
+public class DeptServiceImpl implements DeptService {
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#383A42;--shiki-dark:#C678DD"> com.itheima.service.impl</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> com.itheima.service.DeptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> org.springframework.stereotype.Service</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Service</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptServiceImpl</span><span style="color:#A626A4;--shiki-dark:#C678DD"> implements</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li>DeptController</li>
+</ul>
+<pre data-code="package com.itheima.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+/**
+ * 部门管理控制器
+ */
+@RestController
+public class DeptController {
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">package</span><span style="color:#383A42;--shiki-dark:#C678DD"> com.itheima.controller</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">import</span><span style="color:#C18401;--shiki-dark:#E5C07B"> org.springframework.web.bind.annotation.RestController</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 部门管理控制器</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RestController</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptController</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="查询部门">查询部门</h2><h3 id="基本实现">基本实现</h3><h4 id="需求">需求</h4><p>查询所有的部门数据，查询出来展示在部门管理的页面中。页面原型效果如下：</p>
+<p><img src="/blogs/_assets/lakebook/9e90697dd8609ae1257af92e.png" alt=""></p>
+<h4 id="接口描述">接口描述</h4><p>参照课程资料中提供的接口文档。 <code>部门管理</code> -&gt; <code>部门列表查询</code></p>
+<h4 id="实现思路">实现思路</h4><p>明确了删除部门的需求之后，再来梳理一下实现该功能时，三层架构每一层的职责:</p>
+<p><img src="/blogs/_assets/lakebook/5d127cc75057280284603ce1.png" alt=""></p>
+<ul>
+<li>Controller层，负责接收前端发起的请求，并调用service查询部门数据，然后响应结果。</li>
+<li>Service层，负责调用Mapper接口方法，查询所有部门数据。</li>
+<li>Mapper层，执行查询所有部门数据的操作。</li>
+</ul>
+<h4 id="代码实现">代码实现</h4><p><strong>1). Controller层</strong></p>
+<p>在 <code>DeptController</code> 中，增加 <code>list</code> 方法，代码如下：</p>
+<pre data-code="/**
+ * 部门管理控制器
+ */
+@RestController
+public class DeptController {
+
+    @Autowired
+    private DeptService deptService;
+
+    /**
+     * 查询部门列表
+     */
+    @RequestMapping(&quot;/depts&quot;)
+    public Result list(){
+        List&lt;Dept&gt; deptList = deptService.findAll();
+        return Result.success(deptList);
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 部门管理控制器</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RestController</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptController</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Autowired</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#E45649;--shiki-dark:#E06C75"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 查询部门列表</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#E45649;--shiki-dark:#ABB2BF">> </span><span style="color:#E45649;--shiki-dark:#E06C75">deptList</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(deptList);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p><strong>2). Service层</strong></p>
+<p>在 <code>DeptService</code> 中，增加 <code>findAll</code>方法，代码如下：</p>
+<pre data-code="public interface DeptService {
+    /**
+     * 查询所有部门
+     */
+    public List&lt;Dept&gt; findAll();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 查询所有部门</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#4078F2;--shiki-dark:#61AFEF"> findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>在 <code>DeptServiceImpl</code> 中，增加 <code>findAll</code>方法，代码如下：</p>
+<pre data-code="@Service
+public class DeptServiceImpl implements DeptService {
+    
+    @Autowired
+    private DeptMapper deptMapper;
+
+    public List&lt;Dept&gt; findAll() {
+        return deptMapper.findAll();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Service</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptServiceImpl</span><span style="color:#A626A4;--shiki-dark:#C678DD"> implements</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Autowired</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptMapper</span><span style="color:#E45649;--shiki-dark:#E06C75"> deptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#4078F2;--shiki-dark:#61AFEF"> findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p><strong>3). Mapper层</strong></p>
+<p>在 <code>DeptMapper</code> 中，增加 <code>findAll</code>方法，代码如下：</p>
+<pre data-code="@Mapper
+public interface DeptMapper {
+    /**
+     * 查询所有部门
+     */
+    @Select(&quot;select * from dept&quot;)
+    public List&lt;Dept&gt; findAll();
+    
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Mapper</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> interface</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 查询所有部门</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Select</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"select * from dept"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span><span style="color:#4078F2;--shiki-dark:#61AFEF"> findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h4 id="接口测试">接口测试</h4><p>启动项目，然后我们就可以打开Apifox进行测试了。</p>
+<p><img src="https://cdn.nlark.com/yuque/0/2026/png/63728767/1776558075667-625c5849-cbff-4652-87a8-995c40e9aa25.png" alt=""></p>
+<p>我们发现，已经查询出了所有的部门数据，并且响应回来的就是json格式的数据，与接口文档一致。 那接下来，我们再来测试一下，这个查询操作，我们使用post、put、delete方式来请求，是否可以获取到数据。</p>
+<p><img src="/blogs/_assets/lakebook/8d1a2a73297e322d1ac84f53.png" alt=""></p>
+<p>经过测试，我们发现，现在我们其实是可以通过任何方式的请求来访问查询部门的这个接口的。 而在接口文档中，明确要求该接口的请求方式为GET，那么如何限制请求方式呢？</p>
+<ul>
+<li>方式一：在controller方法的@RequestMapping注解中通过method属性来限定。</li>
+</ul>
+<pre data-code="@RestController
+public class DeptController {
+
+    @Autowired
+    private DeptService deptService;
+
+    /**
+     * 查询部门列表
+     */
+    @RequestMapping(value = &quot;/depts&quot;, method = RequestMethod.GET)
+    public Result list(){
+        List&lt;Dept&gt; deptList = deptService.findAll();
+        return Result.success(deptList);
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RestController</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptController</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Autowired</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#E45649;--shiki-dark:#E06C75"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 查询部门列表</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#986801;--shiki-dark:#D19A66">value</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "/depts"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66"> method</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> RequestMethod</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">GET</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#E45649;--shiki-dark:#ABB2BF">> </span><span style="color:#E45649;--shiki-dark:#E06C75">deptList</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(deptList);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><ul>
+<li>方式二：在controller方法上使用，@RequestMapping的衍生注解 @GetMapping。 该注解就是标识当前方法，必须以GET方式请求。</li>
+</ul>
+<pre data-code="@RestController
+public class DeptController {
+
+    @Autowired
+    private DeptService deptService;
+
+    /**
+     * 查询部门列表
+     */
+    @GetMapping(&quot;/depts&quot;)
+    public Result list(){
+        List&lt;Dept&gt; deptList = deptService.findAll();
+        return Result.success(deptList);
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RestController</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptController</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Autowired</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#E45649;--shiki-dark:#E06C75"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 查询部门列表</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">GetMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#E45649;--shiki-dark:#ABB2BF">> </span><span style="color:#E45649;--shiki-dark:#E06C75">deptList</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(deptList);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>上述两种方式，在项目开发中，推荐使用第二种方式，简洁、优雅。</p>
+<ul>
+<li>GET方式：@GetMapping</li>
+<li>POST方式：@PostMapping</li>
+<li>PUT方式：@PutMapping</li>
+<li>DELETE方式：@DeleteMapping</li>
+</ul>
+<h4 id="数据封装">数据封装</h4><p>在上述测试中，我们发现部门的数据中，id、name两个属性是有值的，但是createTime、updateTime两个字段值并未成功封装，而数据库中是有对应的字段值的，这是为什么呢？</p>
+<p><img src="/blogs/_assets/lakebook/51fabb40976e80192eb94e0e.png" alt=""></p>
+<p>原因如下：</p>
+<ul>
+<li>实体类中的属性 建议直接和 数据库中的一摸一样 ;</li>
+<li>否则封装不成对象 返回不了一点,</li>
+<li>起别名, 封装类太复杂了</li>
+</ul>
+<p>解决方案：</p>
+<ul>
+<li>手动结果映射</li>
+<li>起别名</li>
+<li>开启驼峰命名</li>
+</ul>
+<p><strong>1).</strong> <strong>手动****结果映射</strong></p>
+<p><strong>字段名, 属性名;</strong></p>
+<p>在DeptMapper接口方法上，通过 @Results及@Result 进行手动结果映射。</p>
+<pre data-code="@Results({@Result(column = &quot;create_time&quot;, property = &quot;createTime&quot;),
+          @Result(column = &quot;update_time&quot;, property = &quot;updateTime&quot;)})
+@Select(&quot;select id, name, create_time, update_time from dept&quot;)
+//即使属性不对也是可以直接封装的; 
+public List&lt;Dept&gt; findAll();" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Results</span><span style="color:#383A42;--shiki-dark:#E06C75">({</span><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Result</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#986801;--shiki-dark:#D19A66">column</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "create_time"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66"> property</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "createTime"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">          @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Result</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#986801;--shiki-dark:#D19A66">column</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "update_time"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">,</span><span style="color:#986801;--shiki-dark:#D19A66"> property</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#50A14F;--shiki-dark:#98C379"> "updateTime"</span><span style="color:#383A42;--shiki-dark:#E06C75">)})</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Select</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"select id, name, create_time, update_time from dept"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">//即使属性不对也是可以直接封装的; </span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">Dept</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#4078F2;--shiki-dark:#61AFEF"> findAll</span><span style="color:#383A42;--shiki-dark:#E06C75">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span></code></pre><p>说明：</p>
+<ul>
+<li><code>@Results</code> 注解源码：</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/01de38f62393d3fdf11a756e.png" alt=""></p>
+<ul>
+<li><code>@Result</code>源代码：</li>
+</ul>
+<p><img src="/blogs/_assets/lakebook/fe82ca0272040eacd70d4bf5.png" alt=""></p>
+<p><strong>2). 起别名</strong></p>
+<p>在SQL语句中，对不一样的列名起别名，别名和实体类属性名一样。</p>
+<pre data-code="@Select(&quot;select id, name, create_time createTime, update_time updateTime from dept&quot;)
+public List&lt;Dept&gt; findAll();" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Select</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"select id, name, create_time createTime, update_time updateTime from dept"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> List</span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#383A42;--shiki-dark:#E06C75">Dept</span><span style="color:#383A42;--shiki-dark:#56B6C2">></span><span style="color:#4078F2;--shiki-dark:#61AFEF"> findAll</span><span style="color:#383A42;--shiki-dark:#E06C75">()</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span></code></pre><p><strong>3). 开启驼峰命名</strong><strong>(推荐)</strong></p>
+<p>如果字段名与属性名符合驼峰命名规则，mybatis会自动通过驼峰命名规则映射。驼峰命名规则： abc_xyz =&gt; abcXyz</p>
+<ul>
+<li>表中字段名：abc_xyz</li>
+<li>类中属性名：abcXyz</li>
+</ul>
+<p>在application.yml中做如下配置，开启开关。</p>
+<pre data-code="mybatis:
+  configuration:
+    map-underscore-to-camel-case: true" data-language="yaml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">mybatis</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">  configuration</span><span style="color:#383A42;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">    map-underscore-to-camel-case</span><span style="color:#383A42;--shiki-dark:#ABB2BF">: </span><span style="color:#986801;--shiki-dark:#D19A66">true</span></span></code></pre><p>要使用驼峰命名前提是 实体类的属性 与 数据库表中的字段名严格遵守驼峰命名。</p>
+<h3 id="前后端联调">前后端联调</h3><h4 id="联调测试">联调测试</h4><p>完成了查询部门的功能，我们也通过 Apifox 工具测试通过了，下面我们再基于前后端分离的方式进行接口联调。具体操作如下：</p>
+<p>*<em>1).<strong><strong>将资料中提供的 &quot;前端环境&quot; 文件夹中的压缩包，拷贝到一个</strong></strong>没有中文不带空格的目录</em>*<strong>下。</strong></p>
+<p><img src="/blogs/_assets/lakebook/e01116f24f8257ff97ef1dcb.png" alt=""></p>
+<p><strong>2). 解压(解压到当前目录)</strong></p>
+<p><img src="/blogs/_assets/lakebook/eee7c76e2fdc3a3249e4f9bc.png" alt=""></p>
+<p><strong>3). 双击</strong> <code>nginx.exe</code> <strong>启动**<strong>Nginx</strong></strong>，一闪而过，就说明nginx已启动完成。**</p>
+<p><img src="/blogs/_assets/lakebook/4efc1258c509159731c408b8.png" alt=""></p>
+<p>如果在任务管理器中，能看到上述两个进程，就说明nginx已经启动成功。</p>
+<p><strong>4). 打开浏览器，访问：</strong><a href="http://localhost:90/"><strong>http://localhost:90</strong></a></p>
+<p><img src="/blogs/_assets/lakebook/b46dc72883f5d5c9e4893931.png" alt=""></p>
+<h4 id="请求访问流程">请求访问流程</h4><p>前端工程请求服务器的地址为 <code>http://localhost:90/api/depts</code>，是如何访问到后端的tomcat服务器的？</p>
+<p><img src="/blogs/_assets/lakebook/ec555e8112fcc1e01bfe28a5.png" alt=""></p>
+<p>其实这里，是通过前端服务Nginx中提供的反向代理功能实现的。</p>
+<p>正向代理 : 隐藏客户端 ;</p>
+<p>反向代理 : 隐藏服务器 ;</p>
+<p>nginx既可以做web服务器，同时也可以做反向代理服务区<img src="/blogs/_assets/lakebook/395ba715b4e6a7d82e79a21b.png" alt=""></p>
+<p>1). 浏览器发起请求，请求的是localhost:90 ，那其实请求的是nginx服务器。</p>
+<p>2). 在nginx服务器中呢，并没有对请求直接进行处理，而是将请求转发给了后端的tomcat服务器，最终由tomcat服务器来处理该请求。</p>
+<p>这个过程就是通过nginx的反向代理实现的。 那为什么浏览器不直接请求后端的tomcat服务器，而是直接请求nginx服务器呢，主要有以下几点原因：</p>
+<p><img src="/blogs/_assets/lakebook/c7631f20b978f3ffbb679dd3.png" alt=""></p>
+<p>1). 安全：由于后端的tomcat服务器一般都会搭建集群，会有很多的服务器，把所有的tomcat暴露给前端，让前端直接请求tomcat，对于后端服务器是比较危险的。</p>
+<p>2). 灵活：基于nginx的反向代理实现，更加灵活，后端想增加、减少服务器，对于前端来说是无感知的，只需要在nginx中配置即可。</p>
+<p>3). 负载均衡：基于nginx的反向代理，可以很方便的实现后端tomcat : 会选择对应的承受压力的服务器 。</p>
+<p>具体的请求访问流程如下：</p>
+<p>listen : 监听的是90端口</p>
+<p>正则表达式 : ^ 开始 . $ 结束 ;</p>
+<p><img src="/blogs/_assets/lakebook/857f867305d64a613654634d.png" alt=""></p>
+<ol>
+<li>location：用于定义匹配特定uri请求的规则 . 制定请求的开头 , 若是可以实现会自动跳到下一步 ; 确定访问的路径 ;</li>
+<li>^~ /api/：表示精确匹配，即只匹配以/api/开头的路径。1</li>
+<li>rewrite：该指令用于重写匹配到的uri路径。</li>
+</ol>
+<p><img src="/blogs/_assets/lakebook/4925a73c5709fda3e1af6fff.png" alt=""></p>
+<p><strong>反向代理器实现路径重写</strong></p>
+<p>实现重写 , (.*) 会自动匹配请求中的内容, $1 会直接重写之前匹配的内容 ;</p>
+<p>重写之后的访问的地址 : <a href="http://localhost:8080/user">http://localhost:8080/user</a> ;</p>
+<p>实现按照 Mapping中的(&#39;/user&#39;) 的功能接口实现访问 ;</p>
+<ol start="4">
+<li>proxy_pass：该指令用于<strong>代理转发，它将匹配到的请求转发给位于后端的指令服务器</strong>。</li>
+</ol>
+<h2 id="删除部门">删除部门</h2><h3 id="需求-2">需求</h3><p>删除部门数据。在点击 &quot;删除&quot; 按钮，会根据 主键 ID 删除部门数据。</p>
+<p><img src="/blogs/_assets/lakebook/a03275f27f3e2b9dcc78dc5b.png" alt=""></p>
+<p>了解了需求之后，我们再看看接口文档中，关于删除部门的接口的描述，然后根据接口文档进行服务端接口的开发。</p>
+<h3 id="接口描述-2">接口描述</h3><p>参照课程资料中提供的接口文档。 <code>部门管理</code> -&gt; <code>删除部门</code></p>
+<p><img src="/blogs/_assets/lakebook/b85e5fabcb512889ab5e615e.png" alt=""></p>
+<h3 id="思路分析">思路分析</h3><p>明确了删除部门的需求之后，再来梳理一下实现该功能时，三层架构每一层的职责：</p>
+<p><img src="/blogs/_assets/lakebook/cfd39bf8642f7f3e3cc4e31b.png" alt=""></p>
+<h3 id="简单参数接收">简单参数接收</h3><p>我们看到，在controller中，需要接收前端传递的请求参数。 那接下来，我们就先来看看在服务器端的Controller程序中，如何获取这类简单参数。 具体的方案有如下三种：</p>
+<ul>
+<li><strong>方案一：通过原始的</strong> <code>HttpServletRequest</code> <strong>对象获取请求参数</strong></li>
+</ul>
+<pre data-code="/**
+* 根据ID删除部门 - 简单参数接收: 方式一 (HttpServletRequest)
+*/
+@DeleteMapping(&quot;/depts&quot;)
+public Result delete(HttpServletRequest request){
+    String idStr = request.getParameter(&quot;id&quot;);
+    int id = Integer.parseInt(idStr);
+    
+    System.out.println(&quot;根据ID删除部门: &quot; + id);
+    return Result.success();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">* 根据ID删除部门 - 简单参数接收: 方式一 (HttpServletRequest)</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">*/</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">DeleteMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> delete</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">HttpServletRequest</span><span style="color:#383A42;--shiki-dark:#E06C75"> request){</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    String</span><span style="color:#E45649;--shiki-dark:#E06C75"> idStr </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> request</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getParameter</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"id"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    int</span><span style="color:#E45649;--shiki-dark:#E06C75"> id </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Integer</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">parseInt</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(idStr);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    </span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据ID删除部门: "</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> id);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>这种方案实现较为繁琐，而且还需要进行手动类型转换。<strong>【项目开发很少用】</strong></p>
+<ul>
+<li><strong>方案二：通过Spring提供的</strong> <code>@RequestParam</code><strong>注解</strong><strong>，将请求参数绑定给方法形参</strong></li>
+</ul>
+<pre data-code="@DeleteMapping(&quot;/depts&quot;)
+public Result delete(@RequestParam(&quot;id&quot;) Integer deptId){
+    System.out.println(&quot;根据ID删除部门: &quot; + deptId);
+    return Result.success();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">DeleteMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> delete</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestParam</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"id"</span><span style="color:#383A42;--shiki-dark:#E06C75">) </span><span style="color:#C18401;--shiki-dark:#E5C07B">Integer</span><span style="color:#383A42;--shiki-dark:#E06C75"> deptId){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据ID删除部门: "</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> deptId);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><code>@RequestParam</code> 注解的value属性，需要与前端传递的参数名保持一致 。</p>
+<p>@RequestParam注解required属性默认为true，代表该参数必须传递，如果不传递将报错。 如果参数可选，可以将属性设置为false。</p>
+<ul>
+<li><strong>方案三：<strong><strong>如果请求参数名与形参变量名相同</strong></strong>，直接定义方法形参即可接收。（省略@RequestParam）</strong></li>
+</ul>
+<pre data-code="@DeleteMapping(&quot;/depts&quot;)
+public Result delete(Integer id){
+    System.out.println(&quot;根据ID删除部门: &quot; + deptId);
+    return Result.success();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">DeleteMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> delete</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Integer</span><span style="color:#383A42;--shiki-dark:#E06C75"> id){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据ID删除部门: "</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> deptId);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p>对于以上的这三种方案呢，我们<strong>推荐第三种方案</strong>。</p>
+<h3 id="代码实现-2">代码实现</h3><p><strong>1).</strong> <strong>Controller层</strong></p>
+<p>在 <code>DeptMapper</code> 中，增加 <code>delete</code> 方法，代码实现如下：</p>
+<pre data-code="/**
+ * 根据id删除部门 - delete http://localhost:8080/depts?id=1
+ */
+@DeleteMapping(&quot;/depts&quot;)
+public Result delete(Integer id){
+    System.out.println(&quot;根据id删除部门, id=&quot; + id);
+    deptService.deleteById(id);
+    return Result.success();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 根据id删除部门 - delete http://localhost:8080/depts?id=1</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">DeleteMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> delete</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Integer</span><span style="color:#383A42;--shiki-dark:#E06C75"> id){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据id删除部门, id="</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> id);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">deleteById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>2). Service层</strong></p>
+<p>在 <code>DeptService</code> 中，增加 <code>deleteById</code> 方法，代码实现如下：</p>
+<pre data-code="/**
+ * 根据id删除部门
+ */
+void deleteById(Integer id);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 根据id删除部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>void deleteById(Integer id);</span></span></code></pre><p>在 <code>DeptServiceImpl</code> 中，增加 <code>deleteById</code> 方法，代码实现如下：</p>
+<pre data-code="public void deleteById(Integer id) {
+    deptMapper.deleteById(id);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> deleteById</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Integer</span><span style="color:#383A42;--shiki-dark:#E06C75"> id) {</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    deptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">deleteById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>3). Mapper层</strong></p>
+<p>在 <code>DeptMapper</code> 中，增加 <code>deleteById</code> 方法，代码实现如下：</p>
+<pre data-code="/**
+ * 根据id删除部门
+ */
+@Delete(&quot;delete from dept where id = #{id}&quot;)
+void deleteById(Integer id);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 根据id删除部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>@Delete("delete from dept where id = #{id}")</span></span>
+<span class="line"><span>void deleteById(Integer id);</span></span></code></pre><p>如果mapper接口方法形参只有一个普通类型的参数，<code>#{…}</code> 里面的属性名可以随便写，如：<code>#{id}</code>、<code>#{value}</code>。</p>
+<p>对于 DML 语句来说，执行完毕，也是有返回值的，返回值代表的是增删改操作，影响的记录数，所以可以将执行 DML 语句的方法返回值设置为 Integer。 但是一般开发时，是不需要这个返回值的，所以也可以设置为void。</p>
+<p>代码编写完毕之后，我们就可以启动服务，进行测试了。</p>
+<p><img src="/blogs/_assets/lakebook/420c785d709838cb3213710a.png" alt=""></p>
+<h2 id="新增部门">新增部门</h2><h3 id="需求-3">需求</h3><p>点击 &quot;新增部门&quot; 的按钮之后，弹出新增部门表单，填写部门名称之后，点击确定之后，保存部门数据。</p>
+<p><img src="/blogs/_assets/lakebook/563aa7086ca29ca9fb04a53d.png" alt=""></p>
+<p>了解了需求之后，我们再看看接口文档中，关于新增部门的接口的描述，然后根据接口文档进行服务端接口的开发 。</p>
+<h3 id="接口描述-3">接口描述</h3><p>参照课程资料中提供的接口文档。 <code>部门管理</code> -&gt; <code>新增部门</code></p>
+<h3 id="思路分析-2">思路分析</h3><p>明确了新增部门的需求之后，再来梳理一下实现该功能时，三层架构每一层的职责：</p>
+<p><img src="/blogs/_assets/lakebook/b6f73b83ffde14404715177d.png" alt=""></p>
+<h3 id="json参数接收">json参数接收</h3><p>我们看到，在controller中，需要接收前端传递的请求参数。 那接下来，我们就先来看看在服务器端的Controller程序中，如何获取json格式的参数。</p>
+<ul>
+<li>JSON格式的参数，通常会使用一个实体对象进行接收 。</li>
+<li>规则：JSON数据的键名与方法形参对象的属性名相同，并需要使用<code>@RequestBody</code>注解标识。</li>
+</ul>
+<p>前端传递的请求参数格式为json，内容如下：<code>{&quot;name&quot;:&quot;研发部&quot;}</code>。这里，我们可以通过一个对象来接收，只需要保证对象中有name属性即可。</p>
+<p><img src="/blogs/_assets/lakebook/c79abfe3eff94ea27879932e.png" alt=""></p>
+<h3 id="代码实现-3">代码实现</h3><p><strong>1). Controller层</strong></p>
+<p>在<code>DeptController</code>中增加方法save，具体代码如下：</p>
+<pre data-code="/**
+ * 新增部门 - POST http://localhost:8080/depts   请求参数：{&quot;name&quot;:&quot;研发部&quot;}
+ */
+@PostMapping(&quot;/depts&quot;)
+public Result save(@RequestBody Dept dept){
+    System.out.println(&quot;新增部门, dept=&quot; + dept);
+    deptService.save(dept);
+    return Result.success();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 新增部门 - POST http://localhost:8080/depts   请求参数：{"name":"研发部"}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">PostMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> save</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestBody</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dept</span><span style="color:#383A42;--shiki-dark:#E06C75"> dept){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"新增部门, dept="</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> dept);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">save</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>2). Service层</strong></p>
+<p>在<code>DeptService</code>中增加接口方法save，具体代码如下：</p>
+<pre data-code="/**
+ * 新增部门
+ */
+void save(Dept dept);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 新增部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>void save(Dept dept);</span></span></code></pre><p>在<code>DeptServiceImpl</code>中增加save方法，完成添加部门的操作，具体代码如下：</p>
+<pre data-code="public void save(Dept dept) {
+    //补全基础属性
+    dept.setCreateTime(LocalDateTime.now());
+    dept.setUpdateTime(LocalDateTime.now());
+    //保存部门
+    deptMapper.insert(dept);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> save</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#383A42;--shiki-dark:#E06C75"> dept) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //补全基础属性</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setCreateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setUpdateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //保存部门</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    deptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">insert</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>3). Mapper层</strong></p>
+<pre data-code="/**
+ * 保存部门
+ */
+@Insert(&quot;insert into dept(name,create_time,update_time) values(#{name},#{createTime},#{updateTime})&quot;)
+void insert(Dept dept);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 保存部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>@Insert("insert into dept(name,create_time,update_time) values(#{name},#{createTime},#{updateTime})")</span></span>
+<span class="line"><span>void insert(Dept dept);</span></span></code></pre><p>如果在mapper接口中，需要传递多个参数，可以把多个参数封装到一个对象中。 在SQL语句中获取参数的时候，<code>#{...}</code> 里面写的是对象的属性名【注意是属性名，不是表的字段名】。</p>
+<p>代码编写完毕之后，我们就可以启动服务，进行测试了。</p>
+<p><img src="/blogs/_assets/lakebook/318a3eaef812392dc8120e0c.png" alt=""></p>
+<p><img src="/blogs/_assets/lakebook/689f14df270b7f6ddbb65230.png" alt=""></p>
+<h2 id="修改部门">修改部门</h2><p>对于任何业务的修改功能来说，一般都会分为两步进行：查询回显、修改数据。</p>
+<p><img src="/blogs/_assets/lakebook/3c411f5158e7c963c50d76b5.png" alt=""></p>
+<h3 id="查询回显">查询回显</h3><h4 id="需求-4">需求</h4><p>当我们点击 &quot;编辑&quot; 的时候，需要根据ID查询部门数据，然后用于页面回显展示。</p>
+<p><img src="/blogs/_assets/lakebook/d99e8cb030a22a5a2177320e.png" alt=""></p>
+<h4 id="接口描述-4">接口描述</h4><p>参照参照课程资料中提供的接口文档。 <code>部门管理</code> -&gt; <code>根据ID查询</code></p>
+<h4 id="思路分析-3">思路分析</h4><p>明确了根据ID查询部门的需求之后，再来梳理一下实现该功能时，三层架构每一层的职责：</p>
+<p><img src="/blogs/_assets/lakebook/c35f795b07f587088b3b78bd.png" alt=""></p>
+<p>了解了需求之后，我们再看看接口文档中，关于根据ID查询部门的接口的描述，然后根据接口文档进行服务端接口的开发 。</p>
+<h4 id="路径参数接收">路径参数接收</h4><p><code>/depts/1</code>，<code>/depts/2</code> 这种在url中传递的参数，我们称之为<strong>路径参数</strong>。 那么如何接收这样的路径参数呢 ？</p>
+<p>路径参数：通过请求URL直接传递参数，使用{…}来标识该路径参数，需要使用 <code>@PathVariable</code>获取路径参数。如下所示：</p>
+<p><img src="/blogs/_assets/lakebook/b5bf99697b81ee95482274ee.png" alt=""></p>
+<p>如果路径参数名与controller方法形参名称一致，<code>@PathVariable</code>注解的value属性是可以省略的。</p>
+<h4 id="代码实现-4">代码实现</h4><p><strong>1). Controller层</strong></p>
+<p>在 <code>DeptController</code> 中增加 <code>getById</code>方法，具体代码如下：</p>
+<pre data-code="/**
+ * 根据ID查询 - GET http://localhost:8080/depts/1
+ */
+@GetMapping(&quot;/depts/{id}&quot;)
+public Result getById(@PathVariable Integer id){
+    System.out.println(&quot;根据ID查询, id=&quot; + id);
+    Dept dept = deptService.getById(id);
+    return Result.success(dept);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 根据ID查询 - GET http://localhost:8080/depts/1</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">GetMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts/{id}"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> getById</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">PathVariable</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Integer</span><span style="color:#383A42;--shiki-dark:#E06C75"> id){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据ID查询, id="</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> id);</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">    Dept</span><span style="color:#E45649;--shiki-dark:#E06C75"> dept </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>2). Service层</strong></p>
+<p>在 <code>DeptService</code> 中增加 <code>getById</code>方法，具体代码如下：</p>
+<pre data-code="/**
+ * 根据id查询部门
+ */
+Dept getById(Integer id);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 根据id查询部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>Dept getById(Integer id);</span></span></code></pre><p>在 <code>DeptServiceImpl</code> 中增加 <code>getById</code>方法，具体代码如下：</p>
+<pre data-code="public Dept getById(Integer id) {
+    return deptMapper.getById(id);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dept</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> getById</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Integer</span><span style="color:#383A42;--shiki-dark:#E06C75"> id) {</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>3). Mapper层</strong></p>
+<p>在 <code>DeptMapper</code> 中增加 <code>getById</code> 方法，具体代码如下：</p>
+<pre data-code="/**
+* 根据ID查询部门数据
+*/
+@Select(&quot;select id, name, create_time, update_time from dept where id = #{id}&quot;)
+Dept getById(Integer id);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span>* 根据ID查询部门数据</span></span>
+<span class="line"><span>*/</span></span>
+<span class="line"><span>@Select("select id, name, create_time, update_time from dept where id = #{id}")</span></span>
+<span class="line"><span>Dept getById(Integer id);</span></span></code></pre><p>代码编写完毕之后，我们就可以启动服务，进行测试了。</p>
+<p><img src="/blogs/_assets/lakebook/13fd88050eb03a016881bfef.png" alt=""></p>
+<h3 id="修改数据">修改数据</h3><h4 id="需求-5">需求</h4><p>查询回显回来之后，就可以对部门的信息进行修改了，修改完毕之后，点击确定，此时，就需要根据ID修改部门的数据。</p>
+<p><img src="/blogs/_assets/lakebook/8c82a3a52b2009a1ef5af63d.png" alt=""></p>
+<p>了解了需求之后，我们再看看接口文档中，关于修改部门的接口的描述，然后根据接口文档进行服务端接口的开发 。</p>
+<h4 id="接口描述-5">接口描述</h4><p>参照参照课程资料中提供的接口文档。 <code>部门管理</code> -&gt; <code>修改部门</code></p>
+<h4 id="思路分析-4">思路分析</h4><p>参照接口文档，梳理三层架构每一层的职责：</p>
+<p><img src="/blogs/_assets/lakebook/82379f0e8f521d22cf3a4405.png" alt=""></p>
+<p>通过接口文档，我们可以看到前端传递的请求参数是json格式的请求参数，在Controller的方法中，我们可以通过 <code>@RequestBody</code> 注解来接收，并将其封装到一个对象中。</p>
+<h4 id="代码实现-5">代码实现</h4><p><strong>1). Controller层</strong></p>
+<p>在 <code>DeptController</code> 中增加 <code>update</code> 方法，具体代码如下：</p>
+<pre data-code="/**
+ * 修改部门 - PUT http://localhost:8080/depts  请求参数：{&quot;id&quot;:1,&quot;name&quot;:&quot;研发部&quot;}
+ */
+@PutMapping(&quot;/depts&quot;)
+public Result update(@RequestBody Dept dept){
+    System.out.println(&quot;修改部门, dept=&quot; + dept);
+    deptService.update(dept);
+    return Result.success();
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 修改部门 - PUT http://localhost:8080/depts  请求参数：{"id":1,"name":"研发部"}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">PutMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> update</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestBody</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dept</span><span style="color:#383A42;--shiki-dark:#E06C75"> dept){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    System</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">out</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">println</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"修改部门, dept="</span><span style="color:#383A42;--shiki-dark:#56B6C2"> +</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> dept);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">update</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>2). Service层</strong></p>
+<p>在 <code>DeptService</code> 中增加 <code>update</code> 方法。</p>
+<pre data-code="/**
+ * 修改部门
+ */
+void update(Dept dept);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 修改部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>void update(Dept dept);</span></span></code></pre><p>在 <code>DeptServiceImpl</code> 中增加 <code>update</code> 方法。 由于是修改操作，每一次修改数据，都需要更新updateTime。所以，具体代码如下：</p>
+<pre data-code="public void update(Dept dept) {
+    //补全基础属性
+    dept.setUpdateTime(LocalDateTime.now());
+    //保存部门
+    deptMapper.update(dept);
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> update</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#383A42;--shiki-dark:#E06C75"> dept) {</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //补全基础属性</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">setUpdateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">LocalDateTime</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">now</span><span style="color:#383A42;--shiki-dark:#ABB2BF">());</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //保存部门</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">    deptMapper</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">update</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">}</span></span></code></pre><p><strong>3). Mapper层</strong></p>
+<p>在 <code>DeptMapper</code> 中增加 <code>update</code> 方法，具体代码如下：</p>
+<pre data-code="/**
+ * 更新部门
+ */
+@Update(&quot;update dept set name = #{name},update_time = #{updateTime} where id = #{id}&quot;)
+void update(Dept dept);" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>/**</span></span>
+<span class="line"><span> * 更新部门</span></span>
+<span class="line"><span> */</span></span>
+<span class="line"><span>@Update("update dept set name = #{name},update_time = #{updateTime} where id = #{id}")</span></span>
+<span class="line"><span>void update(Dept dept);</span></span></code></pre><p>代码编写完毕之后，我们就可以启动服务，进行测试了。</p>
+<p><img src="/blogs/_assets/lakebook/656551c37f016c70168b043d.png" alt=""></p>
+<p>修改完成之后，我们可以看到最新的数据，如下：</p>
+<p><img src="/blogs/_assets/lakebook/8084a3069472bf4b6a87364e.png" alt=""></p>
+<h4 id="requestmapping">@RequestMapping</h4><p>到此呢，关于基本的部门的增删改查功能，我们已经实现了。 我们会发现，我们在 <code>DeptController</code> 中所定义的方法，所有的请求路径，都是 <code>/depts</code> 开头的，只要操作的是部门数据，请求路径都是 <code>/depts</code> 开头。</p>
+<p>那么这个时候，我们其实是可以把这个公共的路径 <code>/depts</code> 抽取到类上的，那在各个方法上，就可以省略了这个 <code>/depts</code> 路径。 代码如下：</p>
+<p><img src="/blogs/_assets/lakebook/28cf5443ab684e1cb348dabe.png" alt=""></p>
+<p>一个完整的请求路径，应该是类上的 @RequestMapping 的value属性 + 方法上的 @RequestMapping的value属性。</p>
+<h2 id="日志技术">日志技术</h2><h3 id="概述">概述</h3><ul>
+<li><p>什么是日志？</p>
+</li>
+<li><p>日志就好比生活中的日记，可以随时随地记录你生活中的点点滴滴。</p>
+</li>
+<li><p>程序中的日志，是用来记录应用程序的运行信息、状态信息、错误信息的。</p>
+</li>
+<li><p>为什么要在程序中记录日志呢？</p>
+</li>
+<li><p>便于追踪应用程序中的数据信息、程序的执行过程。</p>
+</li>
+<li><p>便于对应用程序的性能进行优化。</p>
+</li>
+<li><p>便于应用程序出现问题之后，排查问题，解决问题。</p>
+</li>
+<li><p>便于监控系统的运行状态。</p>
+</li>
+<li><p>... ...</p>
+</li>
+<li><p>之前我们编写程序时，也可以通过 <code>System.out.println(...)</code> 来输出日志，为什么我们还要学习单独的日志技术呢？</p>
+</li>
+</ul>
+<p>这是因为，如果通过 <code>System.out.println(...)</code>  来记录日志，会存在以下几点问题：</p>
+<ul>
+<li>硬编码。所有的记录日志的代码，都是硬编码，没有办法做到灵活控制，要想不输出这个日志了，只能删除掉记录日志的代码。</li>
+<li>只能输出日志到控制台。</li>
+<li>不便于程序的扩展、维护。</li>
+</ul>
+<p>所以，在现在的项目开发中，我们一般都会使用专业的日志框架，来解决这些问题。</p>
+<h3 id="日志框架">日志框架</h3><p><img src="/blogs/_assets/lakebook/8adfe1e7c4ac556e1cceee0c.png" alt=""></p>
+<ul>
+<li><strong>JUL</strong>**：**这是JavaSE平台提供的官方日志框架，也被称为JUL。配置相对简单，但不够灵活，性能较差。</li>
+<li><strong>Log4j</strong>**：**一个流行的日志框架，提供了灵活的配置选项，支持多种输出目标。</li>
+<li>**Logback：**基于Log4j升级而来，提供了更多的功能和配置选项，性能由于Log4j。</li>
+<li><strong>Slf4j：</strong>（Simple Logging Facade for Java）简单日志门面，提供了一套日志操作的标准接口及抽象类，允许应用程序使用不同的底层日志框架。</li>
+</ul>
+<h3 id="logback入门">Logback入门</h3><p><strong>1). 准备工作：<strong><strong>引入logback的依赖</strong></strong>（<strong><strong>springboot中无需引入</strong></strong>，<strong><strong>在springboot中已经传递了此依赖</strong></strong>）</strong></p>
+<pre data-code="&lt;dependency&gt;
+    &lt;groupId&gt;ch.qos.logback&lt;/groupId&gt;
+    &lt;artifactId&gt;logback-classic&lt;/artifactId&gt;
+    &lt;version&gt;1.4.11&lt;/version&gt;
+&lt;/dependency&gt;" data-language="xml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">dependency</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">groupId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>ch.qos.logback&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">groupId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">artifactId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>logback-classic&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">artifactId</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">version</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>1.4.11&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">version</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">dependency</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><p><strong>2). 引入配置文件</strong> <code>logback.xml</code> <strong>（资料中已经提供，拷贝进来，放在</strong> <code>src/main/resources</code> <strong>目录下； 或者直接AI生成）</strong></p>
+<pre data-code="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;configuration&gt;
+    &lt;!-- 控制台输出 --&gt;
+    &lt;appender name=&quot;STDOUT&quot; class=&quot;ch.qos.logback.core.ConsoleAppender&quot;&gt;
+        &lt;encoder class=&quot;ch.qos.logback.classic.encoder.PatternLayoutEncoder&quot;&gt;
+            &lt;!--格式化输出：%d表示日期，%thread表示线程名，%-5level：级别从左显示5个字符宽度  %msg：日志消息，%n是换行符 --&gt;
+            &lt;pattern&gt;%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}-%msg%n&lt;/pattern&gt;
+        &lt;/encoder&gt;
+    &lt;/appender&gt;
+
+    &lt;!-- 日志输出级别 --&gt;
+    &lt;root level=&quot;ALL&quot;&gt;
+        &lt;appender-ref ref=&quot;STDOUT&quot; /&gt;
+    &lt;/root&gt;
+&lt;/configuration&gt;" data-language="xml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;?</span><span style="color:#E45649;--shiki-dark:#E06C75">xml</span><span style="color:#986801;--shiki-dark:#D19A66"> version</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"1.0"</span><span style="color:#986801;--shiki-dark:#D19A66"> encoding</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"UTF-8"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">?></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">configuration</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    &#x3C;!-- 控制台输出 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">appender</span><span style="color:#986801;--shiki-dark:#D19A66"> name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"STDOUT"</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.core.ConsoleAppender"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">encoder</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.classic.encoder.PatternLayoutEncoder"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            &#x3C;!--格式化输出：%d表示日期，%thread表示线程名，%-5level：级别从左显示5个字符宽度  %msg：日志消息，%n是换行符 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">pattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}-%msg%n&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">pattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">encoder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">appender</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    &#x3C;!-- 日志输出级别 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">root</span><span style="color:#986801;--shiki-dark:#D19A66"> level</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ALL"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">appender-ref</span><span style="color:#986801;--shiki-dark:#D19A66"> ref</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"STDOUT"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">root</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">configuration</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><p><strong>3). 记录日志：定义日志记录对象Logger，记录日志</strong></p>
+<pre data-code="public class LogTest {
+    
+    //定义日志记录对象
+    private static final Logger log = LoggerFactory.getLogger(LogTest.class);
+
+    @Test
+    public void testLog(){
+        log.debug(&quot;开始计算...&quot;);
+        int sum = 0;
+        int[] nums = {1, 5, 3, 2, 1, 4, 5, 4, 6, 7, 4, 34, 2, 23};
+        for (int i = 0; i &lt; nums.length; i++) {
+            sum += nums[i];
+        }
+        log.info(&quot;计算结果为: &quot;+sum);
+        log.debug(&quot;结束计算...&quot;); 
+    }
+
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> LogTest</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#E06C75">    </span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //定义日志记录对象</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#A626A4;--shiki-dark:#C678DD"> static</span><span style="color:#A626A4;--shiki-dark:#C678DD"> final</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Logger</span><span style="color:#E45649;--shiki-dark:#E06C75"> log </span><span style="color:#383A42;--shiki-dark:#56B6C2">=</span><span style="color:#E45649;--shiki-dark:#E5C07B"> LoggerFactory</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getLogger</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#E45649;--shiki-dark:#E5C07B">LogTest</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Test</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> void</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> testLog</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">debug</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"开始计算..."</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        int</span><span style="color:#E45649;--shiki-dark:#E06C75"> sum</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#C678DD">        int</span><span style="color:#E45649;--shiki-dark:#ABB2BF">[] </span><span style="color:#E45649;--shiki-dark:#E06C75">nums</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">5</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">3</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">1</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">5</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">6</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">7</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">4</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">34</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">2</span><span style="color:#383A42;--shiki-dark:#ABB2BF">, </span><span style="color:#986801;--shiki-dark:#D19A66">23</span><span style="color:#383A42;--shiki-dark:#ABB2BF">};</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        for</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="color:#A626A4;--shiki-dark:#C678DD">int</span><span style="color:#E45649;--shiki-dark:#E06C75"> i</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#986801;--shiki-dark:#D19A66"> 0</span><span style="color:#383A42;--shiki-dark:#ABB2BF">; i </span><span style="color:#383A42;--shiki-dark:#56B6C2">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E5C07B"> nums</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#E45649;--shiki-dark:#E5C07B">length</span><span style="color:#383A42;--shiki-dark:#ABB2BF">; i++) {</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            sum </span><span style="color:#383A42;--shiki-dark:#56B6C2">+=</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> nums[i];</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        }</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"计算结果为: "</span><span style="color:#383A42;--shiki-dark:#56B6C2">+</span><span style="color:#383A42;--shiki-dark:#ABB2BF">sum);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">debug</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"结束计算..."</span><span style="color:#383A42;--shiki-dark:#ABB2BF">); </span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>运行单元测试，可以在控制台中看到输出的日志，如下所示：</p>
+<p><img src="/blogs/_assets/lakebook/02a98297b28f83a5c82c0ed4.png" alt=""></p>
+<p>我们可以看到在输出的日志信息中，不仅输出了日志的信息，还包括：日志的输出时间、线程名、具体在那个类中输出的。</p>
+<h3 id="logback配置文件">Logback配置文件</h3><p>Logback日志框架的配置文件叫 <code>logback.xml</code> 。</p>
+<p>该配置文件是对Logback日志框架输出的日志进行控制的，可以来配置输出的格式、位置及日志开关等。</p>
+<p>常用的两种输出日志的位置：控制台、系统文件。</p>
+<p><strong>1). 如果需要输出日志到控制台。添加如下配置：</strong></p>
+<pre data-code="&lt;!-- 控制台输出 --&gt;
+&lt;appender name=&quot;STDOUT&quot; class=&quot;ch.qos.logback.core.ConsoleAppender&quot;&gt;
+    &lt;encoder class=&quot;ch.qos.logback.classic.encoder.PatternLayoutEncoder&quot;&gt;
+            &lt;!--格式化输出：%d 表示日期，%thread 表示线程名，%-5level表示级别从左显示5个字符宽度，%msg表示日志消息，%n表示换行符 --&gt;
+            &lt;pattern&gt;%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}-%msg%n&lt;/pattern&gt;
+    &lt;/encoder&gt;
+&lt;/appender&gt;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>&#x3C;!-- 控制台输出 --></span></span>
+<span class="line"><span>&#x3C;appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender"></span></span>
+<span class="line"><span>    &#x3C;encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder"></span></span>
+<span class="line"><span>            &#x3C;!--格式化输出：%d 表示日期，%thread 表示线程名，%-5level表示级别从左显示5个字符宽度，%msg表示日志消息，%n表示换行符 --></span></span>
+<span class="line"><span>            &#x3C;pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}-%msg%n&#x3C;/pattern></span></span>
+<span class="line"><span>    &#x3C;/encoder></span></span>
+<span class="line"><span>&#x3C;/appender></span></span></code></pre><p><strong>2). 如果需要输出日志到文件。添加如下配置：</strong></p>
+<pre data-code="&lt;!-- 按照每天生成日志文件 --&gt;
+&lt;appender name=&quot;FILE&quot; class=&quot;ch.qos.logback.core.rolling.RollingFileAppender&quot;&gt;
+    &lt;rollingPolicy class=&quot;ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy&quot;&gt;
+        &lt;!-- 日志文件输出的文件名, %i表示序号 --&gt;
+        &lt;FileNamePattern&gt;D:/tlias-%d{yyyy-MM-dd}-%i.log&lt;/FileNamePattern&gt;
+        &lt;!-- 最多保留的历史日志文件数量 --&gt;
+        &lt;MaxHistory&gt;30&lt;/MaxHistory&gt;
+        &lt;!-- 最大文件大小，超过这个大小会触发滚动到新文件，默认为 10MB --&gt;
+        &lt;maxFileSize&gt;10MB&lt;/maxFileSize&gt;
+    &lt;/rollingPolicy&gt;
+
+    &lt;encoder class=&quot;ch.qos.logback.classic.encoder.PatternLayoutEncoder&quot;&gt;
+        &lt;!--格式化输出：%d 表示日期，%thread 表示线程名，%-5level表示级别从左显示5个字符宽度，%msg表示日志消息，%n表示换行符 --&gt;
+        &lt;pattern&gt;%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}-%msg%n&lt;/pattern&gt;
+    &lt;/encoder&gt;
+&lt;/appender&gt;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>&#x3C;!-- 按照每天生成日志文件 --></span></span>
+<span class="line"><span>&#x3C;appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender"></span></span>
+<span class="line"><span>    &#x3C;rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy"></span></span>
+<span class="line"><span>        &#x3C;!-- 日志文件输出的文件名, %i表示序号 --></span></span>
+<span class="line"><span>        &#x3C;FileNamePattern>D:/tlias-%d{yyyy-MM-dd}-%i.log&#x3C;/FileNamePattern></span></span>
+<span class="line"><span>        &#x3C;!-- 最多保留的历史日志文件数量 --></span></span>
+<span class="line"><span>        &#x3C;MaxHistory>30&#x3C;/MaxHistory></span></span>
+<span class="line"><span>        &#x3C;!-- 最大文件大小，超过这个大小会触发滚动到新文件，默认为 10MB --></span></span>
+<span class="line"><span>        &#x3C;maxFileSize>10MB&#x3C;/maxFileSize></span></span>
+<span class="line"><span>    &#x3C;/rollingPolicy></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    &#x3C;encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder"></span></span>
+<span class="line"><span>        &#x3C;!--格式化输出：%d 表示日期，%thread 表示线程名，%-5level表示级别从左显示5个字符宽度，%msg表示日志消息，%n表示换行符 --></span></span>
+<span class="line"><span>        &#x3C;pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}-%msg%n&#x3C;/pattern></span></span>
+<span class="line"><span>    &#x3C;/encoder></span></span>
+<span class="line"><span>&#x3C;/appender></span></span></code></pre><p><strong>3). 日志开关配置 （开启日志（<strong><strong>ALL</strong></strong>），取消日志（OFF））</strong></p>
+<pre data-code="&lt;!-- 日志输出级别 --&gt;
+&lt;root level=&quot;ALL&quot;&gt;
+    &lt;!--输出到控制台--&gt;
+    &lt;appender-ref ref=&quot;STDOUT&quot; /&gt;
+    &lt;!--输出到文件--&gt;
+    &lt;appender-ref ref=&quot;FILE&quot; /&gt;
+&lt;/root&gt;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>&#x3C;!-- 日志输出级别 --></span></span>
+<span class="line"><span>&#x3C;root level="ALL"></span></span>
+<span class="line"><span>    &#x3C;!--输出到控制台--></span></span>
+<span class="line"><span>    &#x3C;appender-ref ref="STDOUT" /></span></span>
+<span class="line"><span>    &#x3C;!--输出到文件--></span></span>
+<span class="line"><span>    &#x3C;appender-ref ref="FILE" /></span></span>
+<span class="line"><span>&#x3C;/root></span></span></code></pre><h3 id="logback日志级别">Logback日志级别</h3><p>日志级别指的是日志信息的类型，日志都会分级别，常见的日志级别如下（优先级由低到高）：</p>
+<table class="ne-table" id="R2IDh"><tbody><tr><td width="138"><p class="ne-p" id="u448da3f4"><strong><span class="ne-text">日志级别</span></strong></p></td><td width="547"><p class="ne-p" id="u1abc496f"><strong><span class="ne-text">说明</span></strong></p></td><td width="162"><p class="ne-p" id="ua19217d6"><strong><span class="ne-text">记录方式</span></strong></p></td></tr><tr><td width="138"><p class="ne-p" id="u535d95ff"><span class="ne-text">trace</span></p></td><td width="547"><p class="ne-p" id="uf2db2f6a"><span class="ne-text">追踪，记录程序运行轨迹 【使用很少】</span></p></td><td width="162"><p class="ne-p" id="ue98aae3d"><span class="ne-text">log.trace("...")</span></p></td></tr><tr><td width="138"><p class="ne-p" id="uc2df5116"><span class="ne-text">debug</span></p></td><td width="547"><p class="ne-p" id="u52059666"><span class="ne-text">调试，记录程序调试过程中的信息，实际应用中一般将其视为最低级别 【使用较多】</span></p></td><td width="162"><p class="ne-p" id="u3349a07e"><span class="ne-text">log.debug("...")</span></p></td></tr><tr><td width="138"><p class="ne-p" id="ua97e271b"><span class="ne-text">info</span></p></td><td width="547"><p class="ne-p" id="u5d8f89a4"><span class="ne-text">记录一般信息，描述程序运行的关键事件，如：网络连接、io操作 【使用较多】</span></p></td><td width="162"><p class="ne-p" id="u53ac97d9"><span class="ne-text">log.info("...")</span></p></td></tr><tr><td width="138"><p class="ne-p" id="u9bf1c3c4"><span class="ne-text">warn</span></p></td><td width="547"><p class="ne-p" id="u520fb0c9"><span class="ne-text">警告信息，记录潜在有害的情况 【使用较多】</span></p></td><td width="162"><p class="ne-p" id="uc81ac870"><span class="ne-text">log.warn("...")</span></p></td></tr><tr><td width="138"><p class="ne-p" id="u6fc6b452"><span class="ne-text">error</span></p></td><td width="547"><p class="ne-p" id="u418fca33"><span class="ne-text">错误信息 【使用较多】</span></p></td><td width="162"><p class="ne-p" id="u9fa0a216"><span class="ne-text">log.error("...")</span></p></td></tr><tr><td width="138"><p class="ne-p" id="u4d485ae8"><span class="ne-text">ALL</span></p></td><td width="547"><p class="ne-p" id="ubc4d347c"><span class="ne-text">全部的日志信息都需要输出</span></p></td><td width="162"><p class="ne-p" id="u351d29c7"><span class="ne-text"></span></p></td></tr><tr><td width="138"><p class="ne-p" id="u7a69c973"><span class="ne-text">OFF</span></p></td><td width="547"><p class="ne-p" id="ua0b1087b"><span class="ne-text">关闭全部的日志信息的输出</span></p></td><td width="162"><p class="ne-p" id="u1f0e53ea"><span class="ne-text"></span></p></td></tr></tbody></table>
+
+<p>可以在配置文件<code>logback.xml</code>中，灵活的控制输出那些类型的日志。（大于等于配置的日志级别的日志才会输出）</p>
+<pre data-code="&lt;!-- 日志输出级别 --&gt;  
+&lt;root level=&quot;info&quot;&gt;
+    &lt;!--输出到控制台--&gt;
+    &lt;appender-ref ref=&quot;STDOUT&quot; /&gt;
+    &lt;!--输出到文件--&gt;
+    &lt;appender-ref ref=&quot;FILE&quot; /&gt;
+&lt;/root&gt;" data-language="text" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span>&#x3C;!-- 日志输出级别 -->  </span></span>
+<span class="line"><span>&#x3C;root level="info"></span></span>
+<span class="line"><span>    &#x3C;!--输出到控制台--></span></span>
+<span class="line"><span>    &#x3C;appender-ref ref="STDOUT" /></span></span>
+<span class="line"><span>    &#x3C;!--输出到文件--></span></span>
+<span class="line"><span>    &#x3C;appender-ref ref="FILE" /></span></span>
+<span class="line"><span>&#x3C;/root></span></span></code></pre><h3 id="案例日志记录">案例日志记录</h3><pre data-code="/**
+ * 部门管理控制器
+ */
+@Slf4j
+@RequestMapping(&quot;/depts&quot;)
+@RestController
+public class DeptController {
+
+    @Autowired
+    private DeptService deptService;
+
+    /**
+     * 查询部门列表
+     */
+    //@RequestMapping(value = &quot;/depts&quot;, method = RequestMethod.GET)
+    @GetMapping
+    public Result list(){
+        //System.out.println(&quot;查询部门列表&quot;);
+        log.info(&quot;查询部门列表&quot;);
+        List&lt;Dept&gt; deptList = deptService.findAll();
+        return Result.success(deptList);
+    }
+
+    /**
+     * 根据id删除部门 - delete http://localhost:8080/depts?id=1
+     */
+    @DeleteMapping
+    public Result delete(Integer id){
+        //System.out.println(&quot;根据id删除部门, id=&quot; + id);
+        log.info(&quot;根据id删除部门, id: {}&quot; , id);
+        deptService.deleteById(id);
+        return Result.success();
+    }
+
+    /**
+     * 新增部门 - POST http://localhost:8080/depts   请求参数：{&quot;name&quot;:&quot;研发部&quot;}
+     */
+    @PostMapping
+    public Result save(@RequestBody Dept dept){
+        //System.out.println(&quot;新增部门, dept=&quot; + dept);
+        log.info(&quot;新增部门, dept: {}&quot; , dept);
+        deptService.save(dept);
+        return Result.success();
+    }
+
+    /**
+     * 根据ID查询 - GET http://localhost:8080/depts/1
+     */
+    @GetMapping(&quot;/{id}&quot;)
+    public Result getById(@PathVariable Integer id){
+        //System.out.println(&quot;根据ID查询, id=&quot; + id);
+        log.info(&quot;根据ID查询, id: {}&quot; , id);
+        Dept dept = deptService.getById(id);
+        return Result.success(dept);
+    }
+
+    /**
+     * 修改部门 - PUT http://localhost:8080/depts  请求参数：{&quot;id&quot;:1,&quot;name&quot;:&quot;研发部&quot;}
+     */
+    @PutMapping
+    public Result update(@RequestBody Dept dept){
+        //System.out.println(&quot;修改部门, dept=&quot; + dept);
+        log.info(&quot;修改部门, dept: {}&quot; , dept);
+        deptService.update(dept);
+        return Result.success();
+    }
+}" data-language="java" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">/**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> * 部门管理控制器</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic"> */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Slf4j</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/depts"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RestController</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">public</span><span style="color:#A626A4;--shiki-dark:#C678DD"> class</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptController</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">Autowired</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    private</span><span style="color:#C18401;--shiki-dark:#E5C07B"> DeptService</span><span style="color:#E45649;--shiki-dark:#E06C75"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 查询部门列表</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    //@RequestMapping(value = "/depts", method = RequestMethod.GET)</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">GetMapping</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> list</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(){</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //System.out.println("查询部门列表");</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"查询部门列表"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        List</span><span style="color:#E45649;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#C18401;--shiki-dark:#E5C07B">Dept</span><span style="color:#E45649;--shiki-dark:#ABB2BF">> </span><span style="color:#E45649;--shiki-dark:#E06C75">deptList</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">findAll</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(deptList);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 根据id删除部门 - delete http://localhost:8080/depts?id=1</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">DeleteMapping</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> delete</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#C18401;--shiki-dark:#E5C07B">Integer</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> id</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //System.out.println("根据id删除部门, id=" + id);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据id删除部门, id: {}"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , id);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">deleteById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 新增部门 - POST http://localhost:8080/depts   请求参数：{"name":"研发部"}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">PostMapping</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> save</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestBody</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dept</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //System.out.println("新增部门, dept=" + dept);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"新增部门, dept: {}"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , dept);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">save</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 根据ID查询 - GET http://localhost:8080/depts/1</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">GetMapping</span><span style="color:#383A42;--shiki-dark:#E06C75">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"/{id}"</span><span style="color:#383A42;--shiki-dark:#E06C75">)</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> getById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">PathVariable</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Integer</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> id</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //System.out.println("根据ID查询, id=" + id);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"根据ID查询, id: {}"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , id);</span></span>
+<span class="line"><span style="color:#C18401;--shiki-dark:#E5C07B">        Dept</span><span style="color:#E45649;--shiki-dark:#E06C75"> dept</span><span style="color:#383A42;--shiki-dark:#56B6C2"> =</span><span style="color:#E45649;--shiki-dark:#E5C07B"> deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">getById</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(id);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    /**</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     * 修改部门 - PUT http://localhost:8080/depts  请求参数：{"id":1,"name":"研发部"}</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">     */</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    @</span><span style="color:#A626A4;--shiki-dark:#E5C07B">PutMapping</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">    public</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Result</span><span style="color:#4078F2;--shiki-dark:#61AFEF"> update</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(@</span><span style="color:#A626A4;--shiki-dark:#E5C07B">RequestBody</span><span style="color:#C18401;--shiki-dark:#E5C07B"> Dept</span><span style="color:#383A42;--shiki-light-font-style:inherit;--shiki-dark:#E06C75;--shiki-dark-font-style:italic"> dept</span><span style="color:#383A42;--shiki-dark:#ABB2BF">){</span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">        //System.out.println("修改部门, dept=" + dept);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        log</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">info</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(</span><span style="color:#50A14F;--shiki-dark:#98C379">"修改部门, dept: {}"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> , dept);</span></span>
+<span class="line"><span style="color:#E45649;--shiki-dark:#E5C07B">        deptService</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">update</span><span style="color:#383A42;--shiki-dark:#ABB2BF">(dept);</span></span>
+<span class="line"><span style="color:#A626A4;--shiki-dark:#C678DD">        return</span><span style="color:#E45649;--shiki-dark:#E5C07B"> Result</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">success</span><span style="color:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    }</span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><p>lombok中提供的@Slf4j注解，可以简化定义日志记录器这步操作。添加了该注解，就相当于在类中定义了日志记录器，就下面这句代码：</p>
+<p><code>private static Logger log = LoggerFactory. getLogger(Xxx. class);</code></p>
+<p>实现Logbok 日志配置文件的编写 :</p>
+<p>logback.xml 完整文件 :</p>
+<pre data-code="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;configuration&gt;
+    &lt;!-- 控制台输出 --&gt;
+    &lt;appender name=&quot;STDOUT&quot; class=&quot;ch.qos.logback.core.ConsoleAppender&quot;&gt;
+        &lt;encoder class=&quot;ch.qos.logback.classic.encoder.PatternLayoutEncoder&quot;&gt;
+            &lt;!-- 格式化输出：%d表示日期，%thread表示线程名，%-5level：级别从左显示5个字符宽度，%logger{50}：最长50个字符(超出则切割) --&gt;
+            &lt;pattern&gt;%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n&lt;/pattern&gt;
+        &lt;/encoder&gt;
+    &lt;/appender&gt;
+
+    &lt;appender name = &quot;FILE&quot; class=&quot;ch.qos.logback.core.FileAppender&quot;&gt;
+        &lt;rollingPolicy class=&quot;ch.qos.logback.core.rolling.SizeBasedRollingPolicy&quot;&gt;
+        &lt;fileNamePattern&gt;C:/log/lec_diaosi_management-%d{yyyy-MM-dd}.%i.log&lt;/fileNamePattern&gt;
+        &lt;MaxHistory&gt;30&lt;/MaxHistory&gt;
+        &lt;maxFileSize&gt;10MB&lt;/maxFileSize&gt;
+        &lt;/rollingPolicy&gt;
+        &lt;encoder class=&quot;ch.qos.logback.classic.encoder.PatternLayoutEncoder&quot;&gt;
+            &lt;pattern&gt;%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n&lt;/pattern&gt;
+        &lt;/encoder&gt;
+    &lt;/appender&gt;
+
+    &lt;!-- 日志输出级别 --&gt;
+    &lt;root level=&quot;ALL&quot;&gt;
+        &lt;appender-ref ref=&quot;STDOUT&quot; /&gt;
+        &lt;appender-ref ref=&quot;FILE&quot; /&gt;
+    &lt;/root&gt;
+&lt;/configuration&gt;" data-language="xml" class="shiki shiki-themes one-light one-dark-pro" style="background-color:#FAFAFA;--shiki-dark-bg:#282c34;color:#383A42;--shiki-dark:#abb2bf" tabindex="0"><code><span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;?</span><span style="color:#E45649;--shiki-dark:#E06C75">xml</span><span style="color:#986801;--shiki-dark:#D19A66"> version</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"1.0"</span><span style="color:#986801;--shiki-dark:#D19A66"> encoding</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"UTF-8"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">?></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">configuration</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    &#x3C;!-- 控制台输出 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">appender</span><span style="color:#986801;--shiki-dark:#D19A66"> name</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"STDOUT"</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.core.ConsoleAppender"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">encoder</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.classic.encoder.PatternLayoutEncoder"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">            &#x3C;!-- 格式化输出：%d表示日期，%thread表示线程名，%-5level：级别从左显示5个字符宽度，%logger{50}：最长50个字符(超出则切割) --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">pattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">pattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">encoder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">appender</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">appender</span><span style="color:#986801;--shiki-dark:#D19A66"> name</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> = </span><span style="color:#50A14F;--shiki-dark:#98C379">"FILE"</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.core.FileAppender"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">rollingPolicy</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.core.rolling.SizeBasedRollingPolicy"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">fileNamePattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>C:/log/lec_diaosi_management-%d{yyyy-MM-dd}.%i.log&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">fileNamePattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">MaxHistory</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>30&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">MaxHistory</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">maxFileSize</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>10MB&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">maxFileSize</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">rollingPolicy</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">encoder</span><span style="color:#986801;--shiki-dark:#D19A66"> class</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ch.qos.logback.classic.encoder.PatternLayoutEncoder"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">            &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">pattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">pattern</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">encoder</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">appender</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">    &#x3C;!-- 日志输出级别 --></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">root</span><span style="color:#986801;--shiki-dark:#D19A66"> level</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"ALL"</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">appender-ref</span><span style="color:#986801;--shiki-dark:#D19A66"> ref</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"STDOUT"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">        &#x3C;</span><span style="color:#E45649;--shiki-dark:#E06C75">appender-ref</span><span style="color:#986801;--shiki-dark:#D19A66"> ref</span><span style="color:#383A42;--shiki-dark:#ABB2BF">=</span><span style="color:#50A14F;--shiki-dark:#98C379">"FILE"</span><span style="color:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">    &#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">root</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="color:#E45649;--shiki-dark:#E06C75">configuration</span><span style="color:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre><p>实际查看日志报错的时候 :</p>
+<p>从下往上看 , 找near关键字 , 找到后向后查找 + 解决报错 ;</p>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-266415660","config":{"title":"SSM 实战：部门管理与日志","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-18T23:49:20.000Z","createdAt":"2026-04-18T23:49:20.000Z","updatedAt":"2026-04-27T12:58:16.000Z","contentUpdatedAt":"2026-04-24T12:44:50.000Z","firstPublishedAt":"2026-04-18T23:49:42.195Z","publishedAt":"2026-04-24T12:44:50.000Z","summary":"前言前面的课程中，我们已经学习了Web开发的基础知识，包括像Maven、HTTP协议、SpringBootWeb基础、IOC、DI、MySQL、JDBC、Mybatis等。 接下来呢，我们就要进入到后端Web实战篇的学习，在实战篇中，就要将前面学习的基础知识用起来，来完成一个大的综合案例 - ...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":266415660,"slug":"kmgzgkdtbw8uqmhp","directory":["Web后端开发 + AI","后端SSM框架入门"],"status":1,"empty":false,"bodySha256":"c6ae8c0d8bc49f926fb6feaa5483a9b24c4c6db12b2185a22585676e8dea9165","missingImageReferences":[]}},"html":"$17","toc":[{"id":"前言","text":"前言","level":2},{"id":"准备工作","text":"准备工作","level":2},{"id":"开发规范","text":"开发规范","level":3},{"id":"前后端分离开发","text":"前后端分离开发","level":4},{"id":"restful风格","text":"Restful风格","level":4},{"id":"apifox","text":"Apifox","level":4},{"id":"介绍","text":"介绍","level":5},{"id":"安装","text":"安装","level":5},{"id":"工程搭建","text":"工程搭建","level":3},{"id":"查询部门","text":"查询部门","level":2},{"id":"基本实现","text":"基本实现","level":3},{"id":"需求","text":"需求","level":4},{"id":"接口描述","text":"接口描述","level":4},{"id":"实现思路","text":"实现思路","level":4},{"id":"代码实现","text":"代码实现","level":4},{"id":"接口测试","text":"接口测试","level":4},{"id":"数据封装","text":"数据封装","level":4},{"id":"前后端联调","text":"前后端联调","level":3},{"id":"联调测试","text":"联调测试","level":4},{"id":"请求访问流程","text":"请求访问流程","level":4},{"id":"删除部门","text":"删除部门","level":2},{"id":"需求-2","text":"需求","level":3},{"id":"接口描述-2","text":"接口描述","level":3},{"id":"思路分析","text":"思路分析","level":3},{"id":"简单参数接收","text":"简单参数接收","level":3},{"id":"代码实现-2","text":"代码实现","level":3},{"id":"新增部门","text":"新增部门","level":2},{"id":"需求-3","text":"需求","level":3},{"id":"接口描述-3","text":"接口描述","level":3},{"id":"思路分析-2","text":"思路分析","level":3},{"id":"json参数接收","text":"json参数接收","level":3},{"id":"代码实现-3","text":"代码实现","level":3},{"id":"修改部门","text":"修改部门","level":2},{"id":"查询回显","text":"查询回显","level":3},{"id":"需求-4","text":"需求","level":4},{"id":"接口描述-4","text":"接口描述","level":4},{"id":"思路分析-3","text":"思路分析","level":4},{"id":"路径参数接收","text":"路径参数接收","level":4},{"id":"代码实现-4","text":"代码实现","level":4},{"id":"修改数据","text":"修改数据","level":3},{"id":"需求-5","text":"需求","level":4},{"id":"接口描述-5","text":"接口描述","level":4},{"id":"思路分析-4","text":"思路分析","level":4},{"id":"代码实现-5","text":"代码实现","level":4},{"id":"requestmapping","text":"@RequestMapping","level":4},{"id":"日志技术","text":"日志技术","level":2},{"id":"概述","text":"概述","level":3},{"id":"日志框架","text":"日志框架","level":3},{"id":"logback入门","text":"Logback入门","level":3},{"id":"logback配置文件","text":"Logback配置文件","level":3},{"id":"logback日志级别","text":"Logback日志级别","level":3},{"id":"案例日志记录","text":"案例日志记录","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"lake-266415660","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
 e:300
+27:null
 e:C
-20:0
+24:0
 10:"$undefined"
 c:"$undefined"
-1f:"$undefined"
-1a:"$undefined"
+23:"$undefined"
+1d:"$undefined"
