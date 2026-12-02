@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
 2:I[487624,["/_next/static/chunks/c54280ba3bdb7995.js","/_next/static/chunks/1e693b86e695f581.js"],"ClientPageRoot"]
-3:I[458420,["/_next/static/chunks/143eb2905addc066.js","/_next/static/chunks/d6ce18fabecbdfcb.js","/_next/static/chunks/0a2dc2501a674d1a.js","/_next/static/chunks/396b859789235ea2.js","/_next/static/chunks/f45e358043c9e1f8.js","/_next/static/chunks/0e6e06fdab6c0839.js","/_next/static/chunks/087b33e2bf8771c5.js","/_next/static/chunks/51b256b79c77f4b1.js","/_next/static/chunks/8838dc73eaf9cdea.js"],"default"]
+3:I[980763,["/_next/static/chunks/3bbddefcca209e7f.js","/_next/static/chunks/8a54a7c8948908a0.js","/_next/static/chunks/50ee2fcf7020c7b0.js","/_next/static/chunks/e3c3ff0451c7bfb9.js","/_next/static/chunks/d2920cfd4717eb63.js","/_next/static/chunks/9a92eefeb2cccf15.js","/_next/static/chunks/68108f7ac6a38d21.js","/_next/static/chunks/503f7e969f1dd85f.js","/_next/static/chunks/8838dc73eaf9cdea.js"],"default"]
 6:I[419427,["/_next/static/chunks/c54280ba3bdb7995.js","/_next/static/chunks/1e693b86e695f581.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"buildId":"jkaYu9d9oQUxYZHjxucPw","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/51b256b79c77f4b1.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/8838dc73eaf9cdea.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"3V_qyMPC3_Cqh-trNVvRf","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/503f7e969f1dd85f.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/8838dc73eaf9cdea.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
