@@ -2,4 +2,4 @@
 2:I[570849,["/_next/static/chunks/c54280ba3bdb7995.js","/_next/static/chunks/1e693b86e695f581.js"],"default"]
 3:I[449652,["/_next/static/chunks/c54280ba3bdb7995.js","/_next/static/chunks/1e693b86e695f581.js"],"default"]
 :HL["/_next/static/chunks/92b50b8a8ef83ed2.css","style"]
-0:{"buildId":"JRNjj1EZ_RhaM-81snsed","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/92b50b8a8ef83ed2.css","precedence":"next"}]],["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"IF4vUVZlfCqHcuojQQ2Ku","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/92b50b8a8ef83ed2.css","precedence":"next"}]],["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
