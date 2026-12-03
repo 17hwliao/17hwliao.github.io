@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -574,11 +574,11 @@ err := candidate.Stream(ctx, request, func(chunk provider.Chunk) error {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agentmesh-provider-stream-cancellation","config":{"title":"AgentMesh：Provider 调用、Attempt Hook 与取消传播","tags":["Goland","Agent项目","AgentMesh"],"date":"2026-09-26T12:43:42.000Z","summary":"以一次 Provider attempt 为单位追踪调用前记录、逐块回调、输出与结束处理，说明 fallback 和客户端取消如何作用于流式链路。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"agentmesh","order":8,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"kleti24hw6waagg6","sourceUpdatedAt":"2026-09-26T12:43:42.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"第一步gateway-如何把-session-交给-router","text":"第一步：Gateway 如何把 session 交给 Router","level":2},{"id":"一hook-到底是什么就是一个函数列表","text":"一、\"Hook\" 到底是什么？就是一个函数列表","level":2},{"id":"二能-hook-和-不能-hook-是什么意思","text":"二、\"能 Hook\" 和 \"不能 Hook\" 是什么意思","level":2},{"id":"三四个电话分别在什么时候打对着-routergo89-171-逐行走","text":"三、四个电话分别在什么时候打（对着 router.go:89-171 逐行走）","level":2},{"id":"beforeattempt调-provider-之前","text":"① BeforeAttempt（调 Provider **之前**）","level":3},{"id":"beforeemit-emit-afteremit每个-chunk","text":"②③④ BeforeEmit / emit / AfterEmit（每个 chunk）","level":3},{"id":"finishattempt这次尝试结束","text":"⑤ FinishAttempt（这次尝试结束）","level":3},{"id":"四fallback-的关键规则出字之前能换出字之后不能换","text":"四、fallback 的关键规则：出字之前能换，出字之后不能换","level":2},{"id":"五对照测试每条测试保护哪条规则","text":"五、对照测试（每条测试保护哪条规则）","level":2},{"id":"六最后交付不看代码画这条链","text":"六、最后交付：不看代码画这条链","level":2},{"id":"七用自己的话回答核心问题","text":"七、用自己的话回答核心问题","level":2},{"id":"provider-输出和客户端取消按代码走一遍","text":"Provider 输出和客户端取消，按代码走一遍","level":2},{"id":"一模型的内容是怎么发到客户端的","text":"一、模型的内容是怎么发到客户端的？","level":2},{"id":"1-gateway-准备好一个输出口","text":"1. Gateway 准备好一个“输出口”","level":3},{"id":"2-provider-router-gateway-的调用顺序","text":"2. Provider → Router → Gateway 的调用顺序","level":3},{"id":"3-writesse-写的是什么","text":"3. writeSSE 写的是什么","level":3},{"id":"4-结束信号","text":"4. 结束信号","level":3},{"id":"二客户端断开怎么整个过程都跟着结束","text":"二、客户端断开怎么整个过程都跟着结束？","level":2},{"id":"1-断连信号从哪来","text":"1. 断连信号从哪来？","level":3},{"id":"2-router-怎么做","text":"2. Router 怎么做","level":3},{"id":"3-provider-怎么做","text":"3. Provider 怎么做","level":3},{"id":"三为什么首块前可以-fallback首块后不能","text":"三、为什么“首块前可以 fallback，首块后不能”？","level":2},{"id":"1-关键变量emitted","text":"1. 关键变量：`emitted`","level":3},{"id":"2-决定结果","text":"2. 决定结果","level":3},{"id":"3-gateway-如何处理-errstreaminterrupted","text":"3. Gateway 如何处理 `ErrStreamInterrupted`","level":3},{"id":"四取消和-reservation-结算一个隐含问题","text":"四、取消和 Reservation 结算：一个隐含问题","level":2},{"id":"五测试证据","text":"五、测试证据","level":2},{"id":"接口行为与验证要点","text":"接口行为与验证要点","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"agentmesh-provider-stream-cancellation","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

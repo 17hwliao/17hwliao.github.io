@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 18:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
 19:"$Sreact.suspense"
 1c:"ViewportBoundary"
@@ -55,10 +55,10 @@ e:X
 <li>goctl</li>
 </ol>
 <h2 id="参考文档">参考文档</h2><p>什么是微服务 <a href="https://zhuanlan.zhihu.com/p/160121839">https://zhuanlan.zhihu.com/p/160121839</a></p>
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275586611","config":{"title":"微服务拆分与 go-zero 选型","tags":["Goland","GO-zero"],"date":"2026-06-29T00:06:21.000Z","createdAt":"2026-06-29T00:06:21.000Z","updatedAt":"2026-08-06T05:19:16.000Z","contentUpdatedAt":"2026-06-29T00:07:10.000Z","firstPublishedAt":"2026-06-29T00:07:09.869Z","publishedAt":"2026-06-29T00:07:10.000Z","summary":"顾名思义，其实就是微小的服务。最早之前的业务系统都是单体项目，像我们之前的五代博客，七代博客，都是属于单体项目这样的单体项目有什么弊端呢？例如后端要改一个很小的地方，那么都需要整个项目重新构建，然后停止整个项目，然后重启项目所以企业项目发布都是在深夜就是这个原因那么，如果是微服务呢？","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275586611,"slug":"sznqgpv283rprum8","directory":["GO-zero","微服务"],"status":1,"empty":false,"bodySha256":"4898e410e21113be9b276b556f622ce0cf730cd5cd0569db0a577d5988b8af79","missingImageReferences":[]}},"html":"$17","toc":[{"id":"什么时候该用go-zero","text":"什么时候该用go\\-zero","level":2},{"id":"需要准备的工具","text":"需要准备的工具","level":2},{"id":"参考文档","text":"参考文档","level":2}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275586611","config":{"title":"微服务拆分与 go-zero 选型","tags":["Goland","GO-zero"],"date":"2026-06-29T00:06:21.000Z","createdAt":"2026-06-29T00:06:21.000Z","updatedAt":"2026-08-06T05:19:16.000Z","contentUpdatedAt":"2026-06-29T00:07:10.000Z","firstPublishedAt":"2026-06-29T00:07:09.869Z","publishedAt":"2026-06-29T00:07:10.000Z","summary":"顾名思义，其实就是微小的服务。最早之前的业务系统都是单体项目，像我们之前的五代博客，七代博客，都是属于单体项目这样的单体项目有什么弊端呢？例如后端要改一个很小的地方，那么都需要整个项目重新构建，然后停止整个项目，然后重启项目所以企业项目发布都是在深夜就是这个原因那么，如果是微服务呢？","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275586611,"slug":"sznqgpv283rprum8","directory":["GO-zero","微服务"],"status":1,"empty":false,"bodySha256":"4898e410e21113be9b276b556f622ce0cf730cd5cd0569db0a577d5988b8af79","missingImageReferences":[]}},"html":"$17","toc":[{"id":"什么时候该用go-zero","text":"什么时候该用go\\-zero","level":2},{"id":"需要准备的工具","text":"需要准备的工具","level":2},{"id":"参考文档","text":"参考文档","level":2}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-275586611","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"CkSPVYXHtzHnfMjYHeb0l"}
 1a:null
 22:true
 e:300

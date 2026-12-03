@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -245,11 +245,11 @@ Transcripts        ← L4，冷存储 / ground truth" data-language="text" class
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"anthropic-cookbook-agent-wiki","config":{"title":"Anthropic Cookbook 拆解：Agent Wiki 的设计、实现与未来","tags":["Agent","RAG","Wiki","Anthropic"],"date":"2026-11-16T16:16:53.014Z","createdAt":"2026-11-16T16:16:53.014Z","updatedAt":"2026-11-16T16:16:53.014Z","contentUpdatedAt":"2026-11-16T16:16:53.014Z","firstPublishedAt":"2026-11-16T16:16:53.014Z","publishedAt":"2026-11-16T16:16:53.014Z","summary":"以 knowledge-wiki 和 dreaming 两条 cookbook 为线索，拆解 Agent Wiki 的分层记忆、四阶段构建流水线、无向量检索、工程约束与未来演进。","category":"Goland"},"html":"$17","toc":[{"id":"一为什么从-rag-走向-wiki","text":"一、为什么从 RAG 走向 Wiki","level":2},{"id":"二两条-cookbook两种输入","text":"二、两条 cookbook，两种输入","level":2},{"id":"1-knowledge-wiki文档到-wiki","text":"1. knowledge-wiki：文档到 Wiki","level":3},{"id":"2-dreaming会话到记忆","text":"2. dreaming：会话到记忆","level":3},{"id":"三wiki-的数据模型","text":"三、Wiki 的数据模型","level":2},{"id":"四构建阶段的关键约束","text":"四、构建阶段的关键约束","level":2},{"id":"五查询阶段没有-embedding怎么找记忆","text":"五、查询阶段：没有 embedding，怎么找记忆","level":2},{"id":"六cookbook-自己总结的设计规则","text":"六、cookbook 自己总结的设计规则","level":2},{"id":"七当前的局限","text":"七、当前的局限","level":2},{"id":"八未来的发展方向","text":"八、未来的发展方向","level":2},{"id":"1-从手写-workflow-到平台原语","text":"1. 从手写 workflow 到平台原语","level":3},{"id":"2-记忆分层会越来越像缓存体系","text":"2. 记忆分层会越来越像缓存体系","level":3},{"id":"3-从单-agent-记忆走向团队共享记忆","text":"3. 从单 Agent 记忆走向团队共享记忆","level":3},{"id":"4-评测会从答对没有扩展到记忆质量","text":"4. 评测会从“答对没有”扩展到“记忆质量”","level":3},{"id":"5-安全与治理会成为核心竞争点","text":"5. 安全与治理会成为核心竞争点","level":3},{"id":"6-不会取代向量检索而是形成混合架构","text":"6. 不会取代向量检索，而是形成混合架构","level":3},{"id":"九如果要自己落地","text":"九、如果要自己落地","level":2},{"id":"小结","text":"小结","level":2},{"id":"参考资料","text":"参考资料","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"anthropic-cookbook-agent-wiki","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

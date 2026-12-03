@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -494,11 +494,11 @@ public void testUpdate(int userId, String newPassword, int newAge) throws Except
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-266115025","config":{"title":"JDBC：连接、查询与预编译","tags":["JAVA","数据库"],"date":"2026-04-16T14:20:37.000Z","createdAt":"2026-04-16T14:20:37.000Z","updatedAt":"2026-04-23T02:43:56.000Z","contentUpdatedAt":"2026-04-23T02:43:55.000Z","firstPublishedAt":"2026-04-16T14:20:48.057Z","publishedAt":"2026-04-23T02:43:55.000Z","summary":"前言在前面我们学习MySQL数据库时，都是利用图形化客户端工具(如：idea、datagrip)，来操作数据库的。我们做为后端程序开发人员，通常会使用Java程序来完成对数据库的操作。Java程序操作数据库的技术呢，有很多啊，而最为底层、最为基础的就是JDBC。JDBC：（Java DataB...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":266115025,"slug":"uaud4r5hcazi6u7g","directory":["数据库","JDBC"],"status":1,"empty":false,"bodySha256":"976fcd67eb14782eb9898508c3317003dfd857f754a636cfc4f1336ea75fab7b","missingImageReferences":[]}},"html":"$17","toc":[{"id":"前言","text":"前言","level":2},{"id":"jdbc","text":"JDBC","level":2},{"id":"介绍","text":"介绍","level":3},{"id":"创建一个实体类","text":"创建一个实体类 :","level":2},{"id":"查询数据","text":"查询数据","level":3},{"id":"需求","text":"需求","level":4},{"id":"准备工作","text":"准备工作","level":4},{"id":"代码实现","text":"代码实现","level":4},{"id":"代码剖析","text":"代码剖析","level":4},{"id":"resultset","text":"ResultSet","level":5},{"id":"预编译sql","text":"预编译SQL","level":5},{"id":"sql注入","text":"SQL注入","level":6},{"id":"sql注入解决-必须直接使用预编译实现查找数据-实现安全","text":"SQL注入解决 : 必须直接使用预编译实现查找数据 , 实现安全 ;","level":6},{"id":"性能更高","text":"性能更高","level":6},{"id":"增删改数据","text":"增删改数据","level":3},{"id":"需求-2","text":"需求","level":4},{"id":"代码实现-2","text":"代码实现","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-266115025","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

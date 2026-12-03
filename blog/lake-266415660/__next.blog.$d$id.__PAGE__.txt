@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -1319,11 +1319,11 @@ public class DeptController {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-266415660","config":{"title":"SSM 实战：部门管理与日志","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-18T23:49:20.000Z","createdAt":"2026-04-18T23:49:20.000Z","updatedAt":"2026-04-27T12:58:16.000Z","contentUpdatedAt":"2026-04-24T12:44:50.000Z","firstPublishedAt":"2026-04-18T23:49:42.195Z","publishedAt":"2026-04-24T12:44:50.000Z","summary":"前言前面的课程中，我们已经学习了Web开发的基础知识，包括像Maven、HTTP协议、SpringBootWeb基础、IOC、DI、MySQL、JDBC、Mybatis等。 接下来呢，我们就要进入到后端Web实战篇的学习，在实战篇中，就要将前面学习的基础知识用起来，来完成一个大的综合案例 - ...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":266415660,"slug":"kmgzgkdtbw8uqmhp","directory":["Web后端开发 + AI","后端SSM框架入门"],"status":1,"empty":false,"bodySha256":"c6ae8c0d8bc49f926fb6feaa5483a9b24c4c6db12b2185a22585676e8dea9165","missingImageReferences":[]}},"html":"$17","toc":[{"id":"前言","text":"前言","level":2},{"id":"准备工作","text":"准备工作","level":2},{"id":"开发规范","text":"开发规范","level":3},{"id":"前后端分离开发","text":"前后端分离开发","level":4},{"id":"restful风格","text":"Restful风格","level":4},{"id":"apifox","text":"Apifox","level":4},{"id":"介绍","text":"介绍","level":5},{"id":"安装","text":"安装","level":5},{"id":"工程搭建","text":"工程搭建","level":3},{"id":"查询部门","text":"查询部门","level":2},{"id":"基本实现","text":"基本实现","level":3},{"id":"需求","text":"需求","level":4},{"id":"接口描述","text":"接口描述","level":4},{"id":"实现思路","text":"实现思路","level":4},{"id":"代码实现","text":"代码实现","level":4},{"id":"接口测试","text":"接口测试","level":4},{"id":"数据封装","text":"数据封装","level":4},{"id":"前后端联调","text":"前后端联调","level":3},{"id":"联调测试","text":"联调测试","level":4},{"id":"请求访问流程","text":"请求访问流程","level":4},{"id":"删除部门","text":"删除部门","level":2},{"id":"需求-2","text":"需求","level":3},{"id":"接口描述-2","text":"接口描述","level":3},{"id":"思路分析","text":"思路分析","level":3},{"id":"简单参数接收","text":"简单参数接收","level":3},{"id":"代码实现-2","text":"代码实现","level":3},{"id":"新增部门","text":"新增部门","level":2},{"id":"需求-3","text":"需求","level":3},{"id":"接口描述-3","text":"接口描述","level":3},{"id":"思路分析-2","text":"思路分析","level":3},{"id":"json参数接收","text":"json参数接收","level":3},{"id":"代码实现-3","text":"代码实现","level":3},{"id":"修改部门","text":"修改部门","level":2},{"id":"查询回显","text":"查询回显","level":3},{"id":"需求-4","text":"需求","level":4},{"id":"接口描述-4","text":"接口描述","level":4},{"id":"思路分析-3","text":"思路分析","level":4},{"id":"路径参数接收","text":"路径参数接收","level":4},{"id":"代码实现-4","text":"代码实现","level":4},{"id":"修改数据","text":"修改数据","level":3},{"id":"需求-5","text":"需求","level":4},{"id":"接口描述-5","text":"接口描述","level":4},{"id":"思路分析-4","text":"思路分析","level":4},{"id":"代码实现-5","text":"代码实现","level":4},{"id":"requestmapping","text":"@RequestMapping","level":4},{"id":"日志技术","text":"日志技术","level":2},{"id":"概述","text":"概述","level":3},{"id":"日志框架","text":"日志框架","level":3},{"id":"logback入门","text":"Logback入门","level":3},{"id":"logback配置文件","text":"Logback配置文件","level":3},{"id":"logback日志级别","text":"Logback日志级别","level":3},{"id":"案例日志记录","text":"案例日志记录","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-266415660","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

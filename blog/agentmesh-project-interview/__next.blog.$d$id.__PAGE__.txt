@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1d:"ViewportBoundary"
 1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
 1f:"MetadataBoundary"
@@ -45,13 +45,13 @@ e:X
 <p>以上补充回答整理自本系列《<a href="/blog/agentmesh-terminal-state-recovery">终态持久化与跨存储恢复</a>》，没有新增当前源码或运行验证结论。</p>
 <hr>
 <p>上一篇：<a href="/blog/agentmesh-dual-outbox-delivery">AgentMesh：双 Outbox、异步落账与 Kafka 可靠投递</a></p>
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agentmesh-project-interview","config":{"title":"AgentMesh：项目介绍与一致性追问","tags":["Goland","Agent项目","AgentMesh"],"date":"2026-10-06T08:32:35.000Z","summary":"用问答形式串联模型网关的核心链路，并回答 Redis 成功而 MySQL 失败时的一致性追问，便于从实现事实组织项目表达。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"agentmesh","order":12,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"wi1164orun2g15li","sourceUpdatedAt":"2026-10-06T08:32:35.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"第一问agentmesh-的项目定位与端到端请求链路","text":"第一问：AgentMesh 的项目定位与端到端请求链路","level":2},{"id":"第二问-redis-和-mysql-并不在同一个事务里假设-redis-已经结算成功但随后-mysql-写入失败甚至进程直接崩溃你的系统怎么办","text":"第二问 :  Redis 和 MySQL 并不在同一个事务里。假设 Redis 已经结算成功，但随后 MySQL 写入失败，甚至进程直接崩溃，你的系统怎么办？","level":2}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}],"$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agentmesh-project-interview","config":{"title":"AgentMesh：项目介绍与一致性追问","tags":["Goland","Agent项目","AgentMesh"],"date":"2026-10-06T08:32:35.000Z","summary":"用问答形式串联模型网关的核心链路，并回答 Redis 成功而 MySQL 失败时的一致性追问，便于从实现事实组织项目表达。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"agentmesh","order":12,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"wi1164orun2g15li","sourceUpdatedAt":"2026-10-06T08:32:35.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"第一问agentmesh-的项目定位与端到端请求链路","text":"第一问：AgentMesh 的项目定位与端到端请求链路","level":2},{"id":"第二问-redis-和-mysql-并不在同一个事务里假设-redis-已经结算成功但随后-mysql-写入失败甚至进程直接崩溃你的系统怎么办","text":"第二问 :  Redis 和 MySQL 并不在同一个事务里。假设 Redis 已经结算成功，但随后 MySQL 写入失败，甚至进程直接崩溃，你的系统怎么办？","level":2}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}],"$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"agentmesh-project-interview","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$e"}},"a":"$@23","u":"$@24","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$e"}},"a":"$@23","u":"$@24","b":"CkSPVYXHtzHnfMjYHeb0l"}
 25:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}]
-19:["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}]
+18:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
+19:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
 1a:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
 24:true

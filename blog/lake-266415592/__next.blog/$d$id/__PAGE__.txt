@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/051ebs6kr9mcw.js"
-4:"/_next/static/chunks/3tq4-ze2n79bh.js"
-5:"/_next/static/chunks/2fr9mj5lkn6hw.js"
-6:"/_next/static/chunks/3j-5v42s0_je0.js"
-7:"/_next/static/chunks/0zxlpo739xx6s.js"
-8:"/_next/static/chunks/3jetkl8807-4f.js"
-9:"/_next/static/chunks/3i3qw0wkg-ipi.js"
+3:"/_next/static/chunks/0h9eevf9h61uh.js"
+4:"/_next/static/chunks/2uooxwkbt1q3i.js"
+5:"/_next/static/chunks/1z_n-078sl7jf.js"
+6:"/_next/static/chunks/2ns-xc1-w32tj.js"
+7:"/_next/static/chunks/08l550ciweayp.js"
+8:"/_next/static/chunks/3ndr326nx7mno.js"
+9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mp90m6jbodz0.js"
-13:"/_next/static/chunks/23944a9lago_g.js"
-14:"/_next/static/chunks/3-ai3axg3aj13.js"
+12:"/_next/static/chunks/2mxoa_to0t0qe.js"
+13:"/_next/static/chunks/0r28s4ts31r6y.js"
+14:"/_next/static/chunks/006hgoh03msaj.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[12021,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
 18:"$Sreact.suspense"
 1b:"ViewportBoundary"
@@ -22,10 +22,10 @@ b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-266415592","config":{"title":"Java Web 后端技术路线","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-18T23:45:08.000Z","createdAt":"2026-04-18T23:45:08.000Z","updatedAt":"2026-04-18T23:49:13.000Z","contentUpdatedAt":"2026-04-18T23:49:12.000Z","firstPublishedAt":"2026-04-18T23:47:27.811Z","publishedAt":"2026-04-18T23:49:12.000Z","summary":"Maven 框架 ; Springboot 中的 Web 框架 ; JavaWeb 中的一些Web基础知识 ; JUnit 白盒测试 ( 后端单元测试 )MySql 数据库 ; JDBC , MyBatis 数据库操作语言","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":266415592,"slug":"gseipty3gl48v25s","directory":["Web后端开发 + AI","Web后端基础"],"status":1,"empty":false,"bodySha256":"940e08d1ea9e0f75a77f1b1bc1d0ad3e9f969e2653b1d43d17dc1fecab3ccd4a","missingImageReferences":[]}},"html":"<p>Maven 框架 ;</p>\n<p>Springboot 中的 Web 框架 ;</p>\n<p>JavaWeb 中的一些Web基础知识 ;</p>\n<p>JUnit 白盒测试 ( 后端单元测试 )</p>\n<p>MySql 数据库 ;</p>\n<p>JDBC , MyBatis 数据库操作语言</p>\n","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mp90m6jbodz0.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/23944a9lago_g.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3-ai3axg3aj13.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-266415592","config":{"title":"Java Web 后端技术路线","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-18T23:45:08.000Z","createdAt":"2026-04-18T23:45:08.000Z","updatedAt":"2026-04-18T23:49:13.000Z","contentUpdatedAt":"2026-04-18T23:49:12.000Z","firstPublishedAt":"2026-04-18T23:47:27.811Z","publishedAt":"2026-04-18T23:49:12.000Z","summary":"Maven 框架 ; Springboot 中的 Web 框架 ; JavaWeb 中的一些Web基础知识 ; JUnit 白盒测试 ( 后端单元测试 )MySql 数据库 ; JDBC , MyBatis 数据库操作语言","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":266415592,"slug":"gseipty3gl48v25s","directory":["Web后端开发 + AI","Web后端基础"],"status":1,"empty":false,"bodySha256":"940e08d1ea9e0f75a77f1b1bc1d0ad3e9f969e2653b1d43d17dc1fecab3ccd4a","missingImageReferences":[]}},"html":"<p>Maven 框架 ;</p>\n<p>Springboot 中的 Web 框架 ;</p>\n<p>JavaWeb 中的一些Web基础知识 ;</p>\n<p>JUnit 白盒测试 ( 后端单元测试 )</p>\n<p>MySql 数据库 ;</p>\n<p>JDBC , MyBatis 数据库操作语言</p>\n","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-266415592","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"FsRMWgDbfAHPElOd_Q9F9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"CkSPVYXHtzHnfMjYHeb0l"}
 19:null
 21:true
 e:300
