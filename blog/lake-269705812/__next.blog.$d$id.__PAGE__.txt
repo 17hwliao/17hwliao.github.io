@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3izwc_t6cb9xs.js"
-4:"/_next/static/chunks/4495fauklt6f4.js"
-5:"/_next/static/chunks/37crl_86ka4sj.js"
-6:"/_next/static/chunks/00yhhuaz16rc4.js"
-7:"/_next/static/chunks/0t4m-6if_6rb_.js"
-8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
-9:"/_next/static/chunks/00zam8mdqmayn.js"
+3:"/_next/static/chunks/213hhn0ojlbaq.js"
+4:"/_next/static/chunks/03j_ifo27qw54.js"
+5:"/_next/static/chunks/1fzbozpa7k599.js"
+6:"/_next/static/chunks/0v18_9v61i6sy.js"
+7:"/_next/static/chunks/3umph9cvq-mc0.js"
+8:"/_next/static/chunks/1iruc5li5-i0b.js"
+9:"/_next/static/chunks/1_y568fghxtiw.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/3zehym-wnxjdj.js"
-13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
-14:"/_next/static/chunks/0rq3-4oklp2wg.js"
+12:"/_next/static/chunks/2to25smy7efw1.js"
+13:"/_next/static/chunks/34mf547i4eoca.js"
+14:"/_next/static/chunks/0g7itr1bn0x6t.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[62543,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -254,11 +254,11 @@ func TestMain(m *testing.M) {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-269705812","config":{"title":"Go 单元测试：子测试与 TestMain","tags":["Goland"],"date":"2026-05-14T01:45:41.000Z","createdAt":"2026-05-14T01:45:41.000Z","updatedAt":"2026-05-14T02:28:10.000Z","contentUpdatedAt":"2026-05-14T02:28:10.000Z","firstPublishedAt":"2026-05-14T01:45:53.448Z","publishedAt":"2026-05-14T02:28:10.000Z","summary":"死规定 : 单元测试文件必须叫：原文件名 + _test.go必须在同一个包（package）里面测试用例函数必须以Test开头，一般来说就是Test+被测试的函数名测试 泛型函数的 时候不能传泛型的 类型直接传值 即可 ; Go语言中自带有一个轻量级的测试框架testing和自带的go te...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":269705812,"slug":"binwctvvhn9f5dw9","directory":["Goland","Goland 语言入门","单元测试"],"status":1,"empty":false,"bodySha256":"25fbe1b2ff634beb884a7014d1798c49851536bd030ba1ac5ce214051d16406f","missingImageReferences":[]}},"html":"$17","toc":[{"id":"死规定","text":"死规定 :","level":2},{"id":"单元测试文件必须叫原文件名-testgo","text":"**单元测试文件必须叫：原文件名 \\+ \\_test\\.go**","level":3},{"id":"必须在同一个包package里面","text":"**必须在同一个包（package）里面**","level":3},{"id":"测试用例函数必须以test开头一般来说就是test被测试的函数名","text":"测试用例函数必须以Test开头，一般来说就是Test\\+被测试的函数名","level":3},{"id":"单元测试","text":"单元测试","level":2},{"id":"子测试","text":"子测试","level":2},{"id":"testmain函数","text":"TestMain函数","level":2},{"id":"运行-go-test-时-一定会先自动跑-testmain再跑其他测试函数","text":"**运行 go test 时 → 一定会先自动跑 TestMain，再跑其他测试函数！**","level":3},{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-269705812","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"IYnESi50BgypQTU-T-dEQ"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2to25smy7efw1.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/34mf547i4eoca.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0g7itr1bn0x6t.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

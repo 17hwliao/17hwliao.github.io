@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3izwc_t6cb9xs.js"
-4:"/_next/static/chunks/4495fauklt6f4.js"
-5:"/_next/static/chunks/37crl_86ka4sj.js"
-6:"/_next/static/chunks/00yhhuaz16rc4.js"
-7:"/_next/static/chunks/0t4m-6if_6rb_.js"
-8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
-9:"/_next/static/chunks/00zam8mdqmayn.js"
+3:"/_next/static/chunks/213hhn0ojlbaq.js"
+4:"/_next/static/chunks/03j_ifo27qw54.js"
+5:"/_next/static/chunks/1fzbozpa7k599.js"
+6:"/_next/static/chunks/0v18_9v61i6sy.js"
+7:"/_next/static/chunks/3umph9cvq-mc0.js"
+8:"/_next/static/chunks/1iruc5li5-i0b.js"
+9:"/_next/static/chunks/1_y568fghxtiw.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/3zehym-wnxjdj.js"
-13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
-14:"/_next/static/chunks/0rq3-4oklp2wg.js"
+12:"/_next/static/chunks/2to25smy7efw1.js"
+13:"/_next/static/chunks/34mf547i4eoca.js"
+14:"/_next/static/chunks/0g7itr1bn0x6t.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[62543,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -381,11 +381,11 @@ SQL Sentinel：受控 SQL 诊断 Agent
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agentmesh-call-usage-flow","config":{"title":"AgentMesh：模型调用与用量处理的整体链路","tags":["Goland","Agent项目","AgentMesh"],"date":"2026-09-14T16:00:03.000Z","summary":"从聊天主链、用量异步链和向量化入口建立完整地图，并区分 AgentMesh 与 SQL Sentinel 的职责。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"agentmesh","order":2,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"xc9cfwe2plvrghz4","sourceUpdatedAt":"2026-09-14T16:00:03.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"agentmesh","text":"AgentMesh","level":2},{"id":"1-模型调用基础设施聊天主链","text":"1. 模型调用基础设施：聊天主链","level":3},{"id":"api-key-与-tenant","text":"API Key 与 tenant","level":4},{"id":"router","text":"Router","level":4},{"id":"ssefallback-与-trace","text":"SSE、fallback 与 trace","level":4},{"id":"2-配额账本与-kafka用量异步链","text":"2. 配额、账本与 Kafka：用量异步链","level":3},{"id":"reservation","text":"Reservation","level":4},{"id":"redismysql-与-usage-ledger","text":"Redis、MySQL 与 usage ledger","level":4},{"id":"transactional-outbox-与-kafka","text":"Transactional Outbox 与 Kafka","level":4},{"id":"3-embedding-gateway向量化统一入口","text":"3. Embedding Gateway：向量化统一入口","level":3},{"id":"agentmesh-与-sql-sentinel-的-rag-对接关系","text":"AgentMesh 与 SQL Sentinel 的 RAG 对接关系","level":4},{"id":"sql-sentinel","text":"SQL Sentinel","level":2},{"id":"1-核心诊断链把可能更快变成有证据可审计的建议","text":"1. 核心诊断链：把“可能更快”变成“有证据、可审计的建议”","level":3},{"id":"input","text":"Input","level":4},{"id":"sql-admit准入层","text":"SQL Admit：准入层","level":4},{"id":"candidatespec受限-agent-的能力边界","text":"CandidateSpec：受限 Agent 的能力边界","level":4},{"id":"shadow-explain","text":"Shadow / EXPLAIN","level":4},{"id":"compare-measure","text":"Compare / Measure","level":4},{"id":"evidence-report形成有等级的结论","text":"Evidence / Report：形成有等级的结论","level":4},{"id":"2-rag受控知识旁路","text":"2. RAG：受控知识旁路","level":3},{"id":"scoped-knowledge","text":"Scoped knowledge","level":4},{"id":"citation-向前追溯","text":"Citation 向前追溯","level":4},{"id":"untrusted-context可以参考不能执行","text":"Untrusted context：可以参考，不能执行","level":4},{"id":"3-异步工作流webhookkafka-与可恢复任务","text":"3. 异步工作流：Webhook、Kafka 与可恢复任务","level":3},{"id":"webhook-与-hmac-验签","text":"Webhook 与 HMAC 验签","level":4},{"id":"job-db-outbox","text":"job + DB outbox","level":4},{"id":"workercas-leaseretry-与-dlq","text":"Worker、CAS lease、retry 与 DLQ","level":4},{"id":"两个项目的职责与协作边界","text":"两个项目的职责与协作边界","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"agentmesh-call-usage-flow","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"IYnESi50BgypQTU-T-dEQ"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2to25smy7efw1.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/34mf547i4eoca.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0g7itr1bn0x6t.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true
