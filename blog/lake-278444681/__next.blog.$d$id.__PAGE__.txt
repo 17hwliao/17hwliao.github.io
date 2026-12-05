@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0h9eevf9h61uh.js"
-4:"/_next/static/chunks/2uooxwkbt1q3i.js"
-5:"/_next/static/chunks/1z_n-078sl7jf.js"
-6:"/_next/static/chunks/2ns-xc1-w32tj.js"
-7:"/_next/static/chunks/08l550ciweayp.js"
-8:"/_next/static/chunks/3ndr326nx7mno.js"
-9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
+3:"/_next/static/chunks/3izwc_t6cb9xs.js"
+4:"/_next/static/chunks/4495fauklt6f4.js"
+5:"/_next/static/chunks/37crl_86ka4sj.js"
+6:"/_next/static/chunks/00yhhuaz16rc4.js"
+7:"/_next/static/chunks/0t4m-6if_6rb_.js"
+8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
+9:"/_next/static/chunks/00zam8mdqmayn.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mxoa_to0t0qe.js"
-13:"/_next/static/chunks/0r28s4ts31r6y.js"
-14:"/_next/static/chunks/006hgoh03msaj.js"
+12:"/_next/static/chunks/3zehym-wnxjdj.js"
+13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
+14:"/_next/static/chunks/0rq3-4oklp2wg.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -3986,11 +3986,11 @@ func main() {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-278444681","config":{"title":"Go 的 24 种设计模式","tags":["Goland"],"date":"2026-07-21T08:28:04.000Z","createdAt":"2026-07-21T08:28:04.000Z","updatedAt":"2026-07-22T09:20:45.000Z","contentUpdatedAt":"2026-07-22T09:20:43.000Z","firstPublishedAt":"2026-07-21T08:29:09.825Z","publishedAt":"2026-07-22T09:20:43.000Z","summary":"Design Pattern 是软件工程中针对常见的开发问题 使用的通用方案, 与所使用的语言无关 ; 使用设计模式的好处面试提高代码复用性前人总结下来的经验, 合适的位置使用合适的设计模式 创建型模式 (Creational Patterns） 6 种","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":278444681,"slug":"bk8bqd03m4odwfer","directory":["golang的24种设计模式"],"status":1,"empty":false,"bodySha256":"ffbf118911c98f74550ddf0e26d33b9eb2416c226dbbe3dd315257a2af1e3515","missingImageReferences":[]}},"html":"$17","toc":[{"id":"使用设计模式的好处","text":"使用设计模式的好处","level":2},{"id":"创建型模式-creational-patterns-6-种","text":"创建型模式 \\(Creational Patterns） 6 种","level":2},{"id":"单例模式-singleton","text":"单例模式 Singleton","level":3},{"id":"简单工厂模式-simple-factory-pattern","text":"简单工厂模式 **Simple Factory Pattern**","level":3},{"id":"工厂方法模式-factory-method","text":"工厂方法模式 Factory Method","level":3},{"id":"抽象工厂模式-abstract-factory","text":"抽象工厂模式 Abstract Factory","level":3},{"id":"抽象工厂模式和工厂方法模式的区别","text":"抽象工厂模式和工厂方法模式的区别","level":4},{"id":"建造者模式-builder","text":"建造者模式 Builder","level":3},{"id":"原型模式-prototype","text":"原型模式 Prototype","level":3},{"id":"结构型模式structural-pattern-7种","text":"结构型模式（Structural Pattern） 7种","level":2},{"id":"代理模式-proxy","text":"代理模式 Proxy","level":3},{"id":"桥接模式-bridge","text":"桥接模式 Bridge","level":3},{"id":"组合模式-composite","text":"组合模式 Composite","level":3},{"id":"装饰器模式-decorator","text":"装饰器模式 Decorator","level":3},{"id":"适配器模式-adapter","text":"适配器模式 Adapter","level":3},{"id":"外观模式-facade","text":"外观模式 Facade","level":3},{"id":"享元模式-flyweight","text":"享元模式 Flyweight","level":3},{"id":"参考文档","text":"参考文档","level":2},{"id":"行为型模式behavioral-pattern行为型模式behavioral-pattern它主要关注对象之间的职责分配和通信方式行为型模式的核心思想是通过定义对象之间的交互方式来更好地实现系统的功能同时降低对象之间的耦合度","text":"行为型模式（Behavioral pattern）行为型模式（Behavioral pattern）它主要关注对象之间的职责分配和通信方式。行为型模式的核心思想是通过定义对象之间的交互方式，来更好地实现系统的功能，同时降低对象之间的耦合度。","level":2},{"id":"责任链模式-chain-of-responsibility-11种","text":"责任链模式 \\(Chain of Responsibility\\) 11种","level":3},{"id":"命令模式-command","text":"命令模式 Command","level":3},{"id":"解释器模式-interpreter","text":"解释器模式 Interpreter","level":3},{"id":"抽象语法树","text":"抽象语法树","level":4},{"id":"迭代器模式-iterator","text":"迭代器模式 Iterator","level":3},{"id":"中介者模式-mediator","text":"中介者模式 Mediator","level":3},{"id":"备忘录模式-memento","text":"备忘录模式 Memento","level":3},{"id":"观察者模式-observer","text":"观察者模式 Observer","level":3},{"id":"状态模式-state","text":"状态模式 State","level":3},{"id":"策略模式-strategy","text":"策略模式 Strategy","level":3},{"id":"模板方法模式-template-method","text":"模板方法模式 Template Method","level":3},{"id":"访问者模式-visitor","text":"访问者模式 Visitor","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-278444681","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

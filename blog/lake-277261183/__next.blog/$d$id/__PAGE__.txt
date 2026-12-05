@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0h9eevf9h61uh.js"
-4:"/_next/static/chunks/2uooxwkbt1q3i.js"
-5:"/_next/static/chunks/1z_n-078sl7jf.js"
-6:"/_next/static/chunks/2ns-xc1-w32tj.js"
-7:"/_next/static/chunks/08l550ciweayp.js"
-8:"/_next/static/chunks/3ndr326nx7mno.js"
-9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
+3:"/_next/static/chunks/3izwc_t6cb9xs.js"
+4:"/_next/static/chunks/4495fauklt6f4.js"
+5:"/_next/static/chunks/37crl_86ka4sj.js"
+6:"/_next/static/chunks/00yhhuaz16rc4.js"
+7:"/_next/static/chunks/0t4m-6if_6rb_.js"
+8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
+9:"/_next/static/chunks/00zam8mdqmayn.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mxoa_to0t0qe.js"
-13:"/_next/static/chunks/0r28s4ts31r6y.js"
-14:"/_next/static/chunks/006hgoh03msaj.js"
+12:"/_next/static/chunks/3zehym-wnxjdj.js"
+13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
+14:"/_next/static/chunks/0rq3-4oklp2wg.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -1112,11 +1112,11 @@ ESClient.Update
 <span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre><h2 id="section"></h2><h2 id="section-2"></h2>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-277261183","config":{"title":"Elasticsearch：索引与文档操作","tags":["Goland"],"date":"2026-07-11T14:16:49.000Z","createdAt":"2026-07-11T14:16:49.000Z","updatedAt":"2026-07-12T12:36:26.000Z","contentUpdatedAt":"2026-07-12T12:36:25.000Z","firstPublishedAt":"2026-07-11T14:18:05.180Z","publishedAt":"2026-07-12T12:36:25.000Z","summary":"ElasticSearch 简称为es , 开源的分布式的全文搜索引擎 , 可以近乎实时的存储检索数据 ;es安装使用docker实现es的安装 ; services: elasticsearch: image: docker.elastic.co/elasticsearch/elastics...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":277261183,"slug":"dqr1656v6eg4h1vr","directory":["ElasticSearch"],"status":1,"empty":false,"bodySha256":"5627ddab2606540c5e414f782f7e5fa30491d6961e89cef401f37a68ab1a5a58","missingImageReferences":[]}},"html":"$17","toc":[{"id":"es安装","text":"es安装","level":2},{"id":"认识es的基本操作","text":"认识ES的基本操作","level":2},{"id":"创建一个es连接","text":"创建一个ES连接","level":3},{"id":"es-认证","text":"ES 认证","level":3},{"id":"es-中的-索引crud操作","text":"ES 中的 索引CRUD操作","level":3},{"id":"官方的crud-具体实现api方法","text":"官方的CRUD 具体实现API方法 :","level":4},{"id":"索引删除","text":"索引删除","level":4},{"id":"文档的crud","text":"文档的CRUD","level":2},{"id":"添加文档","text":"添加文档","level":3},{"id":"删除文档","text":"删除文档","level":3},{"id":"使用-id-批量实现删除一个索引下的文档","text":"使用 id 批量实现删除一个索引下的文档","level":3},{"id":"文档查询","text":"文档查询","level":3},{"id":"列表查询","text":"列表查询","level":3},{"id":"精准匹配","text":"精准匹配","level":3},{"id":"模糊匹配","text":"模糊匹配","level":3},{"id":"嵌套字段的查询","text":"嵌套字段的查询","level":3},{"id":"es文档-更新","text":"ES文档 更新","level":2},{"id":"es文档更新","text":"ES文档更新","level":2},{"id":"section","text":"","level":2},{"id":"section-2","text":"","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-277261183","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

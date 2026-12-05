@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0h9eevf9h61uh.js"
-4:"/_next/static/chunks/2uooxwkbt1q3i.js"
-5:"/_next/static/chunks/1z_n-078sl7jf.js"
-6:"/_next/static/chunks/2ns-xc1-w32tj.js"
-7:"/_next/static/chunks/08l550ciweayp.js"
-8:"/_next/static/chunks/3ndr326nx7mno.js"
-9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
+3:"/_next/static/chunks/3izwc_t6cb9xs.js"
+4:"/_next/static/chunks/4495fauklt6f4.js"
+5:"/_next/static/chunks/37crl_86ka4sj.js"
+6:"/_next/static/chunks/00yhhuaz16rc4.js"
+7:"/_next/static/chunks/0t4m-6if_6rb_.js"
+8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
+9:"/_next/static/chunks/00zam8mdqmayn.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mxoa_to0t0qe.js"
-13:"/_next/static/chunks/0r28s4ts31r6y.js"
-14:"/_next/static/chunks/006hgoh03msaj.js"
+12:"/_next/static/chunks/3zehym-wnxjdj.js"
+13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
+14:"/_next/static/chunks/0rq3-4oklp2wg.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -315,11 +315,11 @@ public Result getInfo(@PathVariable(&quot;id&quot;)Integer id){
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-266418087","config":{"title":"Spring Boot 项目：分层与接口","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-19T01:21:32.000Z","createdAt":"2026-04-19T01:21:32.000Z","updatedAt":"2026-04-27T12:58:42.000Z","contentUpdatedAt":"2026-04-24T13:02:05.000Z","firstPublishedAt":"2026-04-19T01:21:51.775Z","publishedAt":"2026-04-27T12:58:42.000Z","summary":"一 : 创建一个idea的空项目 ; 配置JDK; //project structure ; 检查项目创建时候的Maven的路径 : setting --&gt; build -&gt; tools -&gt; Maven : Override 使用系统配置好的路径实现覆盖 ; 修改字符集 : E","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":266418087,"slug":"oio03r0vdzt4vb3x","directory":["Web后端开发 + AI","Web项目实操+一些注意事项"],"status":1,"empty":false,"bodySha256":"b1a67a779c67f9ad731817dbda3e223fcd25d499fc92380546d0203899872251","missingImageReferences":[]}},"html":"$17","toc":[{"id":"一-创建一个idea的空项目","text":"一 : 创建一个idea的空项目 ;","level":3},{"id":"二-创建模块部分","text":"二 : 创建模块部分 :","level":3},{"id":"三-开始maven-三层架构的编写-高内聚低耦合原则-面向接口式编程","text":"三 : 开始Maven 三层架构的编写 高内聚低耦合原则, 面向接口式编程","level":3},{"id":"四-开始面向接口编程","text":"四 : 开始面向接口编程 :","level":3},{"id":"五-需要限定访问的方式","text":"五 : 需要限定访问的方式","level":3},{"id":"六-创建带前端返回参数的接口","text":"六 : 创建带前端返回参数的接口 ;","level":3},{"id":"七-实现一个功能接口的完整路径","text":"七 : 实现一个功能接口的完整路径 :","level":3},{"id":"八-可以自己实现一个自己想要的接口了-多个接口下合作使用-mapper中放置的都是实现单独的业务逻辑的sql实现项-想要实现复杂的业务逻辑-主要实现的思路要在service层中去-实现-在需要实现复杂功能的方法中调用多个简单的实现方法-实现返回参数改变-最后在controller-中实现调用返回-对应的参数-类型-就可以直接实现复杂的功能","text":"八 : 可以自己实现一个自己想要的接口了 , 多个接口下合作使用 , Mapper中放置的都是实现单独的业务逻辑的SQL实现项 , 想要实现复杂的业务逻辑 , 主要实现的思路要在Service层中去 实现, 在需要实现复杂功能的方法中调用多个简单的实现方法 , 实现返回参数改变 , 最后在Controller 中实现调用返回 对应的参数 类型 就可以直接实现复杂的功能 ;","level":3},{"id":"九-从请求体中获取到-json格式的数据-jing","text":"九 : 从请求体中获取到 JSON格式的数据 : jing","level":3},{"id":"十-使用-insert的时候需要属性名-mysql中-使用属性名-内部-含有-的字段名-在成为属性名后会-自动使用驼-峰-命名法升级为大写字符-需要注意在实现传参数的时候自己实现-驼峰命名","text":"十 : 使用 insert的时候需要属性名 ; mysql中 使用属性名 内部 含有'\\_' 的字段名 , 在成为属性名后会 自动使用驼 峰 命名法升级为大写字符 ; 需要注意在实现传参数的时候自己实现 驼峰命名 :","level":3},{"id":"日志使用环节","text":"日志使用环节","level":3},{"id":"在之后查看日志的时候从下向上直接看","text":"在之后查看日志的时候从下向上直接看 ;","level":5},{"id":"在-使用-mapper-层-传入的数据类型中有时间类型的时候","text":"在 使用 Mapper 层 传入的数据类型中有时间类型的时候 :","level":5}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-266418087","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0h9eevf9h61uh.js"
-4:"/_next/static/chunks/2uooxwkbt1q3i.js"
-5:"/_next/static/chunks/1z_n-078sl7jf.js"
-6:"/_next/static/chunks/2ns-xc1-w32tj.js"
-7:"/_next/static/chunks/08l550ciweayp.js"
-8:"/_next/static/chunks/3ndr326nx7mno.js"
-9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
+3:"/_next/static/chunks/3izwc_t6cb9xs.js"
+4:"/_next/static/chunks/4495fauklt6f4.js"
+5:"/_next/static/chunks/37crl_86ka4sj.js"
+6:"/_next/static/chunks/00yhhuaz16rc4.js"
+7:"/_next/static/chunks/0t4m-6if_6rb_.js"
+8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
+9:"/_next/static/chunks/00zam8mdqmayn.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mxoa_to0t0qe.js"
-13:"/_next/static/chunks/0r28s4ts31r6y.js"
-14:"/_next/static/chunks/006hgoh03msaj.js"
+12:"/_next/static/chunks/3zehym-wnxjdj.js"
+13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
+14:"/_next/static/chunks/0rq3-4oklp2wg.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -563,11 +563,11 @@ void testSaveUser() throws JsonProcessingException {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268328377","config":{"title":"Redis 入门：数据类型与客户端","tags":["JAVA","必要的相关技术"],"date":"2026-05-04T15:01:29.000Z","createdAt":"2026-05-04T15:01:29.000Z","updatedAt":"2026-05-12T08:22:32.000Z","contentUpdatedAt":"2026-05-12T08:22:31.000Z","firstPublishedAt":"2026-05-04T15:01:39.897Z","publishedAt":"2026-05-12T08:22:31.000Z","summary":"初识Redis基于我本地使用 redis : 使用 compose : 容器化管理 redis ; 使用图形化界面 管理 redis : 可以直接使用 Hexhub 实现图形化管理 : 超级方便 ; 使用docker exec -it redis bash作用：在已经运行的 Redis 容器内...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268328377,"slug":"ch6geg0f7hgm7viv","directory":["必要的相关技术","Redis"],"status":1,"empty":false,"bodySha256":"934dc520963ff6da9ff1f2b79d408fdda68303c9fba2d118a2180a1c4cf7a1f9","missingImageReferences":["assets/Ip9TKSY.png"]}},"html":"$17","toc":[{"id":"初识redis","text":"初识Redis","level":2},{"id":"认识nosql","text":"认识NoSQL","level":3},{"id":"结构化与非结构化","text":"结构化与非结构化","level":4},{"id":"关联与非关联","text":"关联与非关联","level":4},{"id":"查询方式","text":"查询方式","level":4},{"id":"事务","text":"事务","level":4},{"id":"总结","text":"总结","level":4},{"id":"认识redis","text":"认识Redis","level":3},{"id":"redis简介","text":"Redis简介","level":4},{"id":"安装redis","text":"安装Redis","level":3},{"id":"下载与安装","text":"下载与安装","level":3},{"id":"windows安装redis","text":"Windows安装Redis","level":4},{"id":"linux安装redis","text":"Linux安装Redis","level":4},{"id":"redis的服务启动与停止","text":"redis的服务启动与停止","level":4},{"id":"linux启动与停止","text":"Linux启动与停止","level":5},{"id":"linux设置后台运行","text":"Linux设置后台运行","level":5},{"id":"linux开启密码校验","text":"Linux开启密码校验","level":5},{"id":"linux开启远程连接","text":"Linux开启远程连接","level":5},{"id":"redis数据类型","text":"Redis数据类型","level":2},{"id":"介绍","text":"介绍","level":3},{"id":"字符串string常用命令","text":"字符串\\(String\\)常用命令","level":4},{"id":"哈希hash常用命令","text":"哈希\\(Hash\\)常用命令","level":4},{"id":"列表list常用命令","text":"列表\\(List\\)常用命令","level":4},{"id":"集合set常用命令","text":"集合\\(Set\\)常用命令","level":4},{"id":"有序集合sorted-set常用命令","text":"有序集合\\(Sorted Set\\)常用命令","level":4},{"id":"通用命令-大部分都可以实现多个使用","text":"通用命令 \\( 大部分都可以实现多个使用 \\)","level":4},{"id":"java中使用redis","text":"Java中使用Redis","level":2},{"id":"简介","text":"简介","level":3},{"id":"jedis","text":"Jedis","level":3},{"id":"312连接池","text":"3\\.1\\.2\\.连接池","level":3},{"id":"spring-data-redis","text":"Spring Data Redis","level":3},{"id":"1-string类型数据操作","text":"1\\. `String`类型数据操作","level":5},{"id":"2-hash类型数据操作","text":"2\\. `Hash`类型数据操作","level":5},{"id":"3-list类型数据操作","text":"3\\. `List`类型数据操作","level":5},{"id":"4-set类型数据操作","text":"4\\. `Set`类型数据操作","level":5},{"id":"5-zset类型数据操作","text":"5\\. `ZSet`类型数据操作","level":5},{"id":"322自定义序列化","text":"3\\.2\\.2\\.自定义序列化","level":3},{"id":"323stringredistemplatestringredistemplate","text":"3\\.2\\.3\\.StringRedisTemplateStringRedisTemplate","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-268328377","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

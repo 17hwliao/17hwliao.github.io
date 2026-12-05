@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0h9eevf9h61uh.js"
-4:"/_next/static/chunks/2uooxwkbt1q3i.js"
-5:"/_next/static/chunks/1z_n-078sl7jf.js"
-6:"/_next/static/chunks/2ns-xc1-w32tj.js"
-7:"/_next/static/chunks/08l550ciweayp.js"
-8:"/_next/static/chunks/3ndr326nx7mno.js"
-9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
+3:"/_next/static/chunks/3izwc_t6cb9xs.js"
+4:"/_next/static/chunks/4495fauklt6f4.js"
+5:"/_next/static/chunks/37crl_86ka4sj.js"
+6:"/_next/static/chunks/00yhhuaz16rc4.js"
+7:"/_next/static/chunks/0t4m-6if_6rb_.js"
+8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
+9:"/_next/static/chunks/00zam8mdqmayn.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mxoa_to0t0qe.js"
-13:"/_next/static/chunks/0r28s4ts31r6y.js"
-14:"/_next/static/chunks/006hgoh03msaj.js"
+12:"/_next/static/chunks/3zehym-wnxjdj.js"
+13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
+14:"/_next/static/chunks/0rq3-4oklp2wg.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -53,11 +53,11 @@ fmt.Println(name, age, keyList)" data-language="go" class="shiki shiki-themes on
 <h2 id="section"></h2>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-271715663","config":{"title":"Gin：查询参数与路径参数","tags":["Goland","Gin-Web框架"],"date":"2026-05-28T13:01:58.000Z","createdAt":"2026-05-28T13:01:58.000Z","updatedAt":"2026-05-30T03:17:44.000Z","contentUpdatedAt":"2026-05-30T03:17:44.000Z","firstPublishedAt":"2026-05-28T13:02:10.243Z","publishedAt":"2026-05-30T03:17:44.000Z","summary":"路径查询表格写法返回类型","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":271715663,"slug":"pm6z7mv50ye5m6g2","directory":["Gin-Web框架","gin 获取数据"],"status":1,"empty":false,"bodySha256":"56d7bb464a1473f3facd6d99a3c336abcbbba8a3b275b8518f09c7ac1964a1a9","missingImageReferences":[]}},"html":"$17","toc":[{"id":"表格","text":"表格","level":2},{"id":"查询参数","text":"查询参数","level":2},{"id":"gin-cquery-spring-requestparam","text":"Gin `c.Query` ↔ Spring `@RequestParam`","level":2},{"id":"动态参数","text":"动态参数","level":2},{"id":"路径参数gin-cparam-spring-pathvariable","text":"路径参数（Gin `c.Param` ↔ Spring `@PathVariable`）","level":2},{"id":"关于接口测试工具","text":"关于接口测试工具","level":2},{"id":"section","text":"","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-271715663","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

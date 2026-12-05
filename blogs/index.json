@@ -1,5 +1,23 @@
 [
   {
+    "slug": "zenix-development-experience",
+    "title": "Zenix 音乐播放器：我的个人制作经验",
+    "tags": [
+      "Zenix",
+      "音乐播放器",
+      "跨端开发",
+      "性能优化"
+    ],
+    "date": "2026-12-04T00:00:00.000Z",
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "contentUpdatedAt": "2026-12-04T00:00:00.000Z",
+    "firstPublishedAt": "2026-12-04T00:00:00.000Z",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "summary": "以 Zenix 音乐播放器为例，整理双端边界、性能定位、更新发布、异步生命周期和并行开发回归的个人制作经验。",
+    "category": "Music"
+  },
+  {
     "slug": "go-gmp-scheduler",
     "title": "GMP 调度器",
     "tags": [

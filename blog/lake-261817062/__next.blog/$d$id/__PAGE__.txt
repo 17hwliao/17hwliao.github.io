@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0h9eevf9h61uh.js"
-4:"/_next/static/chunks/2uooxwkbt1q3i.js"
-5:"/_next/static/chunks/1z_n-078sl7jf.js"
-6:"/_next/static/chunks/2ns-xc1-w32tj.js"
-7:"/_next/static/chunks/08l550ciweayp.js"
-8:"/_next/static/chunks/3ndr326nx7mno.js"
-9:"/_next/static/chunks/0tjj6sh6kzbhg.js"
+3:"/_next/static/chunks/3izwc_t6cb9xs.js"
+4:"/_next/static/chunks/4495fauklt6f4.js"
+5:"/_next/static/chunks/37crl_86ka4sj.js"
+6:"/_next/static/chunks/00yhhuaz16rc4.js"
+7:"/_next/static/chunks/0t4m-6if_6rb_.js"
+8:"/_next/static/chunks/1b7cd_s6m9uf_.js"
+9:"/_next/static/chunks/00zam8mdqmayn.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2mxoa_to0t0qe.js"
-13:"/_next/static/chunks/0r28s4ts31r6y.js"
-14:"/_next/static/chunks/006hgoh03msaj.js"
+12:"/_next/static/chunks/3zehym-wnxjdj.js"
+13:"/_next/static/chunks/3zdh9jm1p2pd5.js"
+14:"/_next/static/chunks/0rq3-4oklp2wg.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[81527,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[6177,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -157,11 +157,11 @@ docker exec -it linux-lab /bin/bash" data-language="shell" class="shiki shiki-th
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-261817062","config":{"title":"Docker 入门：容器与数据卷","tags":["JAVA","必要的相关技术"],"date":"2026-03-18T11:50:57.000Z","createdAt":"2026-03-18T11:50:57.000Z","updatedAt":"2026-10-14T13:08:52.000Z","contentUpdatedAt":"2026-07-08T06:02:35.000Z","firstPublishedAt":"2026-03-18T11:52:06.250Z","publishedAt":"2026-07-08T06:02:35.000Z","summary":"简介使用Linux内核的两大原生功能 : Cgroups : 实现限制和隔离进程的资源使用 , 为容器设置CPU , 内存, 网络等资源的使用上限 , 确保不相互影响 ; Namespaces : 容器只能查看到内部进程ID , 网络相关资源而看不到宿主机 , 容器本身算一种特殊的进程 , 但...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":261817062,"slug":"ycu3185vgq31ad8k","directory":["必要的相关技术","Docker入门"],"status":1,"empty":false,"bodySha256":"aaeb533cfcb1821079bba9087ab955ea3d061a4db27326d3e4cdb978a50a8368","missingImageReferences":[]}},"html":"$17","toc":[{"id":"简介","text":"简介","level":2},{"id":"构建操作","text":"构建操作","level":2},{"id":"pull命令","text":"Pull命令","level":3},{"id":"修改配置文件","text":"修改配置文件","level":3},{"id":"重启命令","text":"重启命令","level":3},{"id":"列举和删除全部镜像","text":"列举和删除全部镜像","level":3},{"id":"运行和投射镜像-可以直接使用run-目标镜像不存在可以自动拉取","text":"运行和投射镜像 \\(可以直接使用run , 目标镜像不存在可以自动拉取\\)","level":3},{"id":"挂载卷--v-volume","text":"挂载卷 \\(\\-v \\( volume \\)\\)","level":2},{"id":"实现临时的宿主机-和-容器直接直接实现文件-传输","text":"实现临时的宿主机 和 容器直接直接实现文件 传输 :","level":3},{"id":"使用的宿主机的文件目录","text":"使用的宿主机的文件目录","level":3},{"id":"直接创建挂载卷-十分方便","text":"直接创建挂载卷 : 十分方便 ;","level":3},{"id":"查询挂载卷","text":"查询挂载卷","level":3},{"id":"预设账号和密码","text":"预设账号和密码 :","level":3},{"id":"设置别名","text":"设置别名","level":3},{"id":"临时调试容器","text":"临时调试容器","level":3},{"id":"重启策略","text":"重启策略","level":3},{"id":"调试容器","text":"调试容器","level":2},{"id":"dockerflie","text":"Dockerflie","level":2},{"id":"docker-网络","text":"Docker 网络","level":2},{"id":"直接映射到宿主机的全部端口-直接通过宿主机访问不同端口-可以直接实现-将不同实现的容器-连接到一块-实现项目","text":"直接映射到宿主机的全部端口 , 直接通过宿主机访问不同端口 , 可以直接实现 将不同实现的容器 连接到一块 实现项目","level":2},{"id":"bridge-模式","text":"bridge 模式","level":3},{"id":"host-模式","text":"Host 模式 :","level":3},{"id":"none-模式","text":"None 模式","level":3},{"id":"docker-compose","text":"Docker Compose","level":2},{"id":"使用docker容器","text":"使用Docker容器 :","level":2},{"id":"使用docker","text":"使用Docker ;","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-261817062","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"CkSPVYXHtzHnfMjYHeb0l"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"He-XD2v6IdtSMQ3sVofXi"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2mxoa_to0t0qe.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0r28s4ts31r6y.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/006hgoh03msaj.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3zehym-wnxjdj.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/3zdh9jm1p2pd5.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0rq3-4oklp2wg.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true
