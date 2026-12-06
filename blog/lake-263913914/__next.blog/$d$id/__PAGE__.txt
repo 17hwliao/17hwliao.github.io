@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2ierh_14acdic.js"
-4:"/_next/static/chunks/2z-srj8-0_36t.js"
-5:"/_next/static/chunks/1jvu0ae-yruz7.js"
-6:"/_next/static/chunks/0g7t91k023aam.js"
-7:"/_next/static/chunks/35ap46fbxipdf.js"
-8:"/_next/static/chunks/2q5xve22b_5jm.js"
-9:"/_next/static/chunks/0ffiv72p_0y6w.js"
+3:"/_next/static/chunks/3p87kmioc02mp.js"
+4:"/_next/static/chunks/34lxnwf-ujkq3.js"
+5:"/_next/static/chunks/2uwcu8vc0ckme.js"
+6:"/_next/static/chunks/1_3sxu4irdr26.js"
+7:"/_next/static/chunks/2g92ufn53885q.js"
+8:"/_next/static/chunks/18rj2y5u1krs2.js"
+9:"/_next/static/chunks/19z0wldxfkhuy.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1z6n8ivnt5kud.js"
-13:"/_next/static/chunks/1u0ajtf_6impt.js"
-14:"/_next/static/chunks/02xzqm51bwd60.js"
+12:"/_next/static/chunks/2irxar66kzht3.js"
+13:"/_next/static/chunks/35ghz7kojjlva.js"
+14:"/_next/static/chunks/24dofmn0nz8k9.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -2215,11 +2215,11 @@ color: #000000;  /* 黑色 */" data-language="css" class="shiki shiki-themes one
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-263913914","config":{"title":"CSS：选择器、盒模型与布局","tags":["JAVA","Web前端开发 + AI"],"date":"2026-04-01T06:55:58.000Z","createdAt":"2026-04-01T06:55:58.000Z","updatedAt":"2026-04-09T11:03:38.000Z","contentUpdatedAt":"2026-04-09T11:03:37.000Z","firstPublishedAt":"2026-04-01T06:56:10.138Z","publishedAt":"2026-04-09T11:03:37.000Z","summary":"在HTML中调用Css 着重掌握在设置class , id 钩子实现使用 CSS 选择器 就行, 具体样式实现 使用 Ai 配置即可; &gt; ; 那在HTML的文件中，我们如何来编写CSS样式呢，此时就涉及到CSS的三种引入方式。具体有3种引入方式，语法如下表...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":263913914,"slug":"amg153lhskv3lprt","directory":["Web前端开发 + AI","Css"],"status":1,"empty":false,"bodySha256":"b8f56ddec32d66043a30f2616bcb48465f9d0eb3d69183293a76703e8e278dfb","missingImageReferences":[]}},"html":"$17","toc":[{"id":"在html中调用css","text":"在HTML中调用Css","level":2},{"id":"lt记得编写的标签是-ltstylegt-gt","text":"&lt;记得编写的标签是 &lt;style&gt; &gt; ;","level":4},{"id":"颜色表示方式","text":"颜色表示方式","level":5},{"id":"css选择器","text":"CSS选择器","level":5},{"id":"正文排版","text":"正文排版","level":4},{"id":"基本实现","text":"基本实现","level":5},{"id":"正文布局","text":"正文布局","level":3},{"id":"盒子模型","text":"盒子模型","level":3},{"id":"布局标签","text":"布局标签","level":5},{"id":"1-核心尺寸与内容-width-amp-height","text":"1\\. 核心尺寸与内容 \\(`width` &amp; `height`\\)","level":3},{"id":"2-内边距-padding","text":"2\\. 内边距 \\(`padding`\\)","level":3},{"id":"3-边框-border","text":"3\\. 边框 \\(`border`\\)","level":3},{"id":"4-外边距-margin","text":"4\\. 外边距 \\(`margin`\\)","level":3},{"id":"5-背景色-background-color","text":"5\\. 背景色 \\(`background-color`\\)","level":3},{"id":"6-重点盒子的计算规则-box-sizing","text":"6\\. 重点：盒子的计算规则 \\(`box-sizing`\\)","level":3},{"id":"可取值httpsdevelopermozillaorgzh-cndocswebcssreferencepropertiesmargine58fafe58f96e580bc","text":"[可取值](https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/margin#%E5%8F%AF%E5%8F%96%E5%80%BC)","level":3},{"id":"语法格式httpsdevelopermozillaorgzh-cndocswebcssreferencepropertiesmargine8afade6b395e6a0bce5bc8f","text":"[语法格式](https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/margin#%E8%AF%AD%E6%B3%95%E6%A0%BC%E5%BC%8F)","level":4},{"id":"flex布局-弹性布局","text":"flex布局 \\(弹性布局\\)","level":3},{"id":"表单标签","text":"表单标签","level":3},{"id":"表单项标签","text":"表单项标签","level":3},{"id":"表格数据展示","text":"表格数据展示","level":2},{"id":"基本实现-2","text":"基本实现","level":3},{"id":"表格标签","text":"表格标签","level":6},{"id":"底部版权区域","text":"底部版权区域","level":5},{"id":"版心居中","text":"版心居中","level":5}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-263913914","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"-7au7elpC9w2MmM5-yMt5"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"GGTqY0SfqjdyeHhi3bxiA"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

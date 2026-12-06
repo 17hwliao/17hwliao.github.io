@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2ierh_14acdic.js"
-4:"/_next/static/chunks/2z-srj8-0_36t.js"
-5:"/_next/static/chunks/1jvu0ae-yruz7.js"
-6:"/_next/static/chunks/0g7t91k023aam.js"
-7:"/_next/static/chunks/35ap46fbxipdf.js"
-8:"/_next/static/chunks/2q5xve22b_5jm.js"
-9:"/_next/static/chunks/0ffiv72p_0y6w.js"
+3:"/_next/static/chunks/3p87kmioc02mp.js"
+4:"/_next/static/chunks/34lxnwf-ujkq3.js"
+5:"/_next/static/chunks/2uwcu8vc0ckme.js"
+6:"/_next/static/chunks/1_3sxu4irdr26.js"
+7:"/_next/static/chunks/2g92ufn53885q.js"
+8:"/_next/static/chunks/18rj2y5u1krs2.js"
+9:"/_next/static/chunks/19z0wldxfkhuy.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1z6n8ivnt5kud.js"
-13:"/_next/static/chunks/1u0ajtf_6impt.js"
-14:"/_next/static/chunks/02xzqm51bwd60.js"
+12:"/_next/static/chunks/2irxar66kzht3.js"
+13:"/_next/static/chunks/35ghz7kojjlva.js"
+14:"/_next/static/chunks/24dofmn0nz8k9.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -279,11 +279,11 @@ docker run -d \
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268322502","config":{"title":"Ubuntu 开发环境搭建","tags":["JAVA","必要的相关技术"],"date":"2026-05-04T12:59:16.000Z","createdAt":"2026-05-04T12:59:16.000Z","updatedAt":"2026-05-04T13:04:17.000Z","contentUpdatedAt":"2026-05-04T13:04:16.000Z","firstPublishedAt":"2026-05-04T12:59:27.980Z","publishedAt":"2026-05-04T13:04:16.000Z","summary":"一.先更新本地安装的环境 ;apt-get updateapt-get install -y curl wget vim net-tools software-properties-common gnupg二.安装 MySql# 安装 MySQLapt-get install -y mysql...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268322502,"slug":"fr3f0ynxsqme5c49","directory":["必要的相关技术","Linux基础学习","Linux系统学习","安装软件"],"status":1,"empty":false,"bodySha256":"b43c46ddce57725de93d223da68f0e3c3895cbdf91042c571ee1be316760c1ad","missingImageReferences":[]}},"html":"$17","toc":[{"id":"一先更新本地安装的环境","text":"一\\.先更新本地安装的环境 ;","level":3},{"id":"二安装-mysql","text":"二\\.安装 MySql","level":3},{"id":"二安装-mysqlubuntu-2404-默认-mysql-80","text":"二、安装 MySQL（Ubuntu 24\\.04 默认 MySQL 8\\.0）","level":2},{"id":"设置-root-密码","text":"设置 root 密码","level":3},{"id":"测试登录","text":"测试登录","level":3},{"id":"允许远程访问可选","text":"允许远程访问（可选）","level":3},{"id":"三安装-redis","text":"三、安装 Redis","level":2},{"id":"允许远程访问可选-2","text":"允许远程访问（可选）","level":3},{"id":"四安装-docker","text":"四、安装 Docker","level":2},{"id":"41-检查容器权限","text":"4\\.1 检查容器权限","level":3},{"id":"42-方案一安装完整-docker需要特权容器","text":"4\\.2 方案一：安装完整 Docker（需要特权容器）","level":3},{"id":"43-方案二仅安装-docker-cli推荐无需特权","text":"4\\.3 方案二：仅安装 Docker CLI（推荐，无需特权）","level":3},{"id":"五创建服务启动脚本","text":"五、创建服务启动脚本","level":2},{"id":"六验证安装","text":"六、验证安装","level":2},{"id":"七端口映射说明","text":"七、端口映射说明","level":2},{"id":"遇到问题时的检查清单","text":"遇到问题时的检查清单","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-268322502","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"-7au7elpC9w2MmM5-yMt5"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"GGTqY0SfqjdyeHhi3bxiA"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2ierh_14acdic.js"
-4:"/_next/static/chunks/2z-srj8-0_36t.js"
-5:"/_next/static/chunks/1jvu0ae-yruz7.js"
-6:"/_next/static/chunks/0g7t91k023aam.js"
-7:"/_next/static/chunks/35ap46fbxipdf.js"
-8:"/_next/static/chunks/2q5xve22b_5jm.js"
-9:"/_next/static/chunks/0ffiv72p_0y6w.js"
+3:"/_next/static/chunks/3p87kmioc02mp.js"
+4:"/_next/static/chunks/34lxnwf-ujkq3.js"
+5:"/_next/static/chunks/2uwcu8vc0ckme.js"
+6:"/_next/static/chunks/1_3sxu4irdr26.js"
+7:"/_next/static/chunks/2g92ufn53885q.js"
+8:"/_next/static/chunks/18rj2y5u1krs2.js"
+9:"/_next/static/chunks/19z0wldxfkhuy.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1z6n8ivnt5kud.js"
-13:"/_next/static/chunks/1u0ajtf_6impt.js"
-14:"/_next/static/chunks/02xzqm51bwd60.js"
+12:"/_next/static/chunks/2irxar66kzht3.js"
+13:"/_next/static/chunks/35ghz7kojjlva.js"
+14:"/_next/static/chunks/24dofmn0nz8k9.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -152,11 +152,11 @@ e:X
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"go-gmp-scheduler","config":{"title":"GMP 调度器","tags":["Go","GMP","Goroutine","并发"],"date":"2026-11-27T12:40:47.356Z","createdAt":"2026-11-27T12:40:47.356Z","updatedAt":"2026-11-27T12:40:47.356Z","contentUpdatedAt":"2026-11-27T12:40:47.356Z","firstPublishedAt":"2026-11-27T12:40:47.356Z","publishedAt":"2026-11-27T12:40:47.356Z","summary":"从单进程、线程与协程的演进出发，梳理 Go GMP 模型、工作窃取与线程移交，并结合 trace、schedtrace 和 11 个典型场景理解调度全过程。","category":"Goland"},"html":"$17","toc":[{"id":"一早期单进程时代","text":"一、早期：单进程时代","level":2},{"id":"从串行执行到并发调度","text":"从串行执行到并发调度","level":3},{"id":"协程与线程的映射关系","text":"协程与线程的映射关系","level":3},{"id":"go-中的-goroutine","text":"Go 中的 Goroutine","level":3},{"id":"早期调度器与它的缺点","text":"早期调度器与它的缺点","level":3},{"id":"二goroutine-调度器-gmp-模型的设计思想","text":"二、Goroutine 调度器 GMP 模型的设计思想","level":2},{"id":"gpm-分别是什么","text":"G、P、M 分别是什么","level":3},{"id":"全局队列本地队列与资源列表","text":"全局队列、本地队列与资源列表","level":3},{"id":"p-和-m-的数量","text":"P 和 M 的数量","level":3},{"id":"复用线程","text":"复用线程","level":3},{"id":"利用并行","text":"利用并行","level":3},{"id":"抢占","text":"抢占","level":3},{"id":"全局-g-队列","text":"全局 G 队列","level":3},{"id":"编写-trace-文件","text":"编写 trace 文件","level":3},{"id":"三go-调度器-gmp-调度场景的全过程分析","text":"三、Go 调度器 GMP 调度场景的全过程分析","level":2},{"id":"通过-debug-trace-查看-gmp-信息","text":"通过 Debug trace 查看 GMP 信息","level":3},{"id":"相关参数的查看和含义","text":"相关参数的查看和含义","level":4},{"id":"场景一g1-创建-g3","text":"场景一：G1 创建 G3","level":3},{"id":"场景二g1-执行完毕","text":"场景二：G1 执行完毕","level":3},{"id":"场景三g2-创建过多的-g","text":"场景三：G2 创建过多的 G","level":3},{"id":"场景四本地队列已满再创建-g7","text":"场景四：本地队列已满，再创建 G7","level":3},{"id":"场景五本地队列未满创建-g8","text":"场景五：本地队列未满，创建 G8","level":3},{"id":"场景六唤醒正在休眠的-m","text":"场景六：唤醒正在休眠的 M","level":3},{"id":"场景七被唤醒的-m2-从全局队列批量取-g","text":"场景七：被唤醒的 M2 从全局队列批量取 G","level":3},{"id":"场景八m2-从-m1-对应的-p-中窃取-g","text":"场景八：M2 从 M1 对应的 P 中窃取 G","level":3},{"id":"场景九自旋线程的数量限制","text":"场景九：自旋线程的数量限制","level":3},{"id":"场景十g-发生阻塞的系统调用","text":"场景十：G 发生阻塞的系统调用","level":3},{"id":"场景十一系统调用返回","text":"场景十一：系统调用返回","level":3},{"id":"参考资料","text":"参考资料","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"go-gmp-scheduler","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"-7au7elpC9w2MmM5-yMt5"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"GGTqY0SfqjdyeHhi3bxiA"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

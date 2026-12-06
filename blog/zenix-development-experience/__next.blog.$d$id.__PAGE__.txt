@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2ierh_14acdic.js"
-4:"/_next/static/chunks/2z-srj8-0_36t.js"
-5:"/_next/static/chunks/1jvu0ae-yruz7.js"
-6:"/_next/static/chunks/0g7t91k023aam.js"
-7:"/_next/static/chunks/35ap46fbxipdf.js"
-8:"/_next/static/chunks/2q5xve22b_5jm.js"
-9:"/_next/static/chunks/0ffiv72p_0y6w.js"
+3:"/_next/static/chunks/3p87kmioc02mp.js"
+4:"/_next/static/chunks/34lxnwf-ujkq3.js"
+5:"/_next/static/chunks/2uwcu8vc0ckme.js"
+6:"/_next/static/chunks/1_3sxu4irdr26.js"
+7:"/_next/static/chunks/2g92ufn53885q.js"
+8:"/_next/static/chunks/18rj2y5u1krs2.js"
+9:"/_next/static/chunks/19z0wldxfkhuy.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1z6n8ivnt5kud.js"
-13:"/_next/static/chunks/1u0ajtf_6impt.js"
-14:"/_next/static/chunks/02xzqm51bwd60.js"
+12:"/_next/static/chunks/2irxar66kzht3.js"
+13:"/_next/static/chunks/35ghz7kojjlva.js"
+14:"/_next/static/chunks/24dofmn0nz8k9.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1d:"ViewportBoundary"
 1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
 1f:"MetadataBoundary"
@@ -51,13 +51,13 @@ e:X
 <li>用户资料永远单独隔离，任何测试都不碰正式数据。</li>
 </ol>
 <p>Zenix 还在继续迭代，这些经验也还在被新问题反复检验。但至少现在回头看，项目里最稳的部分，都是这些“慢一点但不出事”的规则撑起来的。</p>
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"zenix-development-experience","config":{"title":"Zenix 音乐播放器：我的个人制作经验","tags":["Zenix","音乐播放器","跨端开发","性能优化"],"date":"2026-12-04T00:00:00.000Z","createdAt":"2026-12-04T00:00:00.000Z","updatedAt":"2026-12-04T00:00:00.000Z","contentUpdatedAt":"2026-12-04T00:00:00.000Z","firstPublishedAt":"2026-12-04T00:00:00.000Z","publishedAt":"2026-12-04T00:00:00.000Z","summary":"以 Zenix 音乐播放器为例，整理双端边界、性能定位、更新发布、异步生命周期和并行开发回归的个人制作经验。","category":"Music"},"html":"$17","toc":[{"id":"一先把双端边界定清楚再谈功能","text":"一、先把双端边界定清楚，再谈功能","level":2},{"id":"二性能问题不能靠猜要用真实数据定位","text":"二、性能问题不能靠猜，要用真实数据定位","level":2},{"id":"三更新链路是最不能出事的地方","text":"三、更新链路是最不能出事的地方","level":2},{"id":"四异步生命周期是隐藏-bug-的大本营","text":"四、异步生命周期是隐藏 Bug 的大本营","level":2},{"id":"五并行开发省下的时间集成时会还回来","text":"五、并行开发省下的时间，集成时会还回来","level":2},{"id":"六回头看","text":"六、回头看","level":2}]}],[["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}],"$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"zenix-development-experience","config":{"title":"Zenix 音乐播放器：我的个人制作经验","tags":["Zenix","音乐播放器","跨端开发","性能优化"],"date":"2026-12-04T00:00:00.000Z","createdAt":"2026-12-04T00:00:00.000Z","updatedAt":"2026-12-04T00:00:00.000Z","contentUpdatedAt":"2026-12-04T00:00:00.000Z","firstPublishedAt":"2026-12-04T00:00:00.000Z","publishedAt":"2026-12-04T00:00:00.000Z","summary":"以 Zenix 音乐播放器为例，整理双端边界、性能定位、更新发布、异步生命周期和并行开发回归的个人制作经验。","category":"Music"},"html":"$17","toc":[{"id":"一先把双端边界定清楚再谈功能","text":"一、先把双端边界定清楚，再谈功能","level":2},{"id":"二性能问题不能靠猜要用真实数据定位","text":"二、性能问题不能靠猜，要用真实数据定位","level":2},{"id":"三更新链路是最不能出事的地方","text":"三、更新链路是最不能出事的地方","level":2},{"id":"四异步生命周期是隐藏-bug-的大本营","text":"四、异步生命周期是隐藏 Bug 的大本营","level":2},{"id":"五并行开发省下的时间集成时会还回来","text":"五、并行开发省下的时间，集成时会还回来","level":2},{"id":"六回头看","text":"六、回头看","level":2}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}],"$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"zenix-development-experience","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$e"}},"a":"$@23","u":"$@24","b":"-7au7elpC9w2MmM5-yMt5"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$e"}},"a":"$@23","u":"$@24","b":"GGTqY0SfqjdyeHhi3bxiA"}
 25:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}]
-19:["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}]
+18:["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}]
+19:["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}]
 1a:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
 24:true

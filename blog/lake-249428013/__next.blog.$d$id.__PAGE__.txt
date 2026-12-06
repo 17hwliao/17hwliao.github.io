@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2ierh_14acdic.js"
-4:"/_next/static/chunks/2z-srj8-0_36t.js"
-5:"/_next/static/chunks/1jvu0ae-yruz7.js"
-6:"/_next/static/chunks/0g7t91k023aam.js"
-7:"/_next/static/chunks/35ap46fbxipdf.js"
-8:"/_next/static/chunks/2q5xve22b_5jm.js"
-9:"/_next/static/chunks/0ffiv72p_0y6w.js"
+3:"/_next/static/chunks/3p87kmioc02mp.js"
+4:"/_next/static/chunks/34lxnwf-ujkq3.js"
+5:"/_next/static/chunks/2uwcu8vc0ckme.js"
+6:"/_next/static/chunks/1_3sxu4irdr26.js"
+7:"/_next/static/chunks/2g92ufn53885q.js"
+8:"/_next/static/chunks/18rj2y5u1krs2.js"
+9:"/_next/static/chunks/19z0wldxfkhuy.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1z6n8ivnt5kud.js"
-13:"/_next/static/chunks/1u0ajtf_6impt.js"
-14:"/_next/static/chunks/02xzqm51bwd60.js"
+12:"/_next/static/chunks/2irxar66kzht3.js"
+13:"/_next/static/chunks/35ghz7kojjlva.js"
+14:"/_next/static/chunks/24dofmn0nz8k9.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
 18:"$Sreact.suspense"
 1b:"ViewportBoundary"
@@ -22,10 +22,10 @@ b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-249428013","config":{"title":"Java 学习路线：从语法到后端","tags":["JAVA"],"date":"2025-12-18T12:33:49.000Z","createdAt":"2025-12-18T12:33:49.000Z","updatedAt":"2026-08-28T08:18:21.000Z","contentUpdatedAt":"2026-06-01T09:17:50.000Z","firstPublishedAt":"2025-12-18T12:35:07.734Z","publishedAt":"2026-06-01T09:17:50.000Z","summary":"JAVASE --- 基础篇JAVAWEB --- SSM 框架直接上servlet -- 不需要系统学习jdbc -- mybatis 替换mysql --- 直接就有redis --强度拉满 springcloud 微服务架构 ; -- 正式项目框架 springsecurity 加分(加...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":249428013,"slug":"yhrlsl0di19pp3p8","directory":["java学习路线"],"status":1,"empty":false,"bodySha256":"a4b71b388d572d36b2d43b0cd78f0e4acb92bdb36e67cac2ce15deade9d014a5","missingImageReferences":[]}},"html":"<ul>\n<li><p>JAVASE --- 基础篇</p>\n</li>\n<li><p>JAVAWEB --- SSM 框架直接上</p>\n</li>\n<li><p>servlet -- 不需要系统学习</p>\n</li>\n<li><p>jdbc -- mybatis 替换</p>\n</li>\n<li><p>mysql --- 直接就有</p>\n</li>\n<li><p>redis --强度拉满</p>\n</li>\n<li><p>springcloud 微服务架构 ; -- 正式项目框架</p>\n</li>\n<li><p>springsecurity 加分(加密技术) -- 可以用于权限登陆(加分项)</p>\n</li>\n<li><p>spring AI (偏向项目) / langchain4j (偏技术) ;</p>\n</li>\n<li><p>有空 学习一下 Java并发技术 + JVM虚拟机底层 ;</p>\n</li>\n</ul>\n","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-249428013","config":{"title":"Java 学习路线：从语法到后端","tags":["JAVA"],"date":"2025-12-18T12:33:49.000Z","createdAt":"2025-12-18T12:33:49.000Z","updatedAt":"2026-08-28T08:18:21.000Z","contentUpdatedAt":"2026-06-01T09:17:50.000Z","firstPublishedAt":"2025-12-18T12:35:07.734Z","publishedAt":"2026-06-01T09:17:50.000Z","summary":"JAVASE --- 基础篇JAVAWEB --- SSM 框架直接上servlet -- 不需要系统学习jdbc -- mybatis 替换mysql --- 直接就有redis --强度拉满 springcloud 微服务架构 ; -- 正式项目框架 springsecurity 加分(加...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":249428013,"slug":"yhrlsl0di19pp3p8","directory":["java学习路线"],"status":1,"empty":false,"bodySha256":"a4b71b388d572d36b2d43b0cd78f0e4acb92bdb36e67cac2ce15deade9d014a5","missingImageReferences":[]}},"html":"<ul>\n<li><p>JAVASE --- 基础篇</p>\n</li>\n<li><p>JAVAWEB --- SSM 框架直接上</p>\n</li>\n<li><p>servlet -- 不需要系统学习</p>\n</li>\n<li><p>jdbc -- mybatis 替换</p>\n</li>\n<li><p>mysql --- 直接就有</p>\n</li>\n<li><p>redis --强度拉满</p>\n</li>\n<li><p>springcloud 微服务架构 ; -- 正式项目框架</p>\n</li>\n<li><p>springsecurity 加分(加密技术) -- 可以用于权限登陆(加分项)</p>\n</li>\n<li><p>spring AI (偏向项目) / langchain4j (偏技术) ;</p>\n</li>\n<li><p>有空 学习一下 Java并发技术 + JVM虚拟机底层 ;</p>\n</li>\n</ul>\n","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-249428013","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"-7au7elpC9w2MmM5-yMt5"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"GGTqY0SfqjdyeHhi3bxiA"}
 19:null
 21:true
 e:300
