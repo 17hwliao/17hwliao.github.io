@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3p87kmioc02mp.js"
-4:"/_next/static/chunks/34lxnwf-ujkq3.js"
-5:"/_next/static/chunks/2uwcu8vc0ckme.js"
-6:"/_next/static/chunks/1_3sxu4irdr26.js"
-7:"/_next/static/chunks/2g92ufn53885q.js"
-8:"/_next/static/chunks/18rj2y5u1krs2.js"
-9:"/_next/static/chunks/19z0wldxfkhuy.js"
+3:"/_next/static/chunks/1u7-lab19tqx7.js"
+4:"/_next/static/chunks/3qdhp6n_64zeq.js"
+5:"/_next/static/chunks/0t99_j1qj1fb2.js"
+6:"/_next/static/chunks/2vi1u_6vqmdtq.js"
+7:"/_next/static/chunks/394w-woloca78.js"
+8:"/_next/static/chunks/0mzihmiephotv.js"
+9:"/_next/static/chunks/09v8g4g_of41x.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2irxar66kzht3.js"
-13:"/_next/static/chunks/35ghz7kojjlva.js"
-14:"/_next/static/chunks/24dofmn0nz8k9.js"
+12:"/_next/static/chunks/10epk0p1s7zb5.js"
+13:"/_next/static/chunks/07wduesxs5ld3.js"
+14:"/_next/static/chunks/0f4kry_x6rv7z.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[65573,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -935,11 +935,11 @@ func (ca *CodeAssistant) optimizeCode(ctx context.Context, code, language string
 <span class="line"></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-280168079","config":{"title":"Eino：ChatModel 与提示词模板","tags":["Goland","GO-Agent"],"date":"2026-08-04T11:05:49.000Z","createdAt":"2026-08-04T11:05:49.000Z","updatedAt":"2026-08-12T03:15:38.000Z","contentUpdatedAt":"2026-08-12T03:15:37.000Z","firstPublishedAt":"2026-08-04T11:11:10.280Z","publishedAt":"2026-08-12T03:15:37.000Z","summary":"建议的项目结构 : eino-project/ |--- cmd : main.go (主程序入口) |--- internal : agent(Agent实现)/tools(自定义工具)/config(配置管理) |--- pkg : utils (公共工具) |--- go.mod / -...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":280168079,"slug":"zybx1pce43n76um3","directory":["GO-Agent","Prompt 和 ChatTemplate"],"status":1,"empty":false,"bodySha256":"78ec42c4f39e5d874c8f97198c8d3f6300a9526e5d0192d62dea159955e951e3","missingImageReferences":[]}},"html":"$17","toc":[{"id":"建议的项目结构","text":"建议的项目结构 :","level":4},{"id":"chatmodel-基础使用","text":"ChatModel 基础使用","level":2},{"id":"简介-chatmodel-是eino使用在大语言模型交互的核心组件提供的统一接口来自于不同的大模型服务","text":"简介 : ChatModel 是Eino使用在大语言模型交互的核心组件,提供的统一接口来自于不同的大模型服务 ;","level":5},{"id":"chatmodel-的核心能力","text":"ChatModel 的核心能力","level":5},{"id":"控制多轮对话","text":"控制多轮对话","level":3},{"id":"流式输出","text":"流式输出","level":3},{"id":"参数配置","text":"参数配置","level":2},{"id":"ollama-本地模型","text":"Ollama \\(本地模型\\)","level":3},{"id":"ollama安装步骤","text":"Ollama安装步骤","level":4},{"id":"prompt-和-chattemplate","text":"Prompt 和 ChatTemplate","level":2},{"id":"chattemplate","text":"ChatTemplate","level":4},{"id":"基础使用","text":"基础使用","level":3},{"id":"基础格式","text":"基础格式","level":4},{"id":"多种消息","text":"多种消息","level":4},{"id":"结构体封装","text":"结构体封装","level":4},{"id":"提示词模板库","text":"提示词模板库","level":4},{"id":"few-shot-learning-少样本学习","text":"Few\\-Shot Learning \\(少样本学习\\)","level":4},{"id":"chain-of-thought-思维链","text":"Chain of Thought \\(思维链\\)","level":4},{"id":"动态模板生成","text":"动态模板生成","level":4},{"id":"提示词工程","text":"提示词工程","level":3},{"id":"1提示词工程原则","text":"1\\.提示词工程原则","level":4},{"id":"2变量命名规范","text":"2\\.变量命名规范","level":4},{"id":"3模板组织","text":"3\\.模板组织","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-280168079","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"GGTqY0SfqjdyeHhi3bxiA"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"QWw8MRzoLrDs2gmGvxZJ9"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/10epk0p1s7zb5.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/07wduesxs5ld3.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0f4kry_x6rv7z.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

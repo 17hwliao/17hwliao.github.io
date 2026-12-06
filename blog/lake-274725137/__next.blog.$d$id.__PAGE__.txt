@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3p87kmioc02mp.js"
-4:"/_next/static/chunks/34lxnwf-ujkq3.js"
-5:"/_next/static/chunks/2uwcu8vc0ckme.js"
-6:"/_next/static/chunks/1_3sxu4irdr26.js"
-7:"/_next/static/chunks/2g92ufn53885q.js"
-8:"/_next/static/chunks/18rj2y5u1krs2.js"
-9:"/_next/static/chunks/19z0wldxfkhuy.js"
+3:"/_next/static/chunks/1u7-lab19tqx7.js"
+4:"/_next/static/chunks/3qdhp6n_64zeq.js"
+5:"/_next/static/chunks/0t99_j1qj1fb2.js"
+6:"/_next/static/chunks/2vi1u_6vqmdtq.js"
+7:"/_next/static/chunks/394w-woloca78.js"
+8:"/_next/static/chunks/0mzihmiephotv.js"
+9:"/_next/static/chunks/09v8g4g_of41x.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2irxar66kzht3.js"
-13:"/_next/static/chunks/35ghz7kojjlva.js"
-14:"/_next/static/chunks/24dofmn0nz8k9.js"
+12:"/_next/static/chunks/10epk0p1s7zb5.js"
+13:"/_next/static/chunks/07wduesxs5ld3.js"
+14:"/_next/static/chunks/0f4kry_x6rv7z.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[59274,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[65573,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -175,11 +175,11 @@ tx.Commit()" data-language="go" class="shiki shiki-themes one-light one-dark-pro
 <span class="line"><span style="color:#E45649;--shiki-dark:#E06C75">tx</span><span style="color:#383A42;--shiki-dark:#ABB2BF">.</span><span style="color:#4078F2;--shiki-dark:#61AFEF">Commit</span><span style="color:#383A42;--shiki-dark:#ABB2BF">()</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-274725137","config":{"title":"GORM 事务：提交与回滚","tags":["Goland","GORM"],"date":"2026-06-22T03:32:08.000Z","createdAt":"2026-06-22T03:32:08.000Z","updatedAt":"2026-06-22T08:27:28.000Z","contentUpdatedAt":"2026-06-22T03:43:21.000Z","firstPublishedAt":"2026-06-22T03:32:16.445Z","publishedAt":"2026-06-22T03:43:21.000Z","summary":"事务就是用户定义的一系列数据库操作，这些操作可以视为一个完成的逻辑处理工作单元，要么全部执行，要么全部不执行，是不可分割的工作单元，很形象的一个例子，张三给李四转账100元，在程序里面，张三的余额就要-100，李四的余额就要+100 整个事件是一个整体，哪一步错了，整个事件都是失败的gorm事...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":274725137,"slug":"yr0o7s8ok1b06sok","directory":["GORM","事务"],"status":1,"empty":false,"bodySha256":"b70a2427da4b6780dd6d130a39f88cb598ea5173efb5fca069be1b634ccbba4e","missingImageReferences":[]}},"html":"$17","toc":[{"id":"普通事务","text":"普通事务","level":1},{"id":"手动事务","text":"手动事务","level":1}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-274725137","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"GGTqY0SfqjdyeHhi3bxiA"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"QWw8MRzoLrDs2gmGvxZJ9"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2irxar66kzht3.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/35ghz7kojjlva.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/24dofmn0nz8k9.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/10epk0p1s7zb5.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/07wduesxs5ld3.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0f4kry_x6rv7z.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true
