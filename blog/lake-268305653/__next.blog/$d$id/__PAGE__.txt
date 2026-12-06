@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/213hhn0ojlbaq.js"
-4:"/_next/static/chunks/03j_ifo27qw54.js"
-5:"/_next/static/chunks/1fzbozpa7k599.js"
-6:"/_next/static/chunks/0v18_9v61i6sy.js"
-7:"/_next/static/chunks/3umph9cvq-mc0.js"
-8:"/_next/static/chunks/1iruc5li5-i0b.js"
-9:"/_next/static/chunks/1_y568fghxtiw.js"
+3:"/_next/static/chunks/2ierh_14acdic.js"
+4:"/_next/static/chunks/2z-srj8-0_36t.js"
+5:"/_next/static/chunks/1jvu0ae-yruz7.js"
+6:"/_next/static/chunks/0g7t91k023aam.js"
+7:"/_next/static/chunks/35ap46fbxipdf.js"
+8:"/_next/static/chunks/2q5xve22b_5jm.js"
+9:"/_next/static/chunks/0ffiv72p_0y6w.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2to25smy7efw1.js"
-13:"/_next/static/chunks/34mf547i4eoca.js"
-14:"/_next/static/chunks/0g7itr1bn0x6t.js"
+12:"/_next/static/chunks/1z6n8ivnt5kud.js"
+13:"/_next/static/chunks/1u0ajtf_6impt.js"
+14:"/_next/static/chunks/02xzqm51bwd60.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[62543,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -1072,11 +1072,11 @@ systemctl restart docker" data-language="shell" class="shiki shiki-themes one-li
 <span class="line"><span style="color:#4078F2;--shiki-dark:#61AFEF">systemctl</span><span style="color:#50A14F;--shiki-dark:#98C379"> restart</span><span style="color:#50A14F;--shiki-dark:#98C379"> docker</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268305653","config":{"title":"Docker：镜像、容器与 Compose","tags":["JAVA","必要的相关技术"],"date":"2026-05-04T07:21:32.000Z","createdAt":"2026-05-04T07:21:32.000Z","updatedAt":"2026-05-04T14:05:42.000Z","contentUpdatedAt":"2026-05-04T13:48:05.000Z","firstPublishedAt":"2026-05-04T07:21:45.040Z","publishedAt":"2026-05-04T14:05:42.000Z","summary":"使用 桌面 化的 docker 实现 开发1. 从仓库拉取：最直接的方式如果官方已经把镜像推到了 Docker Hub 这样的公开镜像仓库，你就不用亲自构建了。操作步骤：打开终端（CMD 或 PowerShell）。执行拉取命令：bashdocker pull :例如：doc...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268305653,"slug":"pqw1c8biyl1whh31","directory":["必要的相关技术","Docker入门","Docker 系统学习"],"status":1,"empty":false,"bodySha256":"224e74e7547985d3d5a25618c65a3b0045cd77ef9bd1f9472bc6ef8e625e9a42","missingImageReferences":[]}},"html":"$17","toc":[{"id":"第二步从镜像创建并运行容器","text":"🚀 第二步：从镜像创建并运行容器","level":3},{"id":"快速入门","text":"快速入门","level":2},{"id":"部署mysql","text":"部署MySQL","level":3},{"id":"命令解读","text":"命令解读","level":3},{"id":"docker基础","text":"Docker基础","level":2},{"id":"常见命令","text":"常见命令","level":3},{"id":"命令介绍","text":"命令介绍","level":4},{"id":"演示","text":"演示","level":4},{"id":"数据卷","text":"数据卷","level":3},{"id":"介绍","text":"介绍","level":4},{"id":"命令","text":"命令","level":4},{"id":"挂载本地目录或文件","text":"挂载本地目录或文件","level":4},{"id":"自定义镜像","text":"自定义镜像","level":3},{"id":"镜像结构","text":"镜像结构","level":4},{"id":"dockerfile","text":"Dockerfile","level":4},{"id":"网络","text":"网络","level":3},{"id":"项目部署","text":"项目部署","level":2},{"id":"部署服务端","text":"部署服务端","level":3},{"id":"部署前端","text":"部署前端","level":3},{"id":"dockercompose","text":"DockerCompose","level":3},{"id":"基本语法","text":"基本语法","level":4},{"id":"基础命令","text":"基础命令","level":4},{"id":"操作演示","text":"操作演示","level":4},{"id":"附录docker安装","text":"附录：Docker安装","level":2},{"id":"卸载旧版","text":"卸载旧版","level":3},{"id":"配置docker的yum库","text":"配置Docker的yum库","level":3},{"id":"安装docker","text":"安装Docker","level":3},{"id":"启动和校验","text":"启动和校验","level":3},{"id":"配置镜像加速","text":"配置镜像加速","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-268305653","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"IYnESi50BgypQTU-T-dEQ"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"-7au7elpC9w2MmM5-yMt5"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2to25smy7efw1.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/34mf547i4eoca.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0g7itr1bn0x6t.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

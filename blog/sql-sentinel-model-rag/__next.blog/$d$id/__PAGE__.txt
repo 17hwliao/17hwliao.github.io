@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/213hhn0ojlbaq.js"
-4:"/_next/static/chunks/03j_ifo27qw54.js"
-5:"/_next/static/chunks/1fzbozpa7k599.js"
-6:"/_next/static/chunks/0v18_9v61i6sy.js"
-7:"/_next/static/chunks/3umph9cvq-mc0.js"
-8:"/_next/static/chunks/1iruc5li5-i0b.js"
-9:"/_next/static/chunks/1_y568fghxtiw.js"
+3:"/_next/static/chunks/2ierh_14acdic.js"
+4:"/_next/static/chunks/2z-srj8-0_36t.js"
+5:"/_next/static/chunks/1jvu0ae-yruz7.js"
+6:"/_next/static/chunks/0g7t91k023aam.js"
+7:"/_next/static/chunks/35ap46fbxipdf.js"
+8:"/_next/static/chunks/2q5xve22b_5jm.js"
+9:"/_next/static/chunks/0ffiv72p_0y6w.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/2to25smy7efw1.js"
-13:"/_next/static/chunks/34mf547i4eoca.js"
-14:"/_next/static/chunks/0g7itr1bn0x6t.js"
+12:"/_next/static/chunks/1z6n8ivnt5kud.js"
+13:"/_next/static/chunks/1u0ajtf_6impt.js"
+14:"/_next/static/chunks/02xzqm51bwd60.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[62543,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[40059,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -292,11 +292,11 @@ v2：新的运行方式" data-language="text" class="shiki shiki-themes one-ligh
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"sql-sentinel-model-rag","config":{"title":"SQL Sentinel：受限模型提案与 RAG 检索","tags":["Goland","Agent项目","SQL Sentinel"],"date":"2026-10-10T11:56:10.000Z","summary":"将模型候选生成与知识检索拆成两条支线，解释证据输入、Prompt、Eino、输出校验和带范围的检索如何配合。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"sql-sentinel","order":4,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"as4vrgpxgvl2k8hh","sourceUpdatedAt":"2026-10-10T11:56:10.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"一先理解模型候选与-rag-各负责什么","text":"一、先理解：模型候选与 RAG 各负责什么？","level":2},{"id":"二模型不是凭空猜而是先读取已有证据","text":"二、模型不是凭空猜，而是先读取已有证据","level":2},{"id":"三prompt-怎样把任务交给模型","text":"三、Prompt 怎样把任务交给模型？","level":2},{"id":"四eino-在这里具体做什么","text":"四、Eino 在这里具体做什么？","level":2},{"id":"五模型输出后程序怎样判断能不能用","text":"五、模型输出后，程序怎样判断能不能用？","level":2},{"id":"错误输出怎么处理","text":"错误输出怎么处理？","level":3},{"id":"六rag-为什么先把文档切成小块","text":"六、RAG 为什么先把文档切成小块？","level":2},{"id":"为什么需要重叠","text":"为什么需要重叠？","level":3},{"id":"七embedding-和检索是什么关系","text":"七、Embedding 和检索是什么关系？","level":2},{"id":"八query-怎样找到正确范围内的资料","text":"八、Query 怎样找到正确范围内的资料？","level":2},{"id":"scope-是什么","text":"Scope 是什么？","level":3},{"id":"为什么还要记录版本","text":"为什么还要记录版本？","level":3},{"id":"重排又是什么","text":"重排又是什么？","level":3},{"id":"九为什么最后必须有引用","text":"九、为什么最后必须有引用？","level":2},{"id":"十把-s3-完整记成两句话","text":"十、把 S3 完整记成两句话","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"sql-sentinel-model-rag","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"IYnESi50BgypQTU-T-dEQ"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"-7au7elpC9w2MmM5-yMt5"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/2to25smy7efw1.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/34mf547i4eoca.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0g7itr1bn0x6t.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1z6n8ivnt5kud.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/1u0ajtf_6impt.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/02xzqm51bwd60.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true
