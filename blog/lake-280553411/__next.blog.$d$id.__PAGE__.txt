@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2lfs0w6jn08zj.js"
-4:"/_next/static/chunks/1gps0k0-53bc_.js"
-5:"/_next/static/chunks/081zdhkm1uj21.js"
-6:"/_next/static/chunks/40y494ivgon95.js"
-7:"/_next/static/chunks/1ui6-nkw3snyj.js"
-8:"/_next/static/chunks/34tiajuqoxz4w.js"
-9:"/_next/static/chunks/2td3o7dyqa0q5.js"
+3:"/_next/static/chunks/3_ytedcpb_hyg.js"
+4:"/_next/static/chunks/2eiv53gjkxrze.js"
+5:"/_next/static/chunks/1r_dv-vd9omqi.js"
+6:"/_next/static/chunks/3-0sp67385qdg.js"
+7:"/_next/static/chunks/0zsol7rnl0tcy.js"
+8:"/_next/static/chunks/0j9wvkheklo7t.js"
+9:"/_next/static/chunks/1ujvu93m_3rkd.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0xjisv7hgkp1f.js"
-13:"/_next/static/chunks/34l9h5-3uyo18.js"
-14:"/_next/static/chunks/0otne8wqs0zi5.js"
+12:"/_next/static/chunks/0c_ej-xome3xs.js"
+13:"/_next/static/chunks/26v-pnkdn8jkt.js"
+14:"/_next/static/chunks/2n54artz73sdt.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[18424,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -402,11 +402,11 @@ JWT 密钥绝不能泄露或提交到 Git。" data-language="text" class="shiki 
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-280553411","config":{"title":"JWT：Token 签发与身份验证","tags":["Goland"],"date":"2026-08-07T12:38:38.000Z","createdAt":"2026-08-07T12:38:38.000Z","updatedAt":"2026-10-20T11:59:11.000Z","contentUpdatedAt":"2026-08-07T12:40:39.000Z","firstPublishedAt":"2026-08-07T12:39:03.475Z","publishedAt":"2026-08-07T12:40:39.000Z","summary":"JWT 鉴权教学文档： Go 项目实战1. JWT 是什么JWT（JSON Web Token）是一种“登录凭证”格式。用户登录成功后，后端不保存传统 Session，而是签发一个 Token 给客户端。之后客户端访问需要登录的接口时，把 Token 放进请求头；后端验证 Token 合法后，...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":280553411,"slug":"bmg3xa05yttgzotv","directory":["JWT/token签发"],"status":1,"empty":false,"bodySha256":"3231e725a5d4c1fe8033a7c05f4f07a8eedde26ade3d4e922de201010898767b","missingImageReferences":[]}},"html":"$17","toc":[{"id":"jwt-鉴权教学文档-go-项目实战","text":"JWT 鉴权教学文档： Go 项目实战","level":1},{"id":"1-jwt-是什么","text":"1\\. JWT 是什么","level":2},{"id":"2-认证和授权不是一回事","text":"2\\. 认证和授权不是一回事","level":2},{"id":"3-你的项目使用了哪种-jwt","text":"3\\. 你的项目使用了哪种 JWT","level":2},{"id":"4-当前项目-jwt-的完整流程","text":"4\\. 当前项目 JWT 的完整流程","level":2},{"id":"5-登录时如何签发-token","text":"5\\. 登录时如何签发 Token","level":2},{"id":"6-客户端如何携带-jwt","text":"6\\. 客户端如何携带 JWT","level":2},{"id":"7-哪些接口需要-jwt","text":"7\\. 哪些接口需要 JWT","level":2},{"id":"8-jwt-中间件具体做了什么","text":"8\\. JWT 中间件具体做了什么","level":2},{"id":"第一步读取请求头","text":"第一步：读取请求头","level":3},{"id":"第二步检查是否符合-bearer-格式","text":"第二步：检查是否符合 Bearer 格式","level":3},{"id":"第三步解析并验证-token","text":"第三步：解析并验证 Token","level":3},{"id":"第四步把用户身份放进-gin-context","text":"第四步：把用户身份放进 Gin Context","level":3},{"id":"9-handler-如何获得当前登录用户","text":"9\\. Handler 如何获得当前登录用户","level":2},{"id":"10-jwt-之后为什么还要查数据库","text":"10\\. JWT 之后，为什么还要查数据库","level":2},{"id":"11-401-和-403-的区别","text":"11\\. 401 和 403 的区别","level":2},{"id":"12-登出为什么没有专门接口","text":"12\\. 登出为什么没有专门接口","level":2},{"id":"13-当前项目已经做对的事情","text":"13\\. 当前项目已经做对的事情","level":2},{"id":"14-你后续可以补强的部分","text":"14\\. 你后续可以补强的部分","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-280553411","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"naz-x01jzcTxd6T2mZqtg"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/0xjisv7hgkp1f.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/34l9h5-3uyo18.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0otne8wqs0zi5.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

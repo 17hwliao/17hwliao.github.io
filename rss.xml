@@ -10,8 +10,16 @@
 		<language>zh-CN</language>
 		<docs>https://www.rssboard.org/rss-specification</docs>
 		<ttl>60</ttl>
-		<lastBuildDate>Wed, 09 Dec 2026 04:01:53 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 13:33:12 GMT</lastBuildDate>
 		<item>
+			<title>云原生技术演进与核心概念</title>
+			<link>https://17hwliao.github.io/blog/cloud-native-evolution</link>
+			<guid isPermaLink="false">https://17hwliao.github.io/blog/cloud-native-evolution</guid>
+			<description><![CDATA[按“云计算基础 → 架构演进 → 平台挑战 → 技术生态 → 术语与实践 → 能力路线”的顺序，系统梳理 IaaS/PaaS/CaaS/FaaS、单体到微服务与服务网格、Kubernetes 边界、CNCF 与 Harbor 架构及 12-Factor 现代工程实践。]]></description>
+			<pubDate>Wed, 09 Dec 2026 13:30:00 GMT</pubDate>
+			<category>云原生</category><category>云计算</category><category>Kubernetes</category><category>微服务</category><category>CNCF</category>
+			
+		</item><item>
 			<title>Zenix 音乐播放器：我的个人制作经验</title>
 			<link>https://17hwliao.github.io/blog/zenix-development-experience</link>
 			<guid isPermaLink="false">https://17hwliao.github.io/blog/zenix-development-experience</guid>

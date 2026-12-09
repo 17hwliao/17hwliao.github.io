@@ -1,0 +1,1138 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3_ytedcpb_hyg.js"
+4:"/_next/static/chunks/2eiv53gjkxrze.js"
+5:"/_next/static/chunks/1r_dv-vd9omqi.js"
+6:"/_next/static/chunks/3-0sp67385qdg.js"
+7:"/_next/static/chunks/0zsol7rnl0tcy.js"
+8:"/_next/static/chunks/0j9wvkheklo7t.js"
+9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+12:"/_next/static/chunks/0c_ej-xome3xs.js"
+13:"/_next/static/chunks/26v-pnkdn8jkt.js"
+14:"/_next/static/chunks/2n54artz73sdt.js"
+15:"/_next/static/chunks/00edjbgd8r1iy.js"
+16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+1e:"ViewportBoundary"
+1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
+d:X
+d:C
+e:X
+17:Tb86c,<h2 id="导读先建立四个判断">导读：先建立四个判断</h2><p>学习云原生，最容易犯的错误是把“工具清单”当成“架构能力”。开始阅读前，可以先记住四个判断：</p>
+<ol>
+<li><strong>云计算首先是一种资源与服务交付方式，不是某一项单一技术。</strong></li>
+<li><strong>云原生是一组面向动态环境的设计与工程实践，不等同于 Kubernetes。</strong></li>
+<li><strong>架构演进不是单向升级。</strong> 单体、集群、微服务、Serverless 都有适用边界。</li>
+<li><strong>可观测性、安全性、成本和交付效率，应该与功能一起设计，而不是上线后补课。</strong></li>
+</ol>
+<p>本文按“云计算基础 → 架构演进 → 平台挑战 → 技术生态 → 术语与实践 → 能力路线”的顺序展开。</p>
+<hr>
+<h2 id="第一章云计算的技术革命">第一章：云计算的技术革命</h2><h3 id="11-从主机到云平台">1.1 从主机到云平台</h3><p><img src="/blogs/cloud-native-evolution/images/01.png" alt="从主机到云平台的演进"></p>
+<p>云计算并不是突然出现的新事物，而是计算资源交付方式长期演进的结果。</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>主要特征</th>
+<th>典型问题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>大型机与分时系统</td>
+<td>多用户共享一台大型计算机</td>
+<td>资源昂贵，使用门槛高</td>
+</tr>
+<tr>
+<td>x86 虚拟化</td>
+<td>一台物理机切分为多个虚拟机</td>
+<td>资源利用率提升，但交付仍偏手工</td>
+</tr>
+<tr>
+<td>公有云与 IaaS</td>
+<td>通过网络按需租用计算、存储和网络</td>
+<td>资源开通快，但应用仍需自行运维</td>
+</tr>
+<tr>
+<td>容器与编排</td>
+<td>应用及其依赖被打包，平台负责调度</td>
+<td>需要新的网络、存储、安全和治理能力</td>
+</tr>
+<tr>
+<td>云原生平台</td>
+<td>声明式交付、自动化运维、平台工程</td>
+<td>复杂度转移到平台与组织协作</td>
+</tr>
+</tbody></table>
+<p>今天的云平台已经不只是“提供虚拟机”，而是同时提供数据库、消息队列、对象存储、容器编排、可观测性、身份认证和 AI 算力等托管服务。</p>
+<h3 id="12-云计算到底是什么">1.2 云计算到底是什么</h3><p>可以用 NIST 的经典定义作为基础：</p>
+<blockquote>
+<p>云计算是一种通过网络，按需、便捷地访问可配置计算资源共享池的模式。资源可以快速供给和释放，管理成本或服务提供商干预较少。</p>
+</blockquote>
+<p>这个定义包含五个关键特征：</p>
+<ul>
+<li><strong>按需自助服务</strong>：用户可以通过控制台或 API 自行申请资源。</li>
+<li><strong>广泛网络访问</strong>：资源通过标准网络协议访问。</li>
+<li><strong>资源池化</strong>：计算、存储和网络资源由多租户共享。</li>
+<li><strong>快速弹性</strong>：资源可以快速扩容和缩容。</li>
+<li><strong>可计量服务</strong>：使用量可以被监控、计量和计费。</li>
+</ul>
+<p>需要纠正三个常见误解：</p>
+<ul>
+<li><strong>云资源不是无限的。</strong> 它受配额、区域、库存、预算和服务上限约束。</li>
+<li><strong>云不等于虚拟机。</strong> 云还包括托管数据库、消息服务、Serverless、AI 服务和 SaaS。</li>
+<li><strong>上云不等于免运维。</strong> 云厂商负责云平台本身，客户仍要负责应用配置、身份权限、数据、补丁和业务连续性。</li>
+</ul>
+<p><img src="/blogs/cloud-native-evolution/images/02.png" alt="云计算核心特征示意"></p>
+<h3 id="13-服务模型iaaspaassaascaasfaas">1.3 服务模型：IaaS、PaaS、SaaS、CaaS、FaaS</h3><p><img src="/blogs/cloud-native-evolution/images/03.png" alt="云计算服务模型分层"></p>
+<p><img src="/blogs/cloud-native-evolution/images/04.png" alt="IaaS、PaaS、CaaS、FaaS 与 SaaS 职责划分"></p>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>用户获得什么</th>
+<th>用户主要管理什么</th>
+<th>常见例子</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>IaaS</td>
+<td>虚拟机、网络、块存储等基础资源</td>
+<td>操作系统、中间件、应用、数据</td>
+<td>AWS EC2、Azure VM、阿里云 ECS</td>
+</tr>
+<tr>
+<td>PaaS</td>
+<td>应用运行平台和托管运行时</td>
+<td>应用代码、配置、数据</td>
+<td>Cloud Foundry、Heroku、Azure App Service、Google App Engine</td>
+</tr>
+<tr>
+<td>CaaS</td>
+<td>托管容器集群或容器运行环境</td>
+<td>容器镜像、编排配置、应用</td>
+<td>EKS、GKE、AKS、阿里云 ACK、腾讯云 TKE</td>
+</tr>
+<tr>
+<td>FaaS</td>
+<td>事件驱动的函数执行环境</td>
+<td>函数代码、事件源、权限</td>
+<td>AWS Lambda、Azure Functions、阿里云函数计算</td>
+</tr>
+<tr>
+<td>SaaS</td>
+<td>可直接使用的软件服务</td>
+<td>账号、数据、权限和使用策略</td>
+<td>钉钉、飞书、Salesforce、Microsoft 365</td>
+</tr>
+</tbody></table>
+<p>这些边界并不是绝对的。很多云厂商会把 IaaS、CaaS、PaaS 和 FaaS 组合成托管服务；Kubernetes 也不等于完整的 PaaS，它更像应用运行和调度的底座。</p>
+<h3 id="14-部署形态公有云私有云混合云与多云">1.4 部署形态：公有云、私有云、混合云与多云</h3><table>
+<thead>
+<tr>
+<th>形态</th>
+<th>资源归谁管理</th>
+<th>适合场景</th>
+<th>主要风险</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>公有云</td>
+<td>第三方云厂商</td>
+<td>快速上线、弹性业务、全球化访问</td>
+<td>成本失控、供应商锁定、合规边界</td>
+</tr>
+<tr>
+<td>私有云</td>
+<td>企业自建或专属托管</td>
+<td>强监管、核心数据、内部平台</td>
+<td>建设周期长、运维成本高</td>
+</tr>
+<tr>
+<td>混合云</td>
+<td>公有云与私有环境组合</td>
+<td>核心系统留本地，弹性业务上云</td>
+<td>网络、身份、数据一致性复杂</td>
+</tr>
+<tr>
+<td>多云</td>
+<td>同时使用多个云厂商</td>
+<td>降低锁定、区域覆盖、灾备</td>
+<td>运维碎片化、跨云治理困难</td>
+</tr>
+<tr>
+<td>社区云</td>
+<td>特定行业或社区共享</td>
+<td>行业合规、联合创新</td>
+<td>治理和成本分摊机制复杂</td>
+</tr>
+</tbody></table>
+<p>“混合云”和“多云”不是同一个概念：混合云强调不同部署形态之间的协同；多云强调同时使用多个云供应商。企业应根据数据边界、容灾目标、成本结构和团队能力选择，而不是追求形态上的完整。</p>
+<h3 id="15-云平台的收益与代价">1.5 云平台的收益与代价</h3><p><strong>收益</strong></p>
+<ul>
+<li><strong>弹性</strong>：在流量高峰快速扩容，在低谷释放资源。</li>
+<li><strong>全球覆盖</strong>：借助区域节点、CDN 和托管网络缩短访问路径。</li>
+<li><strong>托管服务</strong>：数据库、消息、缓存、日志等能力可以按需使用。</li>
+<li><strong>实验速度</strong>：环境可以快速创建、复制和销毁，适合持续试验。</li>
+<li><strong>自动化基础</strong>：API、基础设施即代码和声明式配置更容易落地。</li>
+</ul>
+<p><strong>代价</strong></p>
+<ul>
+<li><strong>成本可能不可预测</strong>：计算、存储、网络出口、日志和托管服务都可能产生费用。</li>
+<li><strong>供应商锁定</strong>：专有 API、托管服务和数据迁移成本会限制迁移自由。</li>
+<li><strong>共享责任</strong>：云厂商负责“云的安全”，客户负责“云中的安全”。</li>
+<li><strong>网络与延迟</strong>：跨区域调用、跨云访问和出口流量会增加复杂度。</li>
+<li><strong>合规与数据主权</strong>：数据所在地、跨境传输、审计和保留策略必须提前设计。</li>
+<li><strong>组织能力要求更高</strong>：平台、SRE、安全、财务和技术团队需要协同。</li>
+</ul>
+<p>云平台的高可用来自冗余、故障隔离、健康检查和自动化恢复，不意味着服务“永不宕机”。任何系统都需要定义 RTO、RPO、SLO 和降级策略。</p>
+<hr>
+<h2 id="第二章云计算技术架构演进">第二章：云计算技术架构演进</h2><p><img src="/blogs/cloud-native-evolution/images/05.png" alt="云计算技术架构演进总览"></p>
+<h3 id="21-单体架构仍然可以是正确选择">2.1 单体架构：仍然可以是正确选择</h3><p><img src="/blogs/cloud-native-evolution/images/06.png" alt="单体架构示意"></p>
+<p>单体架构把应用功能放在一个可部署单元中，通常共享一个数据库。</p>
+<p><strong>优点</strong></p>
+<ul>
+<li>开发、调试和部署链路简单。</li>
+<li>事务和数据一致性容易处理。</li>
+<li>小团队可以快速迭代。</li>
+<li>早期基础设施成本低。</li>
+</ul>
+<p><strong>缺点</strong></p>
+<ul>
+<li>代码规模变大后，模块边界容易模糊。</li>
+<li>任何一个高风险变更都可能影响整个应用。</li>
+<li>扩缩容通常只能按整体进行。</li>
+<li>技术栈和发布节奏被绑定。</li>
+</ul>
+<p>“单体”不等于“落后”。对于业务边界清晰、团队规模较小、流量稳定的系统，<strong>模块化单体</strong>往往比过早拆分微服务更可靠。</p>
+<h3 id="22-集群与高可用">2.2 集群与高可用</h3><p><img src="/blogs/cloud-native-evolution/images/07.png" alt="集群与高可用架构示意"></p>
+<p>集群是把多个相同或相似的服务实例组织起来，对外提供统一能力。它解决的是容量、可用性和故障转移问题。</p>
+<p>常见实现包括：</p>
+<ul>
+<li><strong>负载均衡</strong>：把请求分配到多个实例，如 Nginx、HAProxy、云负载均衡器。</li>
+<li><strong>虚拟 IP 与主备切换</strong>：如 Keepalived 配合 VIP，实现主节点故障时切换到备节点。</li>
+<li><strong>健康检查</strong>：确认实例是否可接收流量。</li>
+<li><strong>服务发现</strong>：让调用方找到当前可用实例。</li>
+<li><strong>Kubernetes Service 与 Ingress/Gateway</strong>：在容器环境中提供服务暴露和流量入口。</li>
+</ul>
+<p>主备架构通常只有主节点承载流量，备节点等待接管；主主或主动-主动架构则由多个节点共同分担流量。两者的故障切换时间、数据一致性和成本不同，不能简单说成“所有流量由一台服务器分担”。</p>
+<p>集群能提高可用性，但不会自动解决数据库一致性、分布式事务、缓存失效和跨区域容灾问题。</p>
+<h3 id="23-分布式架构">2.3 分布式架构</h3><p><img src="/blogs/cloud-native-evolution/images/08.png" alt="分布式架构示意"></p>
+<p>分布式系统把计算、存储或业务能力分布到多个节点，通过网络协作完成整体功能。</p>
+<p>它带来的核心问题包括：</p>
+<ul>
+<li><strong>分区</strong>：网络可能断开，节点可能无法互相访问。</li>
+<li><strong>复制</strong>：数据需要在多个节点保存副本，如何处理延迟和冲突。</li>
+<li><strong>一致性</strong>：强一致、最终一致和因果一致适用于不同业务。</li>
+<li><strong>幂等性</strong>：请求超时后重试，操作不能重复扣款或重复下单。</li>
+<li><strong>背压与限流</strong>：下游变慢时，不能让调用方无限堆积。</li>
+<li><strong>可观测性</strong>：跨服务调用需要统一 trace、metrics 和日志关联。</li>
+</ul>
+<p>CAP 定理说明，在网络分区发生时，系统需要在一致性和可用性之间做取舍。实际工程中还要考虑延迟、分区恢复后的数据合并、运维复杂度和成本。</p>
+<p>分布式架构最常见的失败模式是“<strong>分布式单体</strong>”：应用虽然拆成了多个服务，但服务之间仍然强耦合、共享数据库、必须一起发布，最终同时承担了单体和分布式的缺点。</p>
+<h3 id="24-分布式与集群的区别">2.4 分布式与集群的区别</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>集群</th>
+<th>分布式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>基本单位</td>
+<td>多个相同或相似实例</td>
+<td>多个不同职责的节点或服务</td>
+</tr>
+<tr>
+<td>主要目的</td>
+<td>扩容、负载均衡、故障转移</td>
+<td>拆分能力、并行处理、跨节点协作</td>
+</tr>
+<tr>
+<td>典型例子</td>
+<td>三个 Web 实例组成集群</td>
+<td>订单、库存、支付服务分别部署</td>
+</tr>
+<tr>
+<td>失败影响</td>
+<td>单实例故障通常可由其他实例接管</td>
+<td>一个服务故障可能影响跨服务链路</td>
+</tr>
+<tr>
+<td>关键难点</td>
+<td>会话、健康检查、流量切换</td>
+<td>一致性、网络分区、链路追踪、数据边界</td>
+</tr>
+</tbody></table>
+<p>两者可以组合：一个微服务可以以集群方式部署，多个微服务又共同组成分布式系统。</p>
+<p><img src="/blogs/cloud-native-evolution/images/09.png" alt="分布式与集群对比示意"></p>
+<h3 id="25-微服务架构">2.5 微服务架构</h3><p><img src="/blogs/cloud-native-evolution/images/10.png" alt="微服务架构示意"></p>
+<p>微服务通常按业务能力或限界上下文拆分，每个服务拥有独立部署、独立扩缩容和相对清晰的数据边界。</p>
+<p><strong>适用条件</strong></p>
+<ul>
+<li>业务域可以清晰划分。</li>
+<li>团队具备独立交付和运维能力。</li>
+<li>有自动化测试、CI/CD、可观测性和故障治理基础。</li>
+<li>不同模块的伸缩需求或发布节奏差异明显。</li>
+</ul>
+<p><strong>常见收益</strong></p>
+<ul>
+<li>服务可以独立发布和扩缩容。</li>
+<li>团队可以围绕业务域并行工作。</li>
+<li>局部故障可以被隔离。</li>
+<li>技术栈可以按服务选择，但也会增加治理成本。</li>
+</ul>
+<p><strong>常见代价</strong></p>
+<ul>
+<li>分布式事务和数据一致性更复杂。</li>
+<li>调用链、日志、指标和告警需要统一。</li>
+<li>接口版本、契约测试和服务发现成为基础设施。</li>
+<li>网络延迟、重试、超时和熔断必须显式设计。</li>
+<li>运维和平台团队的成本显著上升。</li>
+</ul>
+<p>微服务不是“把一个项目拆成很多小项目”，而是围绕业务边界建立可独立演进的服务。没有平台和治理能力时，优先考虑模块化单体。</p>
+<h3 id="26-服务网格">2.6 服务网格</h3><p>服务网格把服务间通信的一部分能力从业务代码下沉到基础设施层，通常分为：</p>
+<ul>
+<li><strong>数据平面</strong>：代理或网络数据路径，负责转发、TLS、重试、限流和指标采集。</li>
+<li><strong>控制平面</strong>：下发路由、策略、证书和配置。</li>
+</ul>
+<p>常见能力包括 mTLS、流量拆分、灰度发布、超时重试、熔断、访问策略和调用链观测。</p>
+<p><img src="/blogs/cloud-native-evolution/images/11.png" alt="服务网格数据平面与控制平面"></p>
+<p>服务网格适合服务数量较多、通信治理需求明确、团队愿意承担额外运维成本的场景。对于小型系统，先把网关、服务发现、重试和可观测性做好，往往比直接引入网格更有效。</p>
+<p>当前实现形态包括 sidecar 代理、节点级代理和基于 eBPF 的数据路径。选择时应关注资源开销、调试体验、升级策略和与现有网络的兼容性。</p>
+<p><img src="/blogs/cloud-native-evolution/images/12.png" alt="服务网格实现形态与流量治理"></p>
+<h3 id="27-现代云原生参考架构">2.7 现代云原生参考架构</h3><p>把“上云”理解为“把虚拟机换成 Kubernetes”是不够的。一个可运营的云原生平台通常包含以下层次：</p>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>目标</th>
+<th>典型能力</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>基础设施</td>
+<td>提供计算、网络、存储</td>
+<td>云主机、VPC、对象存储、负载均衡、托管 Kubernetes</td>
+</tr>
+<tr>
+<td>运行平台</td>
+<td>承载和调度工作负载</td>
+<td>容器运行时、Kubernetes、自动扩缩容、批处理</td>
+</tr>
+<tr>
+<td>交付链路</td>
+<td>让变更可重复、可回滚</td>
+<td>CI、镜像构建、GitOps、渐进式发布</td>
+</tr>
+<tr>
+<td>数据服务</td>
+<td>提供持久化与异步能力</td>
+<td>数据库、缓存、消息队列、对象存储</td>
+</tr>
+<tr>
+<td>安全与治理</td>
+<td>控制身份、权限和供应链风险</td>
+<td>RBAC、策略引擎、镜像扫描、签名、密钥管理</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td>让系统状态可解释</td>
+<td>Metrics、Logs、Traces、Profiling、SLO</td>
+</tr>
+<tr>
+<td>开发者平台</td>
+<td>降低使用平台的门槛</td>
+<td>自助环境、模板、Golden Path、服务目录</td>
+</tr>
+<tr>
+<td>专项能力</td>
+<td>支撑特定工作负载</td>
+<td>Serverless、边缘、AI/ML、WebAssembly</td>
+</tr>
+</tbody></table>
+<p>“Kubernetes + Service Mesh”只是其中一种组合，不是所有系统的默认答案。对于事件驱动、短时任务或流量波动明显的业务，Serverless 或托管 PaaS 可能更合适；对于强监管、低延迟或本地数据处理的业务，私有云、边缘节点或虚拟机仍然可能是更稳妥的选择。</p>
+<hr>
+<h2 id="第三章云上的挑战与-kubernetes-的边界">第三章：云上的挑战与 Kubernetes 的边界</h2><h3 id="31-云上的主要挑战">3.1 云上的主要挑战</h3><p>上云之后，问题并没有消失，只是从“采购和布线”转移到了“平台和治理”。</p>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>典型问题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>资源编排</td>
+<td>如何按业务和环境分配计算、网络和存储</td>
+</tr>
+<tr>
+<td>存储与持久化</td>
+<td>数据备份、快照、迁移、性能和容量规划</td>
+</tr>
+<tr>
+<td>网络与负载均衡</td>
+<td>入口、服务发现、跨区域访问、出口流量</td>
+</tr>
+<tr>
+<td>缓存与消息</td>
+<td>缓存一致性、消息重复、积压和顺序</td>
+</tr>
+<tr>
+<td>运维与发布</td>
+<td>环境一致性、回滚、变更审计和故障演练</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td>指标、日志、链路、告警噪音和根因定位</td>
+</tr>
+<tr>
+<td>安全</td>
+<td>身份、权限、密钥、镜像漏洞、运行时攻击</td>
+</tr>
+<tr>
+<td>供应链</td>
+<td>依赖来源、SBOM、签名、构建环境和制品可信</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>资源闲置、网络出口、日志存储和托管服务费用</td>
+</tr>
+<tr>
+<td>合规</td>
+<td>数据所在地、访问审计、保留期限和跨境传输</td>
+</tr>
+<tr>
+<td>组织能力</td>
+<td>平台团队、SRE、开发自助和职责边界</td>
+</tr>
+</tbody></table>
+<h3 id="32-kubernetes-能解决什么问题">3.2 Kubernetes 能解决什么问题</h3><p><img src="/blogs/cloud-native-evolution/images/13.png" alt="Kubernetes 解决的核心编排问题"></p>
+<p>Kubernetes 的核心价值是“<strong>声明期望状态，并持续把实际状态调整到期望状态</strong>”。</p>
+<p>它主要提供：</p>
+<ul>
+<li>容器调度和资源分配。</li>
+<li>副本管理、自动重启和故障转移。</li>
+<li>Service、Ingress/Gateway 等服务发现和入口能力。</li>
+<li>Deployment、StatefulSet、Job、CronJob 等工作负载模型。</li>
+<li>滚动更新、回滚和配置管理。</li>
+<li>HPA、VPA、Cluster Autoscaler 等扩缩容基础。</li>
+<li>通过 CRD、Operator 和控制器扩展平台能力。</li>
+</ul>
+<h3 id="33-kubernetes-不解决什么问题">3.3 Kubernetes 不解决什么问题</h3><p><img src="/blogs/cloud-native-evolution/images/14.png" alt="Kubernetes 的能力边界"></p>
+<p>Kubernetes 是平台底座，不是完整 PaaS：</p>
+<ul>
+<li>它不替你设计微服务边界。</li>
+<li>它不提供完整 CI/CD 流程。</li>
+<li>它不保证数据库高可用和备份。</li>
+<li>它不自动提供日志、指标和链路追踪后端。</li>
+<li>它不默认保证镜像安全、网络隔离和最小权限。</li>
+<li>它不自动优化成本。</li>
+<li>它不解决多集群治理和开发者体验。</li>
+</ul>
+<p>把 Kubernetes 直接暴露给所有开发团队，往往会把平台复杂度转嫁给业务团队。成熟做法是建设内部开发者平台，把常用能力封装成自助式 Golden Path。</p>
+<h3 id="34-选择运行形态的简单判断">3.4 选择运行形态的简单判断</h3><table>
+<thead>
+<tr>
+<th>形态</th>
+<th>适合场景</th>
+<th>不适合场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>虚拟机</td>
+<td>传统应用、特殊内核依赖、迁移成本高</td>
+<td>需要秒级弹性和大量微服务</td>
+</tr>
+<tr>
+<td>托管 Kubernetes</td>
+<td>容器化应用、需要编排和生态扩展</td>
+<td>团队没有平台运维能力，工作负载很简单</td>
+</tr>
+<tr>
+<td>Serverless/FaaS</td>
+<td>事件驱动、短时任务、流量波动大</td>
+<td>长连接、强状态、特殊运行时依赖</td>
+</tr>
+<tr>
+<td>托管 PaaS</td>
+<td>标准 Web 应用、希望减少基础设施工作</td>
+<td>需要深度定制网络和运行时</td>
+</tr>
+<tr>
+<td>边缘节点</td>
+<td>低延迟、本地数据处理、离线场景</td>
+<td>需要集中式强一致数据和高频统一运维</td>
+</tr>
+</tbody></table>
+<p>选型的第一原则不是“哪个技术更先进”，而是“哪个方案能用可接受的组织成本稳定交付业务”。</p>
+<hr>
+<h2 id="第四章云原生生态系统">第四章：云原生生态系统</h2><p><img src="/blogs/cloud-native-evolution/images/15.png" alt="CNCF 云原生生态系统概览"></p>
+<h3 id="41-cncf-landscape-应该怎么看">4.1 CNCF Landscape 应该怎么看</h3><p>CNCF Landscape 是理解云原生生态的地图，不是采购清单。它把项目按基础设施、运行时、编排、应用定义、可观测性、安全、平台等类别组织起来。</p>
+<p>阅读时要注意：</p>
+<ul>
+<li><strong>项目成熟度不同</strong>：Sandbox、Incubating、Graduated 和 Archived 的含义不同。</li>
+<li><strong>项目状态会变化</strong>：毕业不等于适合所有团队，归档也不代表曾经的实践没有价值。</li>
+<li><strong>Logo 数量不等于方案质量</strong>：同一类别往往有多个重叠项目。</li>
+<li><strong>生态不等于架构</strong>：把工具拼在一起，不会自动产生清晰的业务边界。</li>
+</ul>
+<h3 id="42-技术选型原则">4.2 技术选型原则</h3><p>可以用以下问题进行评估：</p>
+<ol>
+<li>它解决的是真实问题，还是别人推荐的工具？</li>
+<li>项目是否有稳定的维护者、发布节奏和安全响应机制？</li>
+<li>是否支持目标云、操作系统、Kubernetes 版本和身份体系？</li>
+<li>升级、迁移和卸载路径是否清楚？</li>
+<li>团队能否承担它的日常运维和故障排查？</li>
+<li>是否会形成难以逆转的供应商锁定？</li>
+<li>许可证、供应链和合规要求是否满足？</li>
+<li>总拥有成本是否可接受，而不只是软件本身免费？</li>
+</ol>
+<h3 id="43-当前常见的云原生技术类别">4.3 当前常见的云原生技术类别</h3><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>主要作用</th>
+<th>常见代表</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>容器运行时</td>
+<td>运行 OCI 容器</td>
+<td>containerd、CRI-O；Docker 适合开发体验</td>
+</tr>
+<tr>
+<td>容器编排</td>
+<td>调度、扩缩容和服务发现</td>
+<td>Kubernetes、托管 Kubernetes</td>
+</tr>
+<tr>
+<td>应用打包</td>
+<td>模板化、环境差异管理</td>
+<td>Helm、Kustomize、OCI Artifact</td>
+</tr>
+<tr>
+<td>持续集成</td>
+<td>构建、测试、镜像生成</td>
+<td>GitHub Actions、GitLab CI/CD、Tekton、Jenkins</td>
+</tr>
+<tr>
+<td>GitOps/持续交付</td>
+<td>用 Git 声明期望状态并自动同步</td>
+<td>Argo CD、Flux</td>
+</tr>
+<tr>
+<td>渐进式发布</td>
+<td>灰度、金丝雀、自动回滚</td>
+<td>Argo Rollouts、Flagger</td>
+</tr>
+<tr>
+<td>入口与网关</td>
+<td>南北向流量、路由、认证</td>
+<td>Envoy Gateway、NGINX、Traefik、Istio Gateway</td>
+</tr>
+<tr>
+<td>服务网格</td>
+<td>服务间流量、mTLS、策略和观测</td>
+<td>Istio、Linkerd、Cilium（eBPF 数据路径）</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td>指标、日志、链路和性能分析</td>
+<td>Prometheus、Grafana、OpenTelemetry、Loki、Tempo、Jaeger</td>
+</tr>
+<tr>
+<td>日志采集</td>
+<td>统一收集和转发日志</td>
+<td>Fluent Bit、Vector、OpenSearch/Elasticsearch</td>
+</tr>
+<tr>
+<td>安全与策略</td>
+<td>扫描、签名、准入和运行时检测</td>
+<td>Trivy、Grype、Sigstore/cosign、Kyverno、Gatekeeper、Falco</td>
+</tr>
+<tr>
+<td>密钥管理</td>
+<td>管理凭据和敏感配置</td>
+<td>Vault、External Secrets、云 KMS</td>
+</tr>
+<tr>
+<td>镜像仓库</td>
+<td>存储、分发和治理 OCI 制品</td>
+<td>Harbor、云厂商镜像仓库</td>
+</tr>
+<tr>
+<td>Serverless/事件</td>
+<td>事件驱动、按需伸缩</td>
+<td>Knative、KEDA、云 FaaS</td>
+</tr>
+<tr>
+<td>平台工程</td>
+<td>自助平台和服务目录</td>
+<td>Backstage、Port、Crossplane</td>
+</tr>
+<tr>
+<td>AI/ML</td>
+<td>训练、推理和队列管理</td>
+<td>Kubeflow、KServe、Ray、Kueue</td>
+</tr>
+<tr>
+<td>边缘与 Wasm</td>
+<td>低延迟、轻量运行时</td>
+<td>K3s、KubeEdge、SpinKube、WasmEdge</td>
+</tr>
+</tbody></table>
+<p>OpenTracing 已不再是推荐的新项目标准。当前跨语言遥测应优先使用 <strong>OpenTelemetry</strong>；Jaeger、Tempo 等可以作为追踪后端。</p>
+<h3 id="44-以-harbor-为例现代-oci-制品仓库的组件划分">4.4 以 Harbor 为例：现代 OCI 制品仓库的组件划分</h3><p>Harbor 是 CNCF 托管的开源 OCI 制品仓库，除了容器镜像，也可以承载 Helm Chart、模型和其他 OCI Artifact。</p>
+<p>Harbor 2.x 的常见部署组件可以这样理解：</p>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>职责</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>proxy</code></td>
+<td>Nginx 等反向代理，统一承接浏览器、API 和 Registry 请求</td>
+</tr>
+<tr>
+<td><code>core</code></td>
+<td>Harbor 控制面：认证、RBAC、项目、仓库、Webhook、扫描和复制策略</td>
+</tr>
+<tr>
+<td><code>portal</code></td>
+<td>Web 管理界面，通常是静态前端资源</td>
+</tr>
+<tr>
+<td><code>registry</code></td>
+<td>基于 Docker Distribution 的镜像数据面，保存 blob 和 manifest</td>
+</tr>
+<tr>
+<td><code>registryctl</code></td>
+<td>Registry 的辅助控制组件，处理部分管理与维护操作</td>
+</tr>
+<tr>
+<td><code>jobservice</code></td>
+<td>异步任务执行器：复制、扫描、垃圾回收、保留策略等</td>
+</tr>
+<tr>
+<td><code>database</code></td>
+<td>PostgreSQL 等数据库，保存用户、项目、权限、任务和元数据</td>
+</tr>
+<tr>
+<td><code>redis/valkey</code></td>
+<td>缓存、会话和任务队列等状态协调</td>
+</tr>
+<tr>
+<td><code>trivy</code></td>
+<td>镜像漏洞扫描</td>
+</tr>
+<tr>
+<td><code>exporter</code></td>
+<td>Prometheus 指标导出</td>
+</tr>
+<tr>
+<td><code>log</code></td>
+<td>日志收集与轮转</td>
+</tr>
+</tbody></table>
+<p>如果对照早期 Harbor 架构图，需要特别注意两点：</p>
+<ul>
+<li>早期图中的独立 <code>adminserver</code> 已经在 Harbor 2.x 中并入 <code>core</code>。</li>
+<li>早期图中的 <code>ui</code> 在 2.x 中拆分为 <code>core</code> 后端和 <code>portal</code> 前端。</li>
+</ul>
+<p>一条典型的镜像推送链路是：</p>
+<ol>
+<li>客户端通过 <code>proxy</code> 请求 Token。</li>
+<li><code>core</code> 完成身份认证和权限判断，签发短期 JWT。</li>
+<li>客户端携带 Token 访问 <code>registry</code>。</li>
+<li><code>registry</code> 校验 Token，写入镜像层和 manifest。</li>
+<li><code>registry</code> 通过 Webhook 通知 <code>core</code> 更新制品记录。</li>
+<li>扫描、复制、保留策略等任务进入 <code>jobservice</code> 异步执行。</li>
+<li>各组件日志进入 <code>log</code>，指标由 <code>exporter</code> 暴露。</li>
+</ol>
+<p>这说明 Harbor 的关键设计是<strong>控制面与数据面分离</strong>：镜像数据主要走 <code>proxy</code> 和 <code>registry</code>，权限、元数据和异步任务由 <code>core</code>、<code>jobservice</code> 处理。</p>
+<h3 id="45-云原生落地常见反模式">4.5 云原生落地常见反模式</h3><ul>
+<li>为了“先进”而先拆微服务，最后得到分布式单体。</li>
+<li>在没有服务治理需求时引入服务网格。</li>
+<li>把 Kubernetes 当完整 PaaS，要求业务团队自行搭建全部基础设施。</li>
+<li>只收集日志，不做指标、追踪和 SLO。</li>
+<li>把镜像扫描当成安全全部，忽略身份、权限、密钥和运行时。</li>
+<li>只看云账单总额，不分析资源利用率、出口流量和日志成本。</li>
+<li>平台建设没有用户研究，最终变成内部工具堆叠。</li>
+</ul>
+<hr>
+<h2 id="第五章核心术语与工程实践">第五章：核心术语与工程实践</h2><h3 id="51-12-factor-app原则仍然有效工具已经变化">5.1 12-Factor App：原则仍然有效，工具已经变化</h3><p>12-Factor App 总结的是便于在云环境中构建、部署和扩展应用的一组原则。它仍然有价值，但不应被理解为唯一标准，也不能替代安全、可观测性和数据治理。</p>
+<table>
+<thead>
+<tr>
+<th>要素</th>
+<th>现代解释</th>
+<th>常见实现</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Codebase</td>
+<td>一个可部署应用对应一份代码库；monorepo 也可以，但要保持清晰边界</td>
+<td>Git、Monorepo、独立构建流水线</td>
+</tr>
+<tr>
+<td>2. Dependencies</td>
+<td>显式声明并隔离依赖</td>
+<td>lockfile、容器镜像、SBOM、私有包仓库</td>
+</tr>
+<tr>
+<td>3. Config</td>
+<td>配置与代码分离，敏感信息不进入仓库</td>
+<td>环境变量、ConfigMap、Secret、Vault、KMS</td>
+</tr>
+<tr>
+<td>4. Backing services</td>
+<td>数据库、缓存、队列、对象存储都视为可替换的附加资源</td>
+<td>托管数据库、连接字符串、服务发现</td>
+</tr>
+<tr>
+<td>5. Build, release, run</td>
+<td>严格区分构建、发布和运行</td>
+<td>CI 构建镜像、CD 发布、不可变制品、回滚</td>
+</tr>
+<tr>
+<td>6. Processes</td>
+<td>进程尽量无状态，状态外置</td>
+<td>外部会话、对象存储、共享数据库</td>
+</tr>
+<tr>
+<td>7. Port binding</td>
+<td>应用通过端口暴露服务</td>
+<td>容器端口、Service、Ingress/Gateway</td>
+</tr>
+<tr>
+<td>8. Concurrency</td>
+<td>通过多进程/多副本水平扩展</td>
+<td>HPA、队列消费者、Worker 池</td>
+</tr>
+<tr>
+<td>9. Disposability</td>
+<td>快速启动、优雅终止、任务可重试</td>
+<td>SIGTERM 处理、preStop、幂等任务</td>
+</tr>
+<tr>
+<td>10. Dev/prod parity</td>
+<td>开发、测试和生产环境尽量一致</td>
+<td>容器化、版本锁定、基础设施即代码</td>
+</tr>
+<tr>
+<td>11. Logs</td>
+<td>日志作为事件流输出，不自行管理日志文件</td>
+<td>stdout/stderr、Fluent Bit、Loki、ELK/OpenSearch</td>
+</tr>
+<tr>
+<td>12. Admin processes</td>
+<td>管理任务使用同一制品和配置</td>
+<td>Kubernetes Job、迁移任务、Argo Workflows</td>
+</tr>
+</tbody></table>
+<p>在 12-Factor 之外，现代平台还需要补充：</p>
+<ul>
+<li><strong>安全默认值</strong>：最小权限、密钥轮换、供应链验证。</li>
+<li><strong>可观测性</strong>：指标、日志、链路、Profiling 和 SLO。</li>
+<li><strong>成本意识</strong>：资源请求、自动缩容、存储生命周期。</li>
+<li><strong>数据生命周期</strong>：备份、恢复、归档、删除和合规。</li>
+<li><strong>AI/ML 工作负载</strong>：GPU 调度、模型版本、推理服务和数据血缘。</li>
+</ul>
+<h3 id="52-发布策略">5.2 发布策略</h3><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>工作方式</th>
+<th>优点</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>重建发布</td>
+<td>停止旧版本，启动新版本</td>
+<td>简单</td>
+<td>有明显停机</td>
+</tr>
+<tr>
+<td>滚动发布</td>
+<td>逐步替换实例</td>
+<td>无集中停机，资源开销较小</td>
+<td>新旧版本可能短暂共存</td>
+</tr>
+<tr>
+<td>蓝绿发布</td>
+<td>同时保留两套环境，切换流量</td>
+<td>回滚快，验证充分</td>
+<td>资源成本高</td>
+</tr>
+<tr>
+<td>金丝雀发布</td>
+<td>先向小比例用户放量</td>
+<td>风险可控，可观察真实指标</td>
+<td>需要流量治理和监控</td>
+</tr>
+<tr>
+<td>影子流量</td>
+<td>复制真实流量到新版本，不返回结果</td>
+<td>低风险验证</td>
+<td>实现复杂，成本较高</td>
+</tr>
+<tr>
+<td>Feature Flag</td>
+<td>通过开关控制功能可见性</td>
+<td>发布与启用解耦</td>
+<td>开关治理和清理成本</td>
+</tr>
+</tbody></table>
+<p>发布策略应和回滚策略一起设计。没有可观测性和自动化验证的“蓝绿”或“金丝雀”，只是把风险换了一个名字。</p>
+<h3 id="53-buildpacks">5.3 Buildpacks</h3><p>Buildpacks 把“从源代码到可运行镜像”的过程标准化，通常负责检测语言、安装依赖、构建产物和生成 OCI 镜像。</p>
+<p>现代 Buildpacks 已经不只是 Cloud Foundry 专属能力，CNCF Buildpacks 生态中常见实现包括 Paketo Buildpacks 和 <code>pack</code> CLI。</p>
+<p>适用场景：</p>
+<ul>
+<li>希望统一多语言应用的构建方式。</li>
+<li>希望减少手写 Dockerfile 的重复工作。</li>
+<li>希望构建结果可复现、可扫描、可打补丁。</li>
+<li>平台团队希望为业务团队提供 Golden Path。</li>
+</ul>
+<p>Buildpacks 不能替代镜像安全扫描和供应链签名，构建完成后仍应执行 SBOM 生成、漏洞扫描和制品签名。</p>
+<h3 id="54-云应用平台与内部开发者平台">5.4 云应用平台与内部开发者平台</h3><p>早期 PaaS 的目标是让开发者只关注应用代码。现代平台工程把这一目标扩展为“内部开发者平台（IDP）”：</p>
+<ul>
+<li>自助创建环境和服务。</li>
+<li>提供标准化的构建、部署和回滚模板。</li>
+<li>集成权限、密钥、日志、监控和成本信息。</li>
+<li>提供服务目录和 Golden Path。</li>
+<li>通过 API 和 GitOps 管理平台资源。</li>
+</ul>
+<p>平台不是把工具堆到一个页面上。好的平台应该减少认知负担、缩短交付路径，并让默认做法就是安全、可观测和可回滚的做法。</p>
+<h3 id="55-云原生的准确定义">5.5 云原生的准确定义</h3><p>CNCF 对云原生的定义可以概括为：</p>
+<blockquote>
+<p>云原生技术使组织能够在公有云、私有云和混合云等动态环境中构建和运行可扩展应用。容器、服务网格、微服务、不可变基础设施和声明式 API 是这种方式的典型代表。结合可靠的自动化，这些技术帮助工程师以较少的人工投入，频繁且可预测地完成高影响变更。</p>
+</blockquote>
+<p>需要强调：</p>
+<ul>
+<li>云原生不是“必须使用 Kubernetes”。</li>
+<li>云原生不是“必须拆成微服务”。</li>
+<li>云原生不是“把所有东西都放到公有云”。</li>
+<li>云原生更接近一组原则：声明式、自动化、松耦合、可观测、可恢复、安全默认。</li>
+</ul>
+<h3 id="56-术语速查">5.6 术语速查</h3><table>
+<thead>
+<tr>
+<th>术语</th>
+<th>简明解释</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cloud Provider Interface（CPI）</td>
+<td>平台与 IaaS 之间的适配层。Cloud Foundry/BOSH 中有 CPI 概念；Kubernetes 中常对应 Cloud Controller Manager 或外部云控制器。</td>
+</tr>
+<tr>
+<td>Container（容器）</td>
+<td>基于操作系统级隔离的运行单元，通常遵循 OCI 镜像和运行时标准。</td>
+</tr>
+<tr>
+<td>DevOps</td>
+<td>通过文化、流程和自动化缩短开发到运行反馈环路，不等于某个工具。</td>
+</tr>
+<tr>
+<td>Digital Transformation（数字化转型）</td>
+<td>用软件、数据和流程重构业务能力，不只是把系统搬到云上。</td>
+</tr>
+<tr>
+<td>Distributed System（分布式系统）</td>
+<td>多个通过网络协作的节点组成的系统，需要处理分区、延迟、一致性和故障。</td>
+</tr>
+<tr>
+<td>IaaS</td>
+<td>基础设施即服务，提供计算、存储和网络等基础资源。</td>
+</tr>
+<tr>
+<td>PaaS</td>
+<td>平台即服务，提供应用运行和部署平台。</td>
+</tr>
+<tr>
+<td>SaaS</td>
+<td>软件即服务，用户直接使用托管软件。</td>
+</tr>
+<tr>
+<td>CaaS</td>
+<td>容器即服务，通常指托管容器集群或容器运行平台。</td>
+</tr>
+<tr>
+<td>FaaS</td>
+<td>函数即服务，按事件执行函数并按使用量计费。</td>
+</tr>
+<tr>
+<td>Microservices（微服务）</td>
+<td>按业务边界拆分、可独立部署和演进的服务架构。</td>
+</tr>
+<tr>
+<td>Private Cloud（私有云）</td>
+<td>为单一组织提供、可由组织或第三方管理的云环境。</td>
+</tr>
+<tr>
+<td>Public Cloud（公有云）</td>
+<td>由云服务商向多个客户提供的共享云环境。</td>
+</tr>
+<tr>
+<td>Hybrid Cloud（混合云）</td>
+<td>公有云与私有环境组合，并具备一定协同能力。</td>
+</tr>
+<tr>
+<td>Multi-Cloud（多云）</td>
+<td>同时使用多个云供应商。</td>
+</tr>
+<tr>
+<td>Open Source（开源）</td>
+<td>源代码可获取、可修改并遵循相应许可证的软件模式；仍需关注治理和供应链安全。</td>
+</tr>
+<tr>
+<td>Serverless（无服务器）</td>
+<td>用户不直接管理服务器实例，由平台负责伸缩和运行，常见形态是 FaaS 和托管后端服务。</td>
+</tr>
+<tr>
+<td>Staticfile</td>
+<td>Cloud Foundry 等平台中的静态文件构建包或运行方式；现代静态站点也常用 CDN、对象存储和 SSG/SSR。</td>
+</tr>
+<tr>
+<td>Stemcell</td>
+<td>Cloud Foundry/BOSH 体系中的基础操作系统镜像，属于特定平台术语。</td>
+</tr>
+<tr>
+<td>Virtual Machine（虚拟机）</td>
+<td>通过虚拟化技术模拟出的完整计算实例。</td>
+</tr>
+<tr>
+<td>Virtualization（虚拟化）</td>
+<td>将计算、存储或网络资源抽象并切分为多个逻辑资源的技术。</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="第六章云原生的定义边界与成熟度">第六章：云原生的定义、边界与成熟度</h2><h3 id="61-云原生的五个典型特征">6.1 云原生的五个典型特征</h3><ol>
+<li><strong>声明式</strong>：描述期望状态，由控制器持续收敛。</li>
+<li><strong>不可变基础设施</strong>：变更通过替换制品完成，而不是登录机器手工修改。</li>
+<li><strong>松耦合</strong>：服务通过稳定接口协作，减少共享状态和同步发布。</li>
+<li><strong>可观测</strong>：系统能够通过指标、日志、链路和事件解释自身状态。</li>
+<li><strong>自动化</strong>：构建、测试、发布、扩缩容和恢复尽可能由流水线完成。</li>
+</ol>
+<h3 id="62-成熟度不是用了多少工具">6.2 成熟度不是“用了多少工具”</h3><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>特征</th>
+<th>关注点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0. 传统部署</td>
+<td>手工发布、环境差异大</td>
+<td>环境一致性和回滚</td>
+</tr>
+<tr>
+<td>1. 容器化</td>
+<td>应用和依赖被打包</td>
+<td>镜像规范、构建和基础扫描</td>
+</tr>
+<tr>
+<td>2. 编排化</td>
+<td>使用 Kubernetes 或托管平台</td>
+<td>调度、服务发现、资源和健康检查</td>
+</tr>
+<tr>
+<td>3. 自动化交付</td>
+<td>CI/CD、GitOps、渐进式发布</td>
+<td>变更可重复、可审计、可回滚</td>
+</tr>
+<tr>
+<td>4. 可观测与安全</td>
+<td>SLO、追踪、策略、供应链安全</td>
+<td>故障定位、权限和风险控制</td>
+</tr>
+<tr>
+<td>5. 平台化与优化</td>
+<td>自助平台、Golden Path、FinOps</td>
+<td>开发者体验、规模化和成本效率</td>
+</tr>
+</tbody></table>
+<p>成熟度不是必须逐级“认证”，而是帮助团队识别当前短板。一个稳定运行的单体应用，可能比一个缺少观测和治理的微服务平台更成熟。</p>
+<h3 id="63-常见误区">6.3 常见误区</h3><ul>
+<li><strong>“用了 Kubernetes 就是云原生。”</strong> Kubernetes 只是运行底座。</li>
+<li><strong>“微服务一定比单体先进。”</strong> 没有边界和治理的微服务更危险。</li>
+<li><strong>“Serverless 就是没有运维。”</strong> 仍然要管理权限、观测、依赖、冷启动和数据。</li>
+<li><strong>“上云就自动高可用。”</strong> 高可用需要架构、容量、演练和故障处理。</li>
+<li><strong>“开源就等于安全。”</strong> 开源需要版本管理、漏洞响应和供应链验证。</li>
+<li><strong>“平台工程就是做一个门户。”</strong> 门户只是入口，核心是标准化能力和自助交付。</li>
+</ul>
+<hr>
+<h2 id="第七章学习与落地路线">第七章：学习与落地路线</h2><h3 id="71-一条可执行的学习路径">7.1 一条可执行的学习路径</h3><h4 id="阶段一基础认知12-周">阶段一：基础认知（1～2 周）</h4><ul>
+<li>理解 IaaS、PaaS、SaaS、CaaS、FaaS 的边界。</li>
+<li>掌握容器、镜像、Registry、OCI 的基本概念。</li>
+<li>理解单体、集群、分布式和微服务的区别。</li>
+<li>能解释高可用、弹性、可观测性和共享责任。</li>
+</ul>
+<h4 id="阶段二容器与编排24-周">阶段二：容器与编排（2～4 周）</h4><ul>
+<li>学会构建和运行容器镜像。</li>
+<li>掌握 Kubernetes 的 Pod、Deployment、Service、Ingress、ConfigMap、Secret、Job。</li>
+<li>理解资源请求、健康检查、滚动更新和回滚。</li>
+<li>能在本地或测试集群完成一次完整发布。</li>
+</ul>
+<h4 id="阶段三交付与运行36-周">阶段三：交付与运行（3～6 周）</h4><ul>
+<li>建立 CI 流水线，生成不可变镜像。</li>
+<li>使用 GitOps 管理部署状态。</li>
+<li>接入指标、日志、链路和告警。</li>
+<li>设计一次蓝绿或金丝雀发布与回滚演练。</li>
+</ul>
+<h4 id="阶段四平台与治理持续">阶段四：平台与治理（持续）</h4><ul>
+<li>设计服务目录、Golden Path 和自助环境。</li>
+<li>引入策略、镜像扫描、SBOM、签名和密钥管理。</li>
+<li>建立 SLO、容量规划、成本看板和故障演练。</li>
+<li>根据业务需要评估 Serverless、边缘计算、AI/ML 和 Wasm。</li>
+</ul>
+<h3 id="72-不同角色的重点">7.2 不同角色的重点</h3><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>重点能力</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>应用开发</td>
+<td>容器化、配置分离、健康检查、日志与指标、优雅终止</td>
+</tr>
+<tr>
+<td>DevOps/SRE</td>
+<td>CI/CD、GitOps、Kubernetes 运维、可观测性、容量和故障演练</td>
+</tr>
+<tr>
+<td>平台工程</td>
+<td>自助平台、抽象复杂度、Golden Path、策略和成本治理</td>
+</tr>
+<tr>
+<td>架构师</td>
+<td>业务边界、数据一致性、可用性目标、技术选型和演进路线</td>
+</tr>
+</tbody></table>
+<h3 id="73-落地检查清单">7.3 落地检查清单</h3><ul>
+<li>是否定义了可用性目标和故障恢复目标？</li>
+<li>是否有环境一致的构建和发布流程？</li>
+<li>是否能从制品追溯到源码、依赖和构建记录？</li>
+<li>是否有镜像扫描、签名和准入策略？</li>
+<li>是否能通过指标、日志和链路定位一次真实故障？</li>
+<li>是否有资源请求、限制、自动扩缩容和成本看板？</li>
+<li>是否有数据库备份、恢复和演练？</li>
+<li>是否能在不登录生产机器的情况下完成回滚？</li>
+<li>平台是否有明确的用户、模板和支持流程？</li>
+</ul>
+<h3 id="74-参考资料">7.4 参考资料</h3><ul>
+<li>CNCF Landscape：<a href="https://landscape.cncf.io/">https://landscape.cncf.io/</a></li>
+<li>CNCF 云原生定义：<a href="https://github.com/cncf/toc/blob/main/DEFINITION.md">https://github.com/cncf/toc/blob/main/DEFINITION.md</a></li>
+<li>Kubernetes 官方文档：<a href="https://kubernetes.io/docs/">https://kubernetes.io/docs/</a></li>
+<li>12-Factor App：<a href="https://12factor.net/">https://12factor.net/</a></li>
+<li>OpenTelemetry：<a href="https://opentelemetry.io/">https://opentelemetry.io/</a></li>
+<li>Cloud Native Buildpacks：<a href="https://buildpacks.io/">https://buildpacks.io/</a></li>
+<li>Harbor 官方文档：<a href="https://goharbor.io/docs/">https://goharbor.io/docs/</a></li>
+<li>Argo CD：<a href="https://argo-cd.readthedocs.io/">https://argo-cd.readthedocs.io/</a></li>
+<li>Flux：<a href="https://fluxcd.io/">https://fluxcd.io/</a></li>
+</ul>
+<hr>
+<h2 id="附录-a原文过时项与修订说明">附录 A：原文过时项与修订说明</h2><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>原文问题</th>
+<th>本次修订</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1.2 云计算定义</td>
+<td>把云计算说成“不是新技术，是一种新的互联网模式”</td>
+<td>改为基于 NIST 的服务模型定义，并说明其技术基础</td>
+</tr>
+<tr>
+<td>1.4 服务模型</td>
+<td>把阿里云、腾讯云、华为云统称为 PaaS 示例</td>
+<td>区分 IaaS/PaaS/CaaS/FaaS/SaaS，并给出更准确的代表</td>
+</tr>
+<tr>
+<td>1.5 云平台优点</td>
+<td>“保障服务主机永不宕机”“完全权限系统”</td>
+<td>改为高可用设计、共享责任和安全边界</td>
+</tr>
+<tr>
+<td>2.2.2 集群</td>
+<td>Keepalived 描述含混，像是所有流量由一台机器分担</td>
+<td>区分主备和主动-主动，说明 VIP、健康检查和切换</td>
+</tr>
+<tr>
+<td>2.2.4 分布式与集群</td>
+<td>定义过于简单，容易误解</td>
+<td>增加维度对比和组合关系</td>
+</tr>
+<tr>
+<td>3.3 新型架构</td>
+<td>将“Kubernetes + ServiceMesh”当成唯一答案</td>
+<td>改为按工作负载和团队能力选择平台形态</td>
+</tr>
+<tr>
+<td>4.3 常见技术</td>
+<td>OpenTracing 已过时，Kubersphere 拼写错误，JenkinsX 等表述不清</td>
+<td>更新为 OpenTelemetry、KubeSphere/Kubernetes 生态和现代交付工具</td>
+</tr>
+<tr>
+<td>5.2 12-Factor</td>
+<td>大量旧译文，存在“显示声明”“bunding”等错误</td>
+<td>重写为原则 + 现代实现方式，保留 12 个要素</td>
+</tr>
+<tr>
+<td>5.4 Buildpacks</td>
+<td>只放在 Cloud Foundry 语境中</td>
+<td>补充 CNCF Buildpacks、Paketo 和 <code>pack</code></td>
+</tr>
+<tr>
+<td>5.6 云原生</td>
+<td>把容器、微服务说成必须条件</td>
+<td>改为 CNCF 定义和原则，强调不是单一工具</td>
+</tr>
+<tr>
+<td>5.7 CPI</td>
+<td>原文只有“略”</td>
+<td>补充平台与 IaaS 适配层的解释</td>
+</tr>
+<tr>
+<td>5.15 Serverless</td>
+<td>称为“最新术语”，并夸大响应速度</td>
+<td>改为按需伸缩、事件驱动、冷启动和适用边界</td>
+</tr>
+<tr>
+<td>5.25 Stemcell</td>
+<td>未说明其平台限定性</td>
+<td>明确为 Cloud Foundry/BOSH 术语</td>
+</tr>
+<tr>
+<td>全文</td>
+<td>依赖大量 2022 年图片和外链</td>
+<td>改为文字说明，移除图片依赖</td>
+</tr>
+</tbody></table>
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"cloud-native-evolution","config":{"title":"云原生技术演进与核心概念","tags":["云原生","云计算","Kubernetes","微服务","CNCF"],"date":"2026-12-09T13:30:00.000Z","createdAt":"2026-12-09T13:30:00.000Z","updatedAt":"2026-12-09T13:30:00.000Z","contentUpdatedAt":"2026-12-09T13:30:00.000Z","firstPublishedAt":"2026-12-09T13:30:00.000Z","publishedAt":"2026-12-09T13:30:00.000Z","summary":"按“云计算基础 → 架构演进 → 平台挑战 → 技术生态 → 术语与实践 → 能力路线”的顺序，系统梳理 IaaS/PaaS/CaaS/FaaS、单体到微服务与服务网格、Kubernetes 边界、CNCF 与 Harbor 架构及 12-Factor 现代工程实践。","category":"云原生"},"html":"$17","toc":[{"id":"导读先建立四个判断","text":"导读：先建立四个判断","level":2},{"id":"第一章云计算的技术革命","text":"第一章：云计算的技术革命","level":2},{"id":"11-从主机到云平台","text":"1.1 从主机到云平台","level":3},{"id":"12-云计算到底是什么","text":"1.2 云计算到底是什么","level":3},{"id":"13-服务模型iaaspaassaascaasfaas","text":"1.3 服务模型：IaaS、PaaS、SaaS、CaaS、FaaS","level":3},{"id":"14-部署形态公有云私有云混合云与多云","text":"1.4 部署形态：公有云、私有云、混合云与多云","level":3},{"id":"15-云平台的收益与代价","text":"1.5 云平台的收益与代价","level":3},{"id":"第二章云计算技术架构演进","text":"第二章：云计算技术架构演进","level":2},{"id":"21-单体架构仍然可以是正确选择","text":"2.1 单体架构：仍然可以是正确选择","level":3},{"id":"22-集群与高可用","text":"2.2 集群与高可用","level":3},{"id":"23-分布式架构","text":"2.3 分布式架构","level":3},{"id":"24-分布式与集群的区别","text":"2.4 分布式与集群的区别","level":3},{"id":"25-微服务架构","text":"2.5 微服务架构","level":3},{"id":"26-服务网格","text":"2.6 服务网格","level":3},{"id":"27-现代云原生参考架构","text":"2.7 现代云原生参考架构","level":3},{"id":"第三章云上的挑战与-kubernetes-的边界","text":"第三章：云上的挑战与 Kubernetes 的边界","level":2},{"id":"31-云上的主要挑战","text":"3.1 云上的主要挑战","level":3},{"id":"32-kubernetes-能解决什么问题","text":"3.2 Kubernetes 能解决什么问题","level":3},{"id":"33-kubernetes-不解决什么问题","text":"3.3 Kubernetes 不解决什么问题","level":3},{"id":"34-选择运行形态的简单判断","text":"3.4 选择运行形态的简单判断","level":3},{"id":"第四章云原生生态系统","text":"第四章：云原生生态系统","level":2},{"id":"41-cncf-landscape-应该怎么看","text":"4.1 CNCF Landscape 应该怎么看","level":3},{"id":"42-技术选型原则","text":"4.2 技术选型原则","level":3},{"id":"43-当前常见的云原生技术类别","text":"4.3 当前常见的云原生技术类别","level":3},{"id":"44-以-harbor-为例现代-oci-制品仓库的组件划分","text":"4.4 以 Harbor 为例：现代 OCI 制品仓库的组件划分","level":3},{"id":"45-云原生落地常见反模式","text":"4.5 云原生落地常见反模式","level":3},{"id":"第五章核心术语与工程实践","text":"第五章：核心术语与工程实践","level":2},{"id":"51-12-factor-app原则仍然有效工具已经变化","text":"5.1 12-Factor App：原则仍然有效，工具已经变化","level":3},{"id":"52-发布策略","text":"5.2 发布策略","level":3},{"id":"53-buildpacks","text":"5.3 Buildpacks","level":3},{"id":"54-云应用平台与内部开发者平台","text":"5.4 云应用平台与内部开发者平台","level":3},{"id":"55-云原生的准确定义","text":"5.5 云原生的准确定义","level":3},{"id":"56-术语速查","text":"5.6 术语速查","level":3},{"id":"第六章云原生的定义边界与成熟度","text":"第六章：云原生的定义、边界与成熟度","level":2},{"id":"61-云原生的五个典型特征","text":"6.1 云原生的五个典型特征","level":3},{"id":"62-成熟度不是用了多少工具","text":"6.2 成熟度不是“用了多少工具”","level":3},{"id":"63-常见误区","text":"6.3 常见误区","level":3},{"id":"第七章学习与落地路线","text":"第七章：学习与落地路线","level":2},{"id":"71-一条可执行的学习路径","text":"7.1 一条可执行的学习路径","level":3},{"id":"阶段一基础认知12-周","text":"阶段一：基础认知（1～2 周）","level":4},{"id":"阶段二容器与编排24-周","text":"阶段二：容器与编排（2～4 周）","level":4},{"id":"阶段三交付与运行36-周","text":"阶段三：交付与运行（3～6 周）","level":4},{"id":"阶段四平台与治理持续","text":"阶段四：平台与治理（持续）","level":4},{"id":"72-不同角色的重点","text":"7.2 不同角色的重点","level":3},{"id":"73-落地检查清单","text":"7.3 落地检查清单","level":3},{"id":"74-参考资料","text":"7.4 参考资料","level":3},{"id":"附录-a原文过时项与修订说明","text":"附录 A：原文过时项与修订说明","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"cloud-native-evolution","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
+1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+25:true
+e:300
+27:null
+e:C
+24:0
+10:"$undefined"
+c:"$undefined"
+23:"$undefined"
+1d:"$undefined"

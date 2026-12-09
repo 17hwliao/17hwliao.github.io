@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2lfs0w6jn08zj.js"
-4:"/_next/static/chunks/1gps0k0-53bc_.js"
-5:"/_next/static/chunks/081zdhkm1uj21.js"
-6:"/_next/static/chunks/40y494ivgon95.js"
-7:"/_next/static/chunks/1ui6-nkw3snyj.js"
-8:"/_next/static/chunks/34tiajuqoxz4w.js"
-9:"/_next/static/chunks/2td3o7dyqa0q5.js"
+3:"/_next/static/chunks/3_ytedcpb_hyg.js"
+4:"/_next/static/chunks/2eiv53gjkxrze.js"
+5:"/_next/static/chunks/1r_dv-vd9omqi.js"
+6:"/_next/static/chunks/3-0sp67385qdg.js"
+7:"/_next/static/chunks/0zsol7rnl0tcy.js"
+8:"/_next/static/chunks/0j9wvkheklo7t.js"
+9:"/_next/static/chunks/1ujvu93m_3rkd.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0xjisv7hgkp1f.js"
-13:"/_next/static/chunks/34l9h5-3uyo18.js"
-14:"/_next/static/chunks/0otne8wqs0zi5.js"
+12:"/_next/static/chunks/0c_ej-xome3xs.js"
+13:"/_next/static/chunks/26v-pnkdn8jkt.js"
+14:"/_next/static/chunks/2n54artz73sdt.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[18424,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 17:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
 18:"$Sreact.suspense"
 1b:"ViewportBoundary"
@@ -22,10 +22,10 @@ b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 d:X
 d:C
 e:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275586334","config":{"title":"Casbin 访问控制简介","tags":["Goland"],"date":"2026-06-28T23:56:25.000Z","createdAt":"2026-06-28T23:56:25.000Z","updatedAt":"2026-06-28T23:57:39.000Z","contentUpdatedAt":"2026-06-28T23:57:39.000Z","firstPublishedAt":"2026-06-28T23:56:58.833Z","publishedAt":"2026-06-28T23:57:39.000Z","summary":"Casbin是一个强大的，高效的开源访问控制框架，其权限管理机制支持多种访问控制模型，各个编程语言都对casbin有支持 目前我的所有项目，都是基于简单的角色管理来的 分为了三类，未登录能访问的，","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275586334,"slug":"qgcg5enffl2chvt1","directory":["Casbin权限鉴别框架"],"status":1,"empty":false,"bodySha256":"6b7dd0bf3808623de6afde37a76009a4b8df9634d23c91e725af544738d5011d","missingImageReferences":[]}},"html":"<p>Casbin是一个强大的，高效的开源访问控制框架，</p>\n<p>其权限管理机制支持多种访问控制模型，各个编程语言都对casbin有支持</p>\n<p>目前我的所有项目，都是基于简单的角色管理来的 分为了三类，未登录能访问的，</p>\n","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/0xjisv7hgkp1f.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/34l9h5-3uyo18.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0otne8wqs0zi5.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-275586334","config":{"title":"Casbin 访问控制简介","tags":["Goland"],"date":"2026-06-28T23:56:25.000Z","createdAt":"2026-06-28T23:56:25.000Z","updatedAt":"2026-06-28T23:57:39.000Z","contentUpdatedAt":"2026-06-28T23:57:39.000Z","firstPublishedAt":"2026-06-28T23:56:58.833Z","publishedAt":"2026-06-28T23:57:39.000Z","summary":"Casbin是一个强大的，高效的开源访问控制框架，其权限管理机制支持多种访问控制模型，各个编程语言都对casbin有支持 目前我的所有项目，都是基于简单的角色管理来的 分为了三类，未登录能访问的，","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":275586334,"slug":"qgcg5enffl2chvt1","directory":["Casbin权限鉴别框架"],"status":1,"empty":false,"bodySha256":"6b7dd0bf3808623de6afde37a76009a4b8df9634d23c91e725af544738d5011d","missingImageReferences":[]}},"html":"<p>Casbin是一个强大的，高效的开源访问控制框架，</p>\n<p>其权限管理机制支持多种访问控制模型，各个编程语言都对casbin有支持</p>\n<p>目前我的所有项目，都是基于简单的角色管理来的 分为了三类，未登录能访问的，</p>\n","toc":[]}],[["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-275586334","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"naz-x01jzcTxd6T2mZqtg"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$e"}},"a":"$@20","u":"$@21","b":"C9UpmaVlTDEgCAUEDZ4sN"}
 19:null
 21:true
 e:300

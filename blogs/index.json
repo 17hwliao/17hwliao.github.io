@@ -1,5 +1,24 @@
 [
   {
+    "slug": "cloud-native-evolution",
+    "title": "云原生技术演进与核心概念",
+    "tags": [
+      "云原生",
+      "云计算",
+      "Kubernetes",
+      "微服务",
+      "CNCF"
+    ],
+    "date": "2026-12-09T13:30:00.000Z",
+    "createdAt": "2026-12-09T13:30:00.000Z",
+    "updatedAt": "2026-12-09T13:30:00.000Z",
+    "contentUpdatedAt": "2026-12-09T13:30:00.000Z",
+    "firstPublishedAt": "2026-12-09T13:30:00.000Z",
+    "publishedAt": "2026-12-09T13:30:00.000Z",
+    "summary": "按“云计算基础 → 架构演进 → 平台挑战 → 技术生态 → 术语与实践 → 能力路线”的顺序，系统梳理 IaaS/PaaS/CaaS/FaaS、单体到微服务与服务网格、Kubernetes 边界、CNCF 与 Harbor 架构及 12-Factor 现代工程实践。",
+    "category": "云原生"
+  },
+  {
     "slug": "zenix-development-experience",
     "title": "Zenix 音乐播放器：我的个人制作经验",
     "tags": [
