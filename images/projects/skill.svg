@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="skill-title skill-desc">
+  <title id="skill-title">Skill</title>
+  <desc id="skill-desc">Skill cross-host AI Agent skill suite emblem in black-red neon chamfered style.</desc>
+  <defs>
+    <linearGradient id="bg-sk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080b11" />
+      <stop offset="100%" stop-color="#03050a" />
+    </linearGradient>
+    <linearGradient id="accent-sk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5a67" />
+      <stop offset="55%" stop-color="#e63946" />
+      <stop offset="100%" stop-color="#b81d2a" />
+    </linearGradient>
+    <pattern id="grid-sk" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#e63946" stroke-opacity="0.11" stroke-width="0.75" />
+    </pattern>
+    <clipPath id="chamfer-sk">
+      <polygon points="28,10 228,10 246,28 246,228 228,246 28,246 10,228 10,28" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#chamfer-sk)">
+    <rect x="10" y="10" width="236" height="236" fill="url(#bg-sk)" />
+    <rect x="10" y="10" width="236" height="236" fill="url(#grid-sk)" />
+  </g>
+  <polygon points="28,10 228,10 246,28 246,228 228,246 28,246 10,228 10,28" fill="none" stroke="#e63946" stroke-opacity="0.55" stroke-width="2" />
+  <path d="M 22 44 L 22 28 L 34 16 L 50 16 M 206 16 L 222 16 L 234 28 L 234 44 M 22 212 L 22 228 L 34 240 L 50 240 M 206 240 L 222 240 L 234 228 L 234 212" fill="none" stroke="#e63946" stroke-width="2.5" stroke-linecap="square" />
+  <!-- 2x2 Skill Modules -->
+  <rect x="54" y="54" width="64" height="64" rx="10" fill="#101521" stroke="url(#accent-sk)" stroke-width="4" />
+  <rect x="138" y="54" width="64" height="64" rx="10" fill="#101521" stroke="#e63946" stroke-opacity="0.72" stroke-width="3.5" />
+  <rect x="54" y="138" width="64" height="64" rx="10" fill="#101521" stroke="#e63946" stroke-opacity="0.72" stroke-width="3.5" />
+  <rect x="138" y="138" width="64" height="64" rx="10" fill="#101521" stroke="url(#accent-sk)" stroke-width="4" />
+  <!-- Connecting Bus -->
+  <line x1="118" y1="86" x2="138" y2="86" stroke="#ff5a67" stroke-width="3.5" />
+  <line x1="118" y1="170" x2="138" y2="170" stroke="#ff5a67" stroke-width="3.5" />
+  <line x1="86" y1="118" x2="86" y2="138" stroke="#ff5a67" stroke-width="3.5" />
+  <line x1="170" y1="118" x2="170" y2="138" stroke="#ff5a67" stroke-width="3.5" />
+  <circle cx="86" cy="86" r="10" fill="#ff5a67" />
+  <circle cx="170" cy="86" r="8" fill="#e63946" />
+  <circle cx="86" cy="170" r="8" fill="#e63946" />
+  <circle cx="170" cy="170" r="10" fill="#ff5a67" />
+</svg>

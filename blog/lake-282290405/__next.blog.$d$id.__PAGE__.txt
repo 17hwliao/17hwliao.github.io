@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/1u7-lab19tqx7.js"
-4:"/_next/static/chunks/3qdhp6n_64zeq.js"
-5:"/_next/static/chunks/0t99_j1qj1fb2.js"
-6:"/_next/static/chunks/2vi1u_6vqmdtq.js"
-7:"/_next/static/chunks/394w-woloca78.js"
-8:"/_next/static/chunks/0mzihmiephotv.js"
-9:"/_next/static/chunks/09v8g4g_of41x.js"
+3:"/_next/static/chunks/2lfs0w6jn08zj.js"
+4:"/_next/static/chunks/1gps0k0-53bc_.js"
+5:"/_next/static/chunks/081zdhkm1uj21.js"
+6:"/_next/static/chunks/40y494ivgon95.js"
+7:"/_next/static/chunks/1ui6-nkw3snyj.js"
+8:"/_next/static/chunks/34tiajuqoxz4w.js"
+9:"/_next/static/chunks/2td3o7dyqa0q5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/10epk0p1s7zb5.js"
-13:"/_next/static/chunks/07wduesxs5ld3.js"
-14:"/_next/static/chunks/0f4kry_x6rv7z.js"
+12:"/_next/static/chunks/0xjisv7hgkp1f.js"
+13:"/_next/static/chunks/34l9h5-3uyo18.js"
+14:"/_next/static/chunks/0otne8wqs0zi5.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[65573,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[18424,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -909,11 +909,11 @@ wf.AddNode(&quot;answer&quot;, func(input map[string]any) map[string]any {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-282290405","config":{"title":"Eino 编排：Graph 与 Workflow","tags":["Goland","GO-Agent"],"date":"2026-08-22T05:24:49.000Z","createdAt":"2026-08-22T05:24:49.000Z","updatedAt":"2026-08-23T07:27:47.000Z","contentUpdatedAt":"2026-08-23T06:27:55.000Z","firstPublishedAt":"2026-08-22T05:36:56.227Z","publishedAt":"2026-08-23T06:27:55.000Z","summary":"Key differences : 虽然都是 使用 compose 实现编排 agent 但是在层次上面体现的不同 : 在之前的 ADK 的开发框架中的那些编排手段 : SequentialAgent、ParallelAgent、LoopAgent 这些都是基于底层的 API编排实现,简化了多...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":282290405,"slug":"lifycdfghpvgusds","directory":["GO-Agent","Eino Compose & ADK"],"status":1,"empty":false,"bodySha256":"0bca7cc68c779e0a848acbf1d4a46621e0cfa5bd78b708a8f9d42842fcd8118e","missingImageReferences":[]}},"html":"$17","toc":[{"id":"key-differences","text":"**Key differences** :","level":1},{"id":"graph-图标编排","text":"Graph 图标编排","level":2},{"id":"workflow","text":"Workflow","level":2},{"id":"batchnode","text":"BatchNode :","level":2},{"id":"fieldmapping","text":"FieldMapping","level":2},{"id":"graph-tool-implementation实现","text":"Graph Tool Implementation\\(实现\\)","level":1},{"id":"1define-inputoutput-structures","text":"1\\.Define Input/Output Structures","level":4},{"id":"2build-the-workflow","text":"2\\.Build the Workflow","level":4},{"id":"3wrap-as-a-tool-封装工具流","text":"3\\.Wrap as a Tool \\(封装工具流\\)","level":4},{"id":"graph-tool-execution-flow","text":"Graph Tool Execution Flow","level":1},{"id":"compose-设计原则","text":"Compose 设计原则","level":1},{"id":"edge-边","text":"Edge 边","level":2},{"id":"blogsassetslakebook6d19809f7d1f4357c690b149png","text":"![](</blogs/_assets/lakebook/6d19809f7d1f4357c690b149.png>)","level":4},{"id":"branch","text":"Branch","level":2},{"id":"chain","text":"Chain","level":2},{"id":"parallel","text":"Parallel","level":2},{"id":"state","text":"State","level":1},{"id":"overview","text":"Overview","level":2},{"id":"effect","text":"Effect","level":2},{"id":"difference","text":"Difference","level":2},{"id":"use-amp-analysis","text":"Use &amp; Analysis","level":2},{"id":"demo","text":"Demo","level":2},{"id":"eino-workflow-orchestration-framework","text":"Eino : Workflow Orchestration Framework","level":1},{"id":"overview-2","text":"Overview","level":2},{"id":"why-use-workflow","text":"Why use workflow","level":2},{"id":"flexible-input-and-output-types","text":"Flexible Input and Output Types","level":4},{"id":"how-to-use-workflow","text":"How to use Workflow","level":2},{"id":"总结对比一下","text":"总结对比一下","level":1}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-282290405","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"QWw8MRzoLrDs2gmGvxZJ9"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"naz-x01jzcTxd6T2mZqtg"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/10epk0p1s7zb5.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/07wduesxs5ld3.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0f4kry_x6rv7z.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/0xjisv7hgkp1f.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/34l9h5-3uyo18.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0otne8wqs0zi5.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

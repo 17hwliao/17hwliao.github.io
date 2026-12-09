@@ -1,7 +1,7 @@
 :HL["/_next/static/chunks/42p_phy-oqsv_.css","style"]
-:HL["/_next/static/chunks/2e4lxq9wjah5k.css","style"]
+:HL["/_next/static/chunks/17vahm9-jk2ic.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"lake-277983783","s":["components","services"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":131136,"c":"$Q2"}]]
-0:{"b":"QWw8MRzoLrDs2gmGvxZJ9","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"naz-x01jzcTxd6T2mZqtg","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
