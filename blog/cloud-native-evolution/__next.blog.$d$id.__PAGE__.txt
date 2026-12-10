@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3uto5yvg--_wk.js"
-4:"/_next/static/chunks/441v7mpatdhal.js"
-5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
-6:"/_next/static/chunks/1rm-7hih-1nq3.js"
-7:"/_next/static/chunks/1rks3nwf2nq2z.js"
-8:"/_next/static/chunks/3tg49c25r9np7.js"
-9:"/_next/static/chunks/0o4gcrw8o40qr.js"
+3:"/_next/static/chunks/21wrprjgdtryx.js"
+4:"/_next/static/chunks/22dzath41kib_.js"
+5:"/_next/static/chunks/0_iy7d_i1jfxs.js"
+6:"/_next/static/chunks/33ejpocj7lg5m.js"
+7:"/_next/static/chunks/01whrwgdj_2r3.js"
+8:"/_next/static/chunks/2yk2r5z_tkz06.js"
+9:"/_next/static/chunks/2opbgm0qqgqtf.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1klpk81hy1q_9.js"
-13:"/_next/static/chunks/0tn7jw-tlq39v.js"
-14:"/_next/static/chunks/0kti7gf3f0hov.js"
+12:"/_next/static/chunks/3406ujtpk8ucv.js"
+13:"/_next/static/chunks/37p54ki6usu-l.js"
+14:"/_next/static/chunks/1g6eqdgbvlbb_.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[74119,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -1120,11 +1120,11 @@ e:X
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"cloud-native-evolution","config":{"title":"云原生技术演进与核心概念","tags":["云原生","云计算","Kubernetes","微服务","CNCF"],"date":"2026-12-09T13:30:00.000Z","createdAt":"2026-12-09T13:30:00.000Z","updatedAt":"2026-12-09T13:30:00.000Z","contentUpdatedAt":"2026-12-09T13:30:00.000Z","firstPublishedAt":"2026-12-09T13:30:00.000Z","publishedAt":"2026-12-09T13:30:00.000Z","summary":"按“云计算基础 → 架构演进 → 平台挑战 → 技术生态 → 术语与实践 → 能力路线”的顺序，系统梳理 IaaS/PaaS/CaaS/FaaS、单体到微服务与服务网格、Kubernetes 边界、CNCF 与 Harbor 架构及 12-Factor 现代工程实践。","category":"云原生"},"html":"$17","toc":[{"id":"导读先建立四个判断","text":"导读：先建立四个判断","level":2},{"id":"第一章云计算的技术革命","text":"第一章：云计算的技术革命","level":2},{"id":"11-从主机到云平台","text":"1.1 从主机到云平台","level":3},{"id":"12-云计算到底是什么","text":"1.2 云计算到底是什么","level":3},{"id":"13-服务模型iaaspaassaascaasfaas","text":"1.3 服务模型：IaaS、PaaS、SaaS、CaaS、FaaS","level":3},{"id":"14-部署形态公有云私有云混合云与多云","text":"1.4 部署形态：公有云、私有云、混合云与多云","level":3},{"id":"15-云平台的收益与代价","text":"1.5 云平台的收益与代价","level":3},{"id":"第二章云计算技术架构演进","text":"第二章：云计算技术架构演进","level":2},{"id":"21-单体架构仍然可以是正确选择","text":"2.1 单体架构：仍然可以是正确选择","level":3},{"id":"22-集群与高可用","text":"2.2 集群与高可用","level":3},{"id":"23-分布式架构","text":"2.3 分布式架构","level":3},{"id":"24-分布式与集群的区别","text":"2.4 分布式与集群的区别","level":3},{"id":"25-微服务架构","text":"2.5 微服务架构","level":3},{"id":"26-服务网格","text":"2.6 服务网格","level":3},{"id":"27-现代云原生参考架构","text":"2.7 现代云原生参考架构","level":3},{"id":"第三章云上的挑战与-kubernetes-的边界","text":"第三章：云上的挑战与 Kubernetes 的边界","level":2},{"id":"31-云上的主要挑战","text":"3.1 云上的主要挑战","level":3},{"id":"32-kubernetes-能解决什么问题","text":"3.2 Kubernetes 能解决什么问题","level":3},{"id":"33-kubernetes-不解决什么问题","text":"3.3 Kubernetes 不解决什么问题","level":3},{"id":"34-选择运行形态的简单判断","text":"3.4 选择运行形态的简单判断","level":3},{"id":"第四章云原生生态系统","text":"第四章：云原生生态系统","level":2},{"id":"41-cncf-landscape-应该怎么看","text":"4.1 CNCF Landscape 应该怎么看","level":3},{"id":"42-技术选型原则","text":"4.2 技术选型原则","level":3},{"id":"43-当前常见的云原生技术类别","text":"4.3 当前常见的云原生技术类别","level":3},{"id":"44-以-harbor-为例现代-oci-制品仓库的组件划分","text":"4.4 以 Harbor 为例：现代 OCI 制品仓库的组件划分","level":3},{"id":"45-云原生落地常见反模式","text":"4.5 云原生落地常见反模式","level":3},{"id":"第五章核心术语与工程实践","text":"第五章：核心术语与工程实践","level":2},{"id":"51-12-factor-app原则仍然有效工具已经变化","text":"5.1 12-Factor App：原则仍然有效，工具已经变化","level":3},{"id":"52-发布策略","text":"5.2 发布策略","level":3},{"id":"53-buildpacks","text":"5.3 Buildpacks","level":3},{"id":"54-云应用平台与内部开发者平台","text":"5.4 云应用平台与内部开发者平台","level":3},{"id":"55-云原生的准确定义","text":"5.5 云原生的准确定义","level":3},{"id":"56-术语速查","text":"5.6 术语速查","level":3},{"id":"第六章云原生的定义边界与成熟度","text":"第六章：云原生的定义、边界与成熟度","level":2},{"id":"61-云原生的五个典型特征","text":"6.1 云原生的五个典型特征","level":3},{"id":"62-成熟度不是用了多少工具","text":"6.2 成熟度不是“用了多少工具”","level":3},{"id":"63-常见误区","text":"6.3 常见误区","level":3},{"id":"第七章学习与落地路线","text":"第七章：学习与落地路线","level":2},{"id":"71-一条可执行的学习路径","text":"7.1 一条可执行的学习路径","level":3},{"id":"阶段一基础认知12-周","text":"阶段一：基础认知（1～2 周）","level":4},{"id":"阶段二容器与编排24-周","text":"阶段二：容器与编排（2～4 周）","level":4},{"id":"阶段三交付与运行36-周","text":"阶段三：交付与运行（3～6 周）","level":4},{"id":"阶段四平台与治理持续","text":"阶段四：平台与治理（持续）","level":4},{"id":"72-不同角色的重点","text":"7.2 不同角色的重点","level":3},{"id":"73-落地检查清单","text":"7.3 落地检查清单","level":3},{"id":"74-参考资料","text":"7.4 参考资料","level":3},{"id":"附录-a原文过时项与修订说明","text":"附录 A：原文过时项与修订说明","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"cloud-native-evolution","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"云原生技术演进与核心概念 · 17hwliao"}],["$","meta","1",{"name":"description","content":"按“云计算基础 → 架构演进 → 平台挑战 → 技术生态 → 术语与实践 → 能力路线”的顺序，系统梳理 IaaS/PaaS/CaaS/FaaS、单体到微服务与服务网格、Kubernetes 边界、CNCF 与 Harbor 架构及 12-Factor 现代工程实践。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"f1S5q_1Es12UUmI7yMl3r"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3406ujtpk8ucv.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/37p54ki6usu-l.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/1g6eqdgbvlbb_.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3uto5yvg--_wk.js"
-4:"/_next/static/chunks/441v7mpatdhal.js"
-5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
-6:"/_next/static/chunks/1rm-7hih-1nq3.js"
-7:"/_next/static/chunks/1rks3nwf2nq2z.js"
-8:"/_next/static/chunks/3tg49c25r9np7.js"
-9:"/_next/static/chunks/0o4gcrw8o40qr.js"
+3:"/_next/static/chunks/21wrprjgdtryx.js"
+4:"/_next/static/chunks/22dzath41kib_.js"
+5:"/_next/static/chunks/0_iy7d_i1jfxs.js"
+6:"/_next/static/chunks/33ejpocj7lg5m.js"
+7:"/_next/static/chunks/01whrwgdj_2r3.js"
+8:"/_next/static/chunks/2yk2r5z_tkz06.js"
+9:"/_next/static/chunks/2opbgm0qqgqtf.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1klpk81hy1q_9.js"
-13:"/_next/static/chunks/0tn7jw-tlq39v.js"
-14:"/_next/static/chunks/0kti7gf3f0hov.js"
+12:"/_next/static/chunks/3406ujtpk8ucv.js"
+13:"/_next/static/chunks/37p54ki6usu-l.js"
+14:"/_next/static/chunks/1g6eqdgbvlbb_.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[74119,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -131,11 +131,11 @@ go get github.com/cloudwego/eino-ext" data-language="shell" class="shiki shiki-t
 <span class="line"><span style="color:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-280042163","config":{"title":"Eino 入门：组件与环境搭建","tags":["Goland","GO-Agent"],"date":"2026-08-03T12:25:39.000Z","createdAt":"2026-08-03T12:25:39.000Z","updatedAt":"2026-08-03T13:18:19.000Z","contentUpdatedAt":"2026-08-03T13:18:19.000Z","firstPublishedAt":"2026-08-03T12:43:51.887Z","publishedAt":"2026-08-03T13:18:19.000Z","summary":"核心特性组件化设计：提供 ChatModel、Embedding、Retriever、Tool 等丰富的原子组件 灵活编排：支持 Chain（链式）和 Graph（图式）两种编排方式 生态集成：支持 OpenAI、ARK、Ollama、Qwen 等多种大模型 高性能：基于 Go 语言，天然支持...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":280042163,"slug":"uam9c3nm8hxb9w76","directory":["GO-Agent","简介和环境搭建"],"status":1,"empty":false,"bodySha256":"aa4c7bbbcecdd2a86186010211121090bef35bf3cc548c6f53881df6d7974ae7","missingImageReferences":[]}},"html":"$17","toc":[{"id":"核心特性","text":"核心特性","level":3},{"id":"环境搭建","text":"环境搭建","level":3},{"id":"前制要求","text":"前制要求","level":4},{"id":"安装-eino","text":"安装 Eino","level":4},{"id":"hello-eino","text":"Hello Eino","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-280042163","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Eino 入门：组件与环境搭建 · 17hwliao"}],["$","meta","1",{"name":"description","content":"核心特性组件化设计：提供 ChatModel、Embedding、Retriever、Tool 等丰富的原子组件 灵活编排：支持 Chain（链式）和 Graph（图式）两种编排方式 生态集成：支持 OpenAI、ARK、Ollama、Qwen 等多种大模型 高性能：基于 Go 语言，天然支持..."}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"f1S5q_1Es12UUmI7yMl3r"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3406ujtpk8ucv.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/37p54ki6usu-l.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/1g6eqdgbvlbb_.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

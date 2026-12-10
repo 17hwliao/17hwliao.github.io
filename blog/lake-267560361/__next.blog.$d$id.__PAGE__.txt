@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3uto5yvg--_wk.js"
-4:"/_next/static/chunks/441v7mpatdhal.js"
-5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
-6:"/_next/static/chunks/1rm-7hih-1nq3.js"
-7:"/_next/static/chunks/1rks3nwf2nq2z.js"
-8:"/_next/static/chunks/3tg49c25r9np7.js"
-9:"/_next/static/chunks/0o4gcrw8o40qr.js"
+3:"/_next/static/chunks/21wrprjgdtryx.js"
+4:"/_next/static/chunks/22dzath41kib_.js"
+5:"/_next/static/chunks/0_iy7d_i1jfxs.js"
+6:"/_next/static/chunks/33ejpocj7lg5m.js"
+7:"/_next/static/chunks/01whrwgdj_2r3.js"
+8:"/_next/static/chunks/2yk2r5z_tkz06.js"
+9:"/_next/static/chunks/2opbgm0qqgqtf.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1klpk81hy1q_9.js"
-13:"/_next/static/chunks/0tn7jw-tlq39v.js"
-14:"/_next/static/chunks/0kti7gf3f0hov.js"
+12:"/_next/static/chunks/3406ujtpk8ucv.js"
+13:"/_next/static/chunks/37p54ki6usu-l.js"
+14:"/_next/static/chunks/1g6eqdgbvlbb_.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[74119,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -530,11 +530,11 @@ public void save(Emp emp) {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-267560361","config":{"title":"Spring 事务：回滚与传播行为","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-27T12:32:24.000Z","createdAt":"2026-04-27T12:32:24.000Z","updatedAt":"2026-04-27T12:46:33.000Z","contentUpdatedAt":"2026-04-27T12:46:02.000Z","firstPublishedAt":"2026-04-27T12:34:31.897Z","publishedAt":"2026-04-27T12:46:32.000Z","summary":"事务问题分析目前我们实现的新增员工功能中，操作了两次数据库，执行了两次 insert 操作。 第一次：保存员工的基本信息到 emp 表中。第二次：保存员工的工作经历信息到 emp_expr 表中。如果说，保存员工的基本信息成功了，而保存员工的工作经历信息出错了，会发生什么现象呢？那接下来，我们...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":267560361,"slug":"ge5vgw9i82fd0dpv","directory":["Web后端开发 + AI","后端SSM框架入门","SQL事务"],"status":1,"empty":false,"bodySha256":"eee9f9364112c6166be1f6e70a364b98a8735d870054c46f51085d1d32aebfce","missingImageReferences":[]}},"html":"$17","toc":[{"id":"事务","text":"**事务**","level":2},{"id":"问题分析","text":"**问题分析**","level":3},{"id":"介绍","text":"**介绍**","level":3},{"id":"操作","text":"操作","level":3},{"id":"spring事务管理","text":"Spring事务管理","level":3},{"id":"分析","text":"分析","level":4},{"id":"transactional注解","text":"Transactional注解","level":4},{"id":"事务进阶","text":"事务进阶","level":4},{"id":"rollbackfor","text":"rollbackFor","level":5},{"id":"propagation","text":"propagation","level":5},{"id":"介绍-2","text":"介绍","level":6},{"id":"案例","text":"案例","level":6},{"id":"事务四大特性-acid","text":"事务四大特性 ACID","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-267560361","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Spring 事务：回滚与传播行为 · 17hwliao"}],["$","meta","1",{"name":"description","content":"事务问题分析目前我们实现的新增员工功能中，操作了两次数据库，执行了两次 insert 操作。 第一次：保存员工的基本信息到 emp 表中。第二次：保存员工的工作经历信息到 emp_expr 表中。如果说，保存员工的基本信息成功了，而保存员工的工作经历信息出错了，会发生什么现象呢？那接下来，我们..."}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"f1S5q_1Es12UUmI7yMl3r"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3406ujtpk8ucv.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/37p54ki6usu-l.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/1g6eqdgbvlbb_.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

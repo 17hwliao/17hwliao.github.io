@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3uto5yvg--_wk.js"
-4:"/_next/static/chunks/441v7mpatdhal.js"
-5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
-6:"/_next/static/chunks/1rm-7hih-1nq3.js"
-7:"/_next/static/chunks/1rks3nwf2nq2z.js"
-8:"/_next/static/chunks/3tg49c25r9np7.js"
-9:"/_next/static/chunks/0o4gcrw8o40qr.js"
+3:"/_next/static/chunks/21wrprjgdtryx.js"
+4:"/_next/static/chunks/22dzath41kib_.js"
+5:"/_next/static/chunks/0_iy7d_i1jfxs.js"
+6:"/_next/static/chunks/33ejpocj7lg5m.js"
+7:"/_next/static/chunks/01whrwgdj_2r3.js"
+8:"/_next/static/chunks/2yk2r5z_tkz06.js"
+9:"/_next/static/chunks/2opbgm0qqgqtf.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1klpk81hy1q_9.js"
-13:"/_next/static/chunks/0tn7jw-tlq39v.js"
-14:"/_next/static/chunks/0kti7gf3f0hov.js"
+12:"/_next/static/chunks/3406ujtpk8ucv.js"
+13:"/_next/static/chunks/37p54ki6usu-l.js"
+14:"/_next/static/chunks/1g6eqdgbvlbb_.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[74119,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -907,11 +907,11 @@ kill -9 xxxxx" data-language="text" class="shiki shiki-themes one-light one-dark
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268243736","config":{"title":"Linux：命令、权限与软件部署","tags":["JAVA","必要的相关技术"],"date":"2026-05-03T12:57:32.000Z","createdAt":"2026-05-03T12:57:32.000Z","updatedAt":"2026-05-20T11:20:09.000Z","contentUpdatedAt":"2026-05-20T11:19:38.000Z","firstPublishedAt":"2026-05-03T12:57:43.385Z","publishedAt":"2026-05-20T11:20:09.000Z","summary":"Linux是一套免费使用和自由传播的操作系统。说到操作系统，大家比较熟知的应该就是Windows和MacOS操作系统，我们今天所学习的Linux也是一款操作系统。我们作为javaEE开发工程师，将来在企业中开发时会涉及到很多的数据库、中间件等技术，比如MySQL、Redis、MQ等技术，而这些...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268243736,"slug":"fybatt2tzfova8f0","directory":["必要的相关技术","Linux基础学习","Linux系统学习"],"status":1,"empty":false,"bodySha256":"830529c7c970e51efb7dee42cab470969828e69e467495f757ee931f84014481","missingImageReferences":[]}},"html":"$17","toc":[{"id":"linux概述","text":"Linux概述","level":2},{"id":"主流操作系统","text":"主流操作系统","level":3},{"id":"linux系统版本","text":"Linux系统版本","level":3},{"id":"系统安装","text":"系统安装","level":3},{"id":"安装方式","text":"安装方式","level":4},{"id":"安装vmware","text":"安装VMware","level":4},{"id":"挂载linux系统","text":"挂载Linux系统","level":4},{"id":"安装ssh连接工具","text":"安装SSH连接工具","level":3},{"id":"ssh连接工具介绍","text":"SSH连接工具介绍","level":4},{"id":"finalshell安装","text":"FinalShell安装","level":4},{"id":"连接linux","text":"连接Linux","level":4},{"id":"目录结构","text":"目录结构","level":3},{"id":"linux常用命令","text":"Linux常用命令","level":2},{"id":"linux命令初体验","text":"Linux命令初体验","level":3},{"id":"目录操作命令","text":"目录操作命令","level":3},{"id":"ls","text":"ls","level":4},{"id":"cd","text":"cd","level":4},{"id":"echo","text":"echo","level":4},{"id":"touch","text":"touch","level":4},{"id":"mkdir","text":"mkdir","level":4},{"id":"rm","text":"rm","level":4},{"id":"文件操作命令","text":"文件操作命令","level":3},{"id":"cat-小文件-内容会全部查看","text":"cat 小文件 , 内容会全部查看","level":4},{"id":"more对大文件实现分页查询","text":"more对大文件实现分页查询 ;","level":4},{"id":"head","text":"head","level":4},{"id":"tail","text":"tail","level":4},{"id":"拷贝移动命令","text":"拷贝移动命令","level":3},{"id":"cp","text":"cp","level":4},{"id":"mv","text":"mv","level":4},{"id":"打包压缩命令","text":"打包压缩命令","level":3},{"id":"文本编辑命令","text":"文本编辑命令","level":3},{"id":"vi-amp-vim介绍","text":"vi &amp; vim介绍","level":4},{"id":"vim安装","text":"vim安装","level":4},{"id":"vim使用","text":"vim使用","level":4},{"id":"查找命令","text":"查找命令","level":3},{"id":"find","text":"find","level":4},{"id":"grep","text":"grep","level":4},{"id":"软件安装","text":"软件安装","level":2},{"id":"软件安装方式","text":"软件安装方式","level":3},{"id":"安装jdk","text":"安装JDK","level":3},{"id":"安装mysql","text":"安装MySQL","level":3},{"id":"mysql安装","text":"MySQL安装","level":4},{"id":"启动mysql","text":"启动MySQL","level":4},{"id":"配置mysql","text":"配置MySQL","level":4},{"id":"防火墙操作","text":"防火墙操作","level":4},{"id":"连接测试","text":"连接测试","level":4},{"id":"安装nginx","text":"安装Nginx","level":3},{"id":"安装","text":"安装","level":4},{"id":"启动nginx","text":"启动Nginx","level":4},{"id":"项目部署","text":"项目部署","level":2},{"id":"前端项目部署","text":"前端项目部署","level":3},{"id":"后端项目部署","text":"后端项目部署","level":3},{"id":"环境准备","text":"环境准备","level":4},{"id":"打包部署","text":"打包部署","level":4},{"id":"阿里云oss秘钥配置","text":"阿里云OSS秘钥配置","level":4},{"id":"后台运行","text":"后台运行","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-268243736","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Linux：命令、权限与软件部署 · 17hwliao"}],["$","meta","1",{"name":"description","content":"Linux是一套免费使用和自由传播的操作系统。说到操作系统，大家比较熟知的应该就是Windows和MacOS操作系统，我们今天所学习的Linux也是一款操作系统。我们作为javaEE开发工程师，将来在企业中开发时会涉及到很多的数据库、中间件等技术，比如MySQL、Redis、MQ等技术，而这些..."}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"f1S5q_1Es12UUmI7yMl3r"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3406ujtpk8ucv.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/37p54ki6usu-l.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/1g6eqdgbvlbb_.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

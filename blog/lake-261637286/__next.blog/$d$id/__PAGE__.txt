@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3uto5yvg--_wk.js"
-4:"/_next/static/chunks/441v7mpatdhal.js"
-5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
-6:"/_next/static/chunks/1rm-7hih-1nq3.js"
-7:"/_next/static/chunks/1rks3nwf2nq2z.js"
-8:"/_next/static/chunks/3tg49c25r9np7.js"
-9:"/_next/static/chunks/0o4gcrw8o40qr.js"
+3:"/_next/static/chunks/21wrprjgdtryx.js"
+4:"/_next/static/chunks/22dzath41kib_.js"
+5:"/_next/static/chunks/0_iy7d_i1jfxs.js"
+6:"/_next/static/chunks/33ejpocj7lg5m.js"
+7:"/_next/static/chunks/01whrwgdj_2r3.js"
+8:"/_next/static/chunks/2yk2r5z_tkz06.js"
+9:"/_next/static/chunks/2opbgm0qqgqtf.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1klpk81hy1q_9.js"
-13:"/_next/static/chunks/0tn7jw-tlq39v.js"
-14:"/_next/static/chunks/0kti7gf3f0hov.js"
+12:"/_next/static/chunks/3406ujtpk8ucv.js"
+13:"/_next/static/chunks/37p54ki6usu-l.js"
+14:"/_next/static/chunks/1g6eqdgbvlbb_.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[74119,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -94,11 +94,11 @@ e:X
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-261637286","config":{"title":"前端开发环境：VS Code 与 Web 标准","tags":["JAVA"],"date":"2026-03-17T13:19:15.000Z","createdAt":"2026-03-17T13:19:15.000Z","updatedAt":"2026-04-02T12:54:09.000Z","contentUpdatedAt":"2026-04-02T12:54:08.000Z","firstPublishedAt":"2026-03-31T09:18:22.065Z","publishedAt":"2026-04-02T12:54:08.000Z","summary":"浏览器内核可以直接解析前端代码中的渲染部分 ; Web标准也叫网页标准 , 由一系列的标准组成, 大部分由W3C( )负责指定; 三个组成部分 : 开发工具 :","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":261637286,"slug":"aly9zxvq1dww3sp9","directory":["Web前端开发 + AI"],"status":1,"empty":false,"bodySha256":"d0413412b311fda7db281782f5440ab5689833b99cfb0ed0aacff08cdeca9038","missingImageReferences":[]}},"html":"$17","toc":[{"id":"web标准","text":"Web标准","level":2},{"id":"开发工具","text":"开发工具 :","level":2},{"id":"chinese-simplified-language-pack","text":"Chinese \\(Simplified\\) Language Pack","level":4},{"id":"html-css-support","text":"HTML CSS Support","level":4},{"id":"javascript-es6-code-snippets","text":"JavaScript \\(ES6\\) code snippets","level":4},{"id":"mithril-emmet","text":"Mithril Emmet","level":4},{"id":"path-intellisense","text":"Path Intellisense","level":4},{"id":"vue-3-snippets","text":"Vue 3 Snippets","level":4},{"id":"auto-close-tag","text":"Auto Close Tag","level":4},{"id":"auto-rename-tag","text":"Auto Rename Tag","level":4},{"id":"open-in-browser","text":"open in browser","level":4},{"id":"live-server","text":"Live Server","level":4},{"id":"vue---official","text":"Vue \\- Official","level":4},{"id":"file-utils","text":"File Utils","level":4},{"id":"intellij-idea-keybindings","text":"IntelliJ IDEA Keybindings","level":4},{"id":"marscode-ai","text":"**MarsCode AI**","level":4},{"id":"tongyi-lingma","text":"TONGYI Lingma","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-261637286","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"前端开发环境：VS Code 与 Web 标准 · 17hwliao"}],["$","meta","1",{"name":"description","content":"浏览器内核可以直接解析前端代码中的渲染部分 ; Web标准也叫网页标准 , 由一系列的标准组成, 大部分由W3C( )负责指定; 三个组成部分 : 开发工具 :"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"f1S5q_1Es12UUmI7yMl3r"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3406ujtpk8ucv.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/37p54ki6usu-l.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/1g6eqdgbvlbb_.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

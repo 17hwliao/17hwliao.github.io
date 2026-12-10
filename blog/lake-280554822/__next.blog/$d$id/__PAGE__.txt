@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3uto5yvg--_wk.js"
-4:"/_next/static/chunks/441v7mpatdhal.js"
-5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
-6:"/_next/static/chunks/1rm-7hih-1nq3.js"
-7:"/_next/static/chunks/1rks3nwf2nq2z.js"
-8:"/_next/static/chunks/3tg49c25r9np7.js"
-9:"/_next/static/chunks/0o4gcrw8o40qr.js"
+3:"/_next/static/chunks/21wrprjgdtryx.js"
+4:"/_next/static/chunks/22dzath41kib_.js"
+5:"/_next/static/chunks/0_iy7d_i1jfxs.js"
+6:"/_next/static/chunks/33ejpocj7lg5m.js"
+7:"/_next/static/chunks/01whrwgdj_2r3.js"
+8:"/_next/static/chunks/2yk2r5z_tkz06.js"
+9:"/_next/static/chunks/2opbgm0qqgqtf.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1klpk81hy1q_9.js"
-13:"/_next/static/chunks/0tn7jw-tlq39v.js"
-14:"/_next/static/chunks/0kti7gf3f0hov.js"
+12:"/_next/static/chunks/3406ujtpk8ucv.js"
+13:"/_next/static/chunks/37p54ki6usu-l.js"
+14:"/_next/static/chunks/1g6eqdgbvlbb_.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[74119,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -494,11 +494,11 @@ go.sum" data-language="text" class="shiki shiki-themes one-light one-dark-pro" s
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-280554822","config":{"title":"Casbin 实战：RBAC 与资源权限","tags":["Goland","Casbin权限鉴别框架"],"date":"2026-08-07T13:09:05.000Z","createdAt":"2026-08-07T13:09:05.000Z","updatedAt":"2026-08-07T13:59:21.000Z","contentUpdatedAt":"2026-08-07T13:59:21.000Z","firstPublishedAt":"2026-08-07T13:09:29.926Z","publishedAt":"2026-08-07T13:59:21.000Z","summary":"Casbin 适配详解：渡隅 V1 / 作业版这次不是用 Casbin 替换 JWT，而是让两者分工：JWT：证明“当前请求是谁发出的” Casbin：判断“这个人能不能访问这个接口” Service：判断“这个人能不能操作这一条具体数据”例如用户 user:5 请求取消活动 id=12：1....","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":280554822,"slug":"plrd9ipvpqab5qye","directory":["Casbin权限鉴别框架","项目使用"],"status":1,"empty":false,"bodySha256":"07bc9bc25a5a442b921248e6b02bbe55b1e474824894c0b407ef34e4bcffe20a","missingImageReferences":[]}},"html":"$17","toc":[{"id":"casbin-适配详解渡隅-v1-作业版","text":"Casbin 适配详解：渡隅 V1 / 作业版","level":1},{"id":"一当前角色设计","text":"一、当前角色设计","level":2},{"id":"二第一步安装依赖","text":"二、第一步：安装依赖","level":1},{"id":"三第二步理解-casbin-模型文件","text":"三、第二步：理解 Casbin 模型文件","level":1},{"id":"1-请求定义","text":"1\\. 请求定义","level":2},{"id":"2-策略定义","text":"2\\. 策略定义","level":2},{"id":"3-用户和角色的关系","text":"3\\. 用户和角色的关系","level":2},{"id":"4-策略效果","text":"4\\. 策略效果","level":2},{"id":"5-匹配规则","text":"5\\. 匹配规则","level":2},{"id":"四第三步在-postgresql-创建策略表","text":"四、第三步：在 PostgreSQL 创建策略表","level":1},{"id":"五第四步初始化-casbin","text":"五、第四步：初始化 Casbin","level":1},{"id":"六第五步写入默认策略","text":"六、第五步：写入默认策略","level":1},{"id":"七第六步注册登录绑定手机号时同步角色","text":"七、第六步：注册、登录、绑定手机号时同步角色","level":1},{"id":"1-注册时同步","text":"1\\. 注册时同步","level":2},{"id":"2-登录时同步","text":"2\\. 登录时同步","level":2},{"id":"3-绑定手机号时同步","text":"3\\. 绑定手机号时同步","level":2},{"id":"八第七步在-gin-中间件执行-casbin","text":"八、第七步：在 Gin 中间件执行 Casbin","level":1},{"id":"九第八步控制中间件执行顺序","text":"九、第八步：控制中间件执行顺序","level":1},{"id":"十为什么仍保留-service-层权限校验","text":"十、为什么仍保留 Service 层权限校验","level":1},{"id":"十一你在-apifox-中如何验证-casbin","text":"十一、你在 Apifox 中如何验证 Casbin","level":1},{"id":"场景一普通用户不能创建活动","text":"场景一：普通用户不能创建活动","level":2},{"id":"场景二绑定手机号后可以创建活动","text":"场景二：绑定手机号后可以创建活动","level":2},{"id":"场景三主办方不能修改别人的活动","text":"场景三：主办方不能修改别人的活动","level":2},{"id":"十二数据库中看到-13-条策略正常吗","text":"十二、数据库中看到 13 条策略正常吗？","level":1},{"id":"十三这次实际修改了什么","text":"十三、这次实际修改了什么","level":1}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-280554822","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Casbin 实战：RBAC 与资源权限 · 17hwliao"}],["$","meta","1",{"name":"description","content":"Casbin 适配详解：渡隅 V1 / 作业版这次不是用 Casbin 替换 JWT，而是让两者分工：JWT：证明“当前请求是谁发出的” Casbin：判断“这个人能不能访问这个接口” Service：判断“这个人能不能操作这一条具体数据”例如用户 user:5 请求取消活动 id=12：1...."}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"f1S5q_1Es12UUmI7yMl3r"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3406ujtpk8ucv.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/37p54ki6usu-l.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/1g6eqdgbvlbb_.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true
