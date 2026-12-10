@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2aihu81mhkvys.js"
-4:"/_next/static/chunks/2h89fnkq7-a-e.js"
-5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
-6:"/_next/static/chunks/383xprpjv47_7.js"
-7:"/_next/static/chunks/24y2bicchdq6i.js"
-8:"/_next/static/chunks/2-w1k49_vzz_b.js"
-9:"/_next/static/chunks/3-19xr_t2_lt5.js"
+3:"/_next/static/chunks/3uto5yvg--_wk.js"
+4:"/_next/static/chunks/441v7mpatdhal.js"
+5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
+6:"/_next/static/chunks/1rm-7hih-1nq3.js"
+7:"/_next/static/chunks/1rks3nwf2nq2z.js"
+8:"/_next/static/chunks/3tg49c25r9np7.js"
+9:"/_next/static/chunks/0o4gcrw8o40qr.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1pjirmkxdbj2q.js"
-13:"/_next/static/chunks/0ufktpmkwzjiz.js"
-14:"/_next/static/chunks/38fsth0w88ksb.js"
+12:"/_next/static/chunks/1klpk81hy1q_9.js"
+13:"/_next/static/chunks/0tn7jw-tlq39v.js"
+14:"/_next/static/chunks/0kti7gf3f0hov.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -457,11 +457,11 @@ e:X
 <h3 id="section"></h3>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-265079676","config":{"title":"Maven：依赖管理与项目构建","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-09T13:51:04.000Z","createdAt":"2026-04-09T13:51:04.000Z","updatedAt":"2026-04-13T14:23:27.000Z","contentUpdatedAt":"2026-04-13T14:23:26.000Z","firstPublishedAt":"2026-04-09T13:51:19.160Z","publishedAt":"2026-04-13T14:23:26.000Z","summary":"初始Maven介绍Maven 是一款用于管理和构建Java项目的工具，是Apache旗下的一个开源项目 。Apache 软件基金会，成立于1999年7月，是目前世界上最大的最受欢迎的开源软件基金会，也是一个专门为支持开源项目而生的非盈利性组织。开源项目：https://www.apache.o...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":265079676,"slug":"onyrmny6mv6lorg7","directory":["Web后端开发 + AI","Web后端基础","Maven项目管理工具"],"status":1,"empty":false,"bodySha256":"3dca784fbb7fe5242a7115042f556c37a10e34cc09a8ebce8af16914a933cf1f","missingImageReferences":[]}},"html":"$17","toc":[{"id":"初始maven","text":"初始Maven","level":2},{"id":"介绍","text":"介绍","level":3},{"id":"maven的作用","text":"Maven的作用","level":3},{"id":"依赖管理","text":"依赖管理","level":4},{"id":"项目构建","text":"项目构建","level":4},{"id":"统一项目结构","text":"统一项目结构","level":4},{"id":"在maven项目的目录结构中","text":"在maven项目的目录结构中","level":3},{"id":"maven概述","text":"Maven概述","level":2},{"id":"maven介绍","text":"Maven介绍","level":3},{"id":"maven模型","text":"Maven模型","level":3},{"id":"maven仓库","text":"Maven仓库","level":3},{"id":"maven安装","text":"Maven安装","level":3},{"id":"安装步骤","text":"安装步骤","level":4},{"id":"idea集成maven","text":"IDEA集成Maven","level":2},{"id":"创建maven项目","text":"创建Maven项目","level":3},{"id":"编译器内部实现-maven-jdk-版本的控制-实现","text":"编译器内部实现 Maven , JDK 版本的控制 实现","level":4},{"id":"从零开始创建一个maven项目","text":"从零开始创建一个Maven项目","level":4},{"id":"pom文件详解","text":"pom文件详解","level":4},{"id":"maven坐标","text":"Maven坐标","level":3},{"id":"导入maven项目","text":"导入Maven项目","level":3},{"id":"依赖管理-2","text":"依赖管理","level":2},{"id":"依赖配置","text":"依赖配置","level":3},{"id":"基本配置","text":"基本配置","level":4},{"id":"查找依赖","text":"**查找依赖**","level":4},{"id":"依赖传递","text":"依赖传递","level":4},{"id":"排除依赖","text":"排除依赖","level":4},{"id":"section","text":"","level":3}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-265079676","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

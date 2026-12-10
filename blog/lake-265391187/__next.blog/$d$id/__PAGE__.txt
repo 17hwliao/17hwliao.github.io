@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2aihu81mhkvys.js"
-4:"/_next/static/chunks/2h89fnkq7-a-e.js"
-5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
-6:"/_next/static/chunks/383xprpjv47_7.js"
-7:"/_next/static/chunks/24y2bicchdq6i.js"
-8:"/_next/static/chunks/2-w1k49_vzz_b.js"
-9:"/_next/static/chunks/3-19xr_t2_lt5.js"
+3:"/_next/static/chunks/3uto5yvg--_wk.js"
+4:"/_next/static/chunks/441v7mpatdhal.js"
+5:"/_next/static/chunks/3t6c-hzuw3jjn.js"
+6:"/_next/static/chunks/1rm-7hih-1nq3.js"
+7:"/_next/static/chunks/1rks3nwf2nq2z.js"
+8:"/_next/static/chunks/3tg49c25r9np7.js"
+9:"/_next/static/chunks/0o4gcrw8o40qr.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/1pjirmkxdbj2q.js"
-13:"/_next/static/chunks/0ufktpmkwzjiz.js"
-14:"/_next/static/chunks/38fsth0w88ksb.js"
+12:"/_next/static/chunks/1klpk81hy1q_9.js"
+13:"/_next/static/chunks/0tn7jw-tlq39v.js"
+14:"/_next/static/chunks/0kti7gf3f0hov.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[78094,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -457,11 +457,11 @@ public class UserServiceTest {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-265391187","config":{"title":"JUnit：断言与测试生命周期","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-12T06:45:57.000Z","createdAt":"2026-04-12T06:45:57.000Z","updatedAt":"2026-04-26T03:47:06.000Z","contentUpdatedAt":"2026-04-26T03:47:05.000Z","firstPublishedAt":"2026-04-12T06:46:10.600Z","publishedAt":"2026-04-26T03:47:05.000Z","summary":"单元测试介绍测试：是一种用来促进鉴定软件的正确性、完整性、安全性和质量的过程。阶段划分：单元测试、集成测试、系统测试、验收测试。1). 单元测试介绍：对软件的基本组成单位进行测试，最小测试单位。目的：检验软件基本组成单位的正确性。","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":265391187,"slug":"ggte92nzg7kwaczm","directory":["Web后端开发 + AI","Web后端基础","测试( JUnit白盒 )"],"status":1,"empty":false,"bodySha256":"6258afcf7569ce6b611f86ba1bb58a5642b9656f551336748ea56be5f91313be","missingImageReferences":[]}},"html":"$17","toc":[{"id":"单元测试","text":"单元测试","level":2},{"id":"介绍","text":"介绍","level":3},{"id":"junit入门-第三方引入专业的测试框架","text":"Junit入门\\( 第三方引入专业的测试框架 \\)","level":3},{"id":"单元测试-2","text":"单元测试","level":4},{"id":"入门程序","text":"入门程序","level":4},{"id":"断言-可以正常测试输出-但需要看测试出的效果是否正确","text":"断言 \\( 可以正常测试输出 , 但需要看测试出的效果是否正确 \\)","level":3},{"id":"常见注解","text":"常见注解","level":3},{"id":"依赖范围","text":"依赖范围","level":3},{"id":"maven常见问题","text":"Maven常见问题","level":2},{"id":"原理层面","text":"原理层面 :","level":2},{"id":"maven生命周期","text":"Maven生命周期","level":3},{"id":"介绍-2","text":"介绍","level":4},{"id":"执行","text":"执行","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-265391187","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"5ydG762nJ_UMmefcnNYv_"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1klpk81hy1q_9.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0tn7jw-tlq39v.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/0kti7gf3f0hov.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true
