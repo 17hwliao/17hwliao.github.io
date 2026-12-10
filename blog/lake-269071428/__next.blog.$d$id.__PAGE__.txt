@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0c_ej-xome3xs.js"
-13:"/_next/static/chunks/26v-pnkdn8jkt.js"
-14:"/_next/static/chunks/2n54artz73sdt.js"
+12:"/_next/static/chunks/1pjirmkxdbj2q.js"
+13:"/_next/static/chunks/0ufktpmkwzjiz.js"
+14:"/_next/static/chunks/38fsth0w88ksb.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -211,11 +211,11 @@ func main() {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-269071428","config":{"title":"Go：变量声明与输入输出","tags":["Goland"],"date":"2026-05-09T13:46:15.000Z","createdAt":"2026-05-09T13:46:15.000Z","updatedAt":"2026-08-04T11:36:31.000Z","contentUpdatedAt":"2026-08-04T11:36:31.000Z","firstPublishedAt":"2026-05-09T13:46:52.412Z","publishedAt":"2026-08-04T11:36:31.000Z","summary":"变量定义标准的变量定义Go复制代码package main import \"fmt\" func main() { // 先定义，再赋值 var name string name = \"枫枫\" fmt.Println(name) // var 变量名 类型 = \"变量值\" var userNam...","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":269071428,"slug":"kim3gfw3kkgp7otl","directory":["Goland","Goland 语言入门","变量定义加输入输出"],"status":1,"empty":false,"bodySha256":"0e8adf2eb64a216990a84daa350b6c689edceea812f035c065e0517107f8bcc2","missingImageReferences":[]}},"html":"$17","toc":[{"id":"变量定义","text":"变量定义","level":2},{"id":"变量类型省略","text":"变量类型省略","level":3},{"id":"简短声明","text":"简短声明","level":3},{"id":"全局变量与局部变量","text":"全局变量与局部变量","level":3},{"id":"定义多个变量","text":"定义多个变量","level":3},{"id":"常量定义","text":"常量定义","level":3},{"id":"命名规范","text":"命名规范","level":3},{"id":"输出","text":"输出","level":2},{"id":"格式化输出","text":"格式化输出","level":3},{"id":"输入","text":"输入","level":2},{"id":"参考文档","text":"参考文档","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-269071428","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

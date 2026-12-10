@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0c_ej-xome3xs.js"
-13:"/_next/static/chunks/26v-pnkdn8jkt.js"
-14:"/_next/static/chunks/2n54artz73sdt.js"
+12:"/_next/static/chunks/1pjirmkxdbj2q.js"
+13:"/_next/static/chunks/0ufktpmkwzjiz.js"
+14:"/_next/static/chunks/38fsth0w88ksb.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 18:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
 19:"$Sreact.suspense"
 1c:"ViewportBoundary"
@@ -44,10 +44,10 @@ e:X
 <li><p>缺点：开发维护麻烦</p>
 </li>
 </ul>
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-259857757","config":{"title":"Web 基础：静态资源与应用架构","tags":["JAVA"],"date":"2026-03-06T14:00:16.000Z","createdAt":"2026-03-06T14:00:16.000Z","updatedAt":"2026-05-02T06:27:42.000Z","contentUpdatedAt":"2026-05-02T06:27:41.000Z","firstPublishedAt":"2026-04-09T13:46:44.817Z","publishedAt":"2026-05-02T06:27:41.000Z","summary":"必备 基础知识 那在前面讲解Web前端开发的时候，我们学习了前端网页开发的三剑客HTML、CSS、JS，通过这三项技术，我们就可以制作前端页面了。 那最终，这些个页面资料，我们就可以部署在服务器上，然后打开浏览器就可以直接访问服务器上部署的前端页面了。而像HTML、CSS、JS 以及图片、音频...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":259857757,"slug":"diagswofsqbvrund","directory":["Web后端开发 + AI"],"status":1,"empty":false,"bodySha256":"68fb024659f04264659bdaf9b168a87e551d34cd75555d51811f0188059392ba","missingImageReferences":[]}},"html":"$17","toc":[{"id":"必备-基础知识","text":"必备 基础知识","level":3}]}],[["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-259857757","config":{"title":"Web 基础：静态资源与应用架构","tags":["JAVA"],"date":"2026-03-06T14:00:16.000Z","createdAt":"2026-03-06T14:00:16.000Z","updatedAt":"2026-05-02T06:27:42.000Z","contentUpdatedAt":"2026-05-02T06:27:41.000Z","firstPublishedAt":"2026-04-09T13:46:44.817Z","publishedAt":"2026-05-02T06:27:41.000Z","summary":"必备 基础知识 那在前面讲解Web前端开发的时候，我们学习了前端网页开发的三剑客HTML、CSS、JS，通过这三项技术，我们就可以制作前端页面了。 那最终，这些个页面资料，我们就可以部署在服务器上，然后打开浏览器就可以直接访问服务器上部署的前端页面了。而像HTML、CSS、JS 以及图片、音频...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":259857757,"slug":"diagswofsqbvrund","directory":["Web后端开发 + AI"],"status":1,"empty":false,"bodySha256":"68fb024659f04264659bdaf9b168a87e551d34cd75555d51811f0188059392ba","missingImageReferences":[]}},"html":"$17","toc":[{"id":"必备-基础知识","text":"必备 基础知识","level":3}]}],[["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-259857757","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"xDUFzmKoe0BRhkcJ66LfW"}
 1a:null
 22:true
 e:300

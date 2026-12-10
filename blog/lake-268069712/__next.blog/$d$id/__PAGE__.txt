@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0c_ej-xome3xs.js"
-13:"/_next/static/chunks/26v-pnkdn8jkt.js"
-14:"/_next/static/chunks/2n54artz73sdt.js"
+12:"/_next/static/chunks/1pjirmkxdbj2q.js"
+13:"/_next/static/chunks/0ufktpmkwzjiz.js"
+14:"/_next/static/chunks/38fsth0w88ksb.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -2026,11 +2026,11 @@ public class UploadController {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-268069712","config":{"title":"Spring Boot：Bean 与自动配置","tags":["JAVA","Web后端开发 + AI"],"date":"2026-05-01T02:14:23.000Z","createdAt":"2026-05-01T02:14:23.000Z","updatedAt":"2026-05-02T01:45:02.000Z","contentUpdatedAt":"2026-05-02T01:45:00.000Z","firstPublishedAt":"2026-05-01T02:14:53.704Z","publishedAt":"2026-05-02T01:45:00.000Z","summary":"前面十多天的课程当中，我们学习的都是web开发的技术使用，都是面向应用层面的，我们学会了怎么样去用。而我们今天所要学习的是web后端开发的最后一个篇章springboot原理篇，主要偏向于底层原理。我们今天的课程安排包括这么三个部分：配置优先级Bean的管理剖析Springboot的底层原理配...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":268069712,"slug":"xuylndkgeh4il1gg","directory":["Web后端开发 + AI","SpringBoot原理篇"],"status":1,"empty":false,"bodySha256":"b65e7a8963cb707389ee8768bad863edcf49575239cfaa294926bfeabb2c2c6a","missingImageReferences":[]}},"html":"$17","toc":[{"id":"配置优先级","text":"配置优先级","level":2},{"id":"bean的管理","text":"Bean的管理","level":2},{"id":"bean的作用域","text":"Bean的作用域","level":3},{"id":"第三方bean","text":"第三方Bean","level":3},{"id":"springboot原理","text":"SpringBoot原理","level":2},{"id":"起步依赖","text":"起步依赖","level":3},{"id":"自动配置","text":"自动配置","level":3},{"id":"实现方案","text":"实现方案","level":4},{"id":"方案一","text":"方案一","level":5},{"id":"方案二","text":"方案二","level":5},{"id":"方案三","text":"**方案三\\.**","level":5},{"id":"方案四","text":"**方案四**","level":5},{"id":"源码跟踪","text":"源码跟踪","level":5},{"id":"原理分析","text":"原理分析","level":4},{"id":"源码跟踪-2","text":"源码跟踪","level":5},{"id":"conditional","text":"@Conditional","level":5},{"id":"自定义starter","text":"自定义starter","level":4},{"id":"分析","text":"分析","level":5},{"id":"需求","text":"需求","level":5},{"id":"实现","text":"实现","level":5},{"id":"测试","text":"测试","level":5}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-268069712","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

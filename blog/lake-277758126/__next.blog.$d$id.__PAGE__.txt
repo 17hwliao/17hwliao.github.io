@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0c_ej-xome3xs.js"
-13:"/_next/static/chunks/26v-pnkdn8jkt.js"
-14:"/_next/static/chunks/2n54artz73sdt.js"
+12:"/_next/static/chunks/1pjirmkxdbj2q.js"
+13:"/_next/static/chunks/0ufktpmkwzjiz.js"
+14:"/_next/static/chunks/38fsth0w88ksb.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -1343,11 +1343,11 @@ func main(){
 <span class="line"><span>最好输出这种字段形式的消息 ; </span></span></code></pre>11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-277758126","config":{"title":"Zap：结构化日志与多路输出","tags":["Goland"],"date":"2026-07-15T13:56:50.000Z","createdAt":"2026-07-15T13:56:50.000Z","updatedAt":"2026-07-28T12:59:41.000Z","contentUpdatedAt":"2026-07-23T14:29:38.000Z","firstPublishedAt":"2026-07-15T13:57:25.877Z","publishedAt":"2026-07-23T14:29:38.000Z","summary":"前提必须要背诵的结构化知识 : Debug &lt; Info &lt; Warn &lt; Error &lt; DPanic &lt; Panic &lt; Fatalzap功能强大, 配置项很多 ; 一般需要掌握的技能有以下这些 : 1.时间的格式化 ; 2.输出美化3.预设字段4.使用全局日","category":"Goland","source":{"type":"yuque-lakebook","book":"Goland","bookId":78896504,"docId":277758126,"slug":"rgmhd1gbv5w79kq6","directory":["Zap开源日志框架"],"status":1,"empty":false,"bodySha256":"d5cb340379b3ffd8066286902573d82585cac53054c2762c2a6478d738ee9181","missingImageReferences":[]}},"html":"$17","toc":[{"id":"前提必须要背诵的结构化知识","text":"前提必须要背诵的结构化知识 :","level":4},{"id":"安装","text":"安装","level":2},{"id":"基本使用","text":"基本使用","level":2},{"id":"newdevelopment","text":"NewDevelopment :","level":4},{"id":"newexample","text":"NewExample :","level":4},{"id":"newproduction-返回类型为json格式","text":"NewProduction\\(\\) : 返回类型为JSON格式","level":4},{"id":"设置日志级别","text":"设置日志级别","level":2},{"id":"时间格式化","text":"时间格式化","level":2},{"id":"标准日志和sugar日志","text":"标准日志和sugar日志","level":2},{"id":"结构化日志","text":"结构化日志","level":2},{"id":"日志输出美化","text":"日志输出美化","level":2},{"id":"实现输出控制颜色","text":"实现输出控制颜色","level":4},{"id":"日志前缀","text":"日志前缀","level":2},{"id":"全局日志","text":"全局日志","level":2},{"id":"日志双写","text":"日志双写","level":2},{"id":"方法一","text":"方法一 :","level":4},{"id":"方法二","text":"方法二 :","level":4},{"id":"日志切片","text":"日志切片","level":2},{"id":"让日志按时间实现分片","text":"让日志按时间实现分片 ;","level":4},{"id":"日志按照level实现分片","text":"日志按照Level实现分片","level":4},{"id":"zap-功能整合","text":"zap 功能整合","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-277758126","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0c_ej-xome3xs.js"
-13:"/_next/static/chunks/26v-pnkdn8jkt.js"
-14:"/_next/static/chunks/2n54artz73sdt.js"
+12:"/_next/static/chunks/1pjirmkxdbj2q.js"
+13:"/_next/static/chunks/0ufktpmkwzjiz.js"
+14:"/_next/static/chunks/38fsth0w88ksb.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -499,11 +499,11 @@ forwardedRunes 永远只能作下界参考
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"agentmesh-settlement-idempotency","config":{"title":"AgentMesh：Complete 结算分支与幂等控制","tags":["Goland","Agent项目","AgentMesh"],"date":"2026-09-29T11:44:20.000Z","summary":"从已预留的会话进入 Complete，核对 attempt 证据、最终 flush、取消或结算分支，以及 Redis 和 MySQL 的幂等边界。","category":"Goland","updatedAt":"2026-11-04T08:39:39.607Z","contentUpdatedAt":"2026-11-04T08:39:39.607Z","projectArticle":{"project":"agentmesh","order":9,"material":"面试准备.lakebook / 项目复盘","sourceSlug":"ki4ki8uq3lv1p1qb","sourceUpdatedAt":"2026-09-29T11:44:20.000Z","editedAt":"2026-11-04"}},"html":"$17","toc":[{"id":"实现概览","text":"实现概览","level":2},{"id":"实现细节","text":"实现细节","level":2},{"id":"第-0-步状态机长什么样","text":"第 0 步：状态机长什么样","level":2},{"id":"0-开局快照begin-成功之后","text":"0. 开局快照：`Begin()` 成功之后","level":2},{"id":"1-流式阶段证据是怎么攒进内存的","text":"1. 流式阶段：证据是怎么攒进内存的","level":2},{"id":"2-router-返回后gateway-的三路收口","text":"2. Router 返回后，Gateway 的三路收口","level":2},{"id":"3-complete-内部逐段走","text":"3. `Complete()` 内部逐段走","level":2},{"id":"31-幂等闸门第-182-行","text":"3.1 幂等闸门（第 182 行）","level":3},{"id":"32-最后一次-flush第-186-190-行","text":"3.2 最后一次 flush（第 186-190 行）","level":3},{"id":"33-核心分叉第-191-行","text":"3.3 核心分叉（第 191 行）","level":3},{"id":"34-settlement-三种结果coordinatorgo226","text":"3.4 `settlement()` 三种结果（coordinator.go:226）","level":3},{"id":"35-redis-结算coordinatorgo202","text":"3.5 Redis 结算（coordinator.go:202）","level":3},{"id":"36-mysql-终态-双-outboxpersistencego313","text":"3.6 MySQL 终态 + 双 outbox（persistence.go:313）","level":3},{"id":"4-三个数字场景代入","text":"4. 三个数字场景代入","level":2},{"id":"5-幂等回放演示","text":"5. 幂等回放演示","level":2},{"id":"6-测试对照每组对应上面哪个分支","text":"6. 测试对照（每组对应上面哪个分支）","level":2}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"agentmesh-settlement-idempotency","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

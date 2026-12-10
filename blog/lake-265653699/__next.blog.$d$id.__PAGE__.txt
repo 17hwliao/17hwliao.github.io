@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:"/_next/static/chunks/0c_ej-xome3xs.js"
-13:"/_next/static/chunks/26v-pnkdn8jkt.js"
-14:"/_next/static/chunks/2n54artz73sdt.js"
+12:"/_next/static/chunks/1pjirmkxdbj2q.js"
+13:"/_next/static/chunks/0ufktpmkwzjiz.js"
+14:"/_next/static/chunks/38fsth0w88ksb.js"
 15:"/_next/static/chunks/00edjbgd8r1iy.js"
-16:I[77668,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
+16:I[49660,["$3","$4","$5","$6","$7","$8","$9","$12","$13","$14","$15"],"default"]
 1e:"ViewportBoundary"
 1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
 20:"MetadataBoundary"
@@ -1216,11 +1216,11 @@ public class UserController {
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L16",null,{"slug":"lake-265653699","config":{"title":"Spring Boot Web 与 HTTP","tags":["JAVA","Web后端开发 + AI"],"date":"2026-04-14T01:21:39.000Z","createdAt":"2026-04-14T01:21:39.000Z","updatedAt":"2026-04-19T00:40:23.000Z","contentUpdatedAt":"2026-04-18T12:10:34.000Z","firstPublishedAt":"2026-04-14T01:21:57.818Z","publishedAt":"2026-04-18T12:10:34.000Z","summary":"SpringBootWeb入门那接下来呢，我们就要来讲解现在企业开发的主流技术 SpringBoot，并基于SpringBoot进行Web程序的开发 。概述在没有正式的学习SpringBoot之前，我们要先来了解下什么是Spring。我们可以打开Spring的官网(https://spring...","category":"JAVA","source":{"type":"yuque-lakebook","book":"JAVA","bookId":73377196,"docId":265653699,"slug":"px578ib0nw2y8g56","directory":["Web后端开发 + AI","Web后端基础","SpringBoot Web"],"status":1,"empty":false,"bodySha256":"84d8b173fdaccd28331fab5b6f135edebc0036f9d935493126967d44fe865ba3","missingImageReferences":[]}},"html":"$17","toc":[{"id":"springbootweb入门","text":"SpringBootWeb入门","level":2},{"id":"概述","text":"概述","level":3},{"id":"入门程序","text":"入门程序","level":3},{"id":"需求","text":"需求","level":4},{"id":"开发步骤","text":"开发步骤","level":4},{"id":"常见问题","text":"常见问题","level":4},{"id":"入门解析","text":"入门解析","level":3},{"id":"http协议","text":"HTTP协议","level":2},{"id":"http概述","text":"HTTP概述","level":3},{"id":"介绍","text":"介绍","level":4},{"id":"http请求协议","text":"HTTP请求协议","level":3},{"id":"介绍-2","text":"介绍","level":4},{"id":"获取请求数据-客户端产生-服务端获取-request回应都是get获取到已设定好的数据","text":"获取请求数据 \\( 客户端产生 , 服务端获取 \\) request\\(回应\\)\\.都是get\\(获取到已设定好的数据\\) ;","level":4},{"id":"设置响应数据-服务器产生-客户端获取-主要都是使用response回应set创建元素","text":"设置响应数据 \\( 服务器产生 , 客户端获取 \\) 主要都是使用response\\(回应\\)\\.set创建元素 ;","level":4},{"id":"http响应协议","text":"HTTP响应协议","level":3},{"id":"格式介绍","text":"格式介绍","level":4},{"id":"pringbootweb案例","text":"pringBootWeb案例","level":2},{"id":"需求说明","text":"需求说明","level":3},{"id":"代码实现","text":"代码实现","level":3},{"id":"responsebody","text":"@ResponseBody :","level":3},{"id":"问题分析","text":"问题分析","level":3},{"id":"分层解耦","text":"分层解耦","level":2},{"id":"三层架构","text":"三层架构","level":3},{"id":"介绍-3","text":"介绍","level":4},{"id":"代码拆分","text":"代码拆分","level":4},{"id":"分层解耦-2","text":"分层解耦","level":3},{"id":"问题分析-2","text":"问题分析","level":4},{"id":"解耦思路","text":"解耦思路","level":4},{"id":"iocampdi入门","text":"IOC&amp;DI入门","level":3},{"id":"ioc详解","text":"IOC详解","level":3},{"id":"4341-bean的声明","text":"4\\.3\\.4\\.1 Bean的声明","level":5},{"id":"4342-组件扫描","text":"4\\.3\\.4\\.2 组件扫描","level":5},{"id":"di详解","text":"DI详解","level":3},{"id":"autowired用法","text":"@Autowired用法","level":4},{"id":"注意事项","text":"注意事项","level":4},{"id":"常见状态码","text":"常见状态码","level":2},{"id":"响应状态码","text":"响应状态码","level":4}]}],["$L18","$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
 f:[["children",{"s":{"n":"id","t":"d","k":"lake-265653699","s":["components","services"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"C9UpmaVlTDEgCAUEDZ4sN"}
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"xDUFzmKoe0BRhkcJ66LfW"}
 26:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-18:["$","script","script-0",{"src":"/_next/static/chunks/0c_ej-xome3xs.js","async":true}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/26v-pnkdn8jkt.js","async":true}]
-1a:["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/1pjirmkxdbj2q.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/0ufktpmkwzjiz.js","async":true}]
+1a:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
 1b:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
 1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 25:true

@@ -1,38 +1,114 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/3_ytedcpb_hyg.js"
-4:"/_next/static/chunks/2eiv53gjkxrze.js"
-5:"/_next/static/chunks/1r_dv-vd9omqi.js"
-6:"/_next/static/chunks/3-0sp67385qdg.js"
-7:"/_next/static/chunks/0zsol7rnl0tcy.js"
-8:"/_next/static/chunks/0j9wvkheklo7t.js"
-9:"/_next/static/chunks/1ujvu93m_3rkd.js"
+3:"/_next/static/chunks/2aihu81mhkvys.js"
+4:"/_next/static/chunks/2h89fnkq7-a-e.js"
+5:"/_next/static/chunks/0qbmm6j5sj1rp.js"
+6:"/_next/static/chunks/383xprpjv47_7.js"
+7:"/_next/static/chunks/24y2bicchdq6i.js"
+8:"/_next/static/chunks/2-w1k49_vzz_b.js"
+9:"/_next/static/chunks/3-19xr_t2_lt5.js"
 a:I[42506,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[42363,["$3","$4","$5","$6","$7","$8","$9"],"default"]
-10:I[91519,["$3","$4","$5","$6","$7","$8","$9"],"ClientPageRoot"]
-11:"/_next/static/chunks/23i4jd9tmkvu7.js"
-12:"/_next/static/chunks/0td-ot0n15kpy.js"
-13:"/_next/static/chunks/2n54artz73sdt.js"
-14:"/_next/static/chunks/00edjbgd8r1iy.js"
-15:I[17253,["$3","$4","$5","$6","$7","$8","$9","$11","$12","$13","$14"],"default"]
-18:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-19:"$Sreact.suspense"
-1c:"ViewportBoundary"
-1d:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1c"]
-1e:"MetadataBoundary"
-1f:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+10:"/_next/static/chunks/2c5_f8-k9p3v7.js"
+11:"/_next/static/chunks/3oetz9mc4rktx.js"
+12:"/_next/static/chunks/38fsth0w88ksb.js"
+13:"/_next/static/chunks/00edjbgd8r1iy.js"
+14:I[31569,["$3","$4","$5","$6","$7","$8","$9","$10","$11","$12","$13"],"AboutClient"]
+1d:"ViewportBoundary"
+1e:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+1f:"MetadataBoundary"
+20:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"$1f"]
+21:"$Sreact.suspense"
 d:X
 d:C
 e:X
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L10",null,{"Component":"$15","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@16","$@17"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/23i4jd9tmkvu7.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0td-ot0n15kpy.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2n54artz73sdt.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
+15:Tf82,你好，我是 **17hwliao**，一个喜欢动手做东西、也喜欢折腾界面的后端开发者。
+
+我学过 Go 和 Java，现在在学习 Agent 与云原生架构相关知识，正在把工具调用、检索、工作流和工程化部署用到项目里。我把实现过程和遇到的问题记下来，方便以后回头看。
+
+> 或许不必太复杂。
+> Perhaps it doesn't need to be too complicated.
+
+## 学过什么，正在学什么
+
+- **学过 Go 和 Java**：Go 实践主要围绕并发、HTTP 服务、WebSocket / SSE 和服务端的状态处理；也留下了一些 Java 学习笔记。
+- **正在学习 Agent 与云原生**：关注工具调用、模型网关、工作流与执行安全，以及容器编排、服务网格与现代交付体系，边做边记录。
+- **数据库与工程实践**：MySQL、Redis、Kafka、SQL 执行计划与可追溯的诊断依据。
+- **应用与界面**：用 TypeScript、Next.js、Electron 与 Kotlin / Jetpack Compose，把工具与想法变成具体的交互。
+
+## 做过的项目
+
+- **[Zamap](https://github.com/17hwliao/zamap)**：纯 Go 单文件本机 AI-Agent 统一网关与控制面工作台，整合四协议互转、103+ Agent 无损配置、隐私脱敏与内置 MCP。
+- **[Zenbot](https://github.com/17hwliao/zebot)**：以桌面人物为入口的单机袖珍 Electron AI 桌宠，支持 19 分件 WebGL Rig、7 套配色热切换、本地 API Key 图文对话与 15 个对话式动作。
+- **[AI Help Chat（星音）v0.1.0](https://github.com/202-TM/ai_help_chat)**：面向 QQ / 微信的 Windows + Android 双端本地隐私优先 AI 聊天回复助手，支持 PC UIA 语义填入、Android 独立通知归并与局域网 AES-GCM 历史直连，绝不自动发送消息。
+- **[zelife](https://github.com/17hwliao/zelife)**：柔和极简的本地优先 Android 个人生活管理应用（Kotlin + Jetpack Compose），整合 Bento 总览、精确到分钟的原生闹钟、多账户智能财报、AndroidKeyStore 硬件加密密码本与 Sherpa-ONNX 端侧离线中文语音。
+- **[SQL Sentinel](https://github.com/17hwliao/sql-sentinel)**：用执行计划、候选方案和分级证据支持 SQL 优化。
+- **[AgentMesh](https://github.com/17hwliao/AgentMesh)**：统一模型接入，组织租户、路由、流式响应与预算。
+- **[Zenix](https://github.com/17hwliao/Zenix)**：属于自己的音乐空间，集成黄金多源聚合、个人 K 歌台与局域网红蓝 PK（Spleeter FP16 + SwiftF0）及 19 分件防误触 Zenbot 陪伴小人。
+- **[TableCard](https://github.com/17hwliao/Table-Card)**：在终端里选游戏、建房间、聊天和对局。
+- **[Skill](https://github.com/17hwliao/stage-pilot)**：个人 AI Agent 跨宿主 Skill 工程体系（Codex / Claude Code / Antigravity / Orca），统一整合 `stage-pilot`、`zeview`、`frontend-core` / `personal-frontend` 与 `spec-and-dispatch` 编排闭环。
+
+也在参与开源贡献：为 **tRPC-Agent-Go** 提交的 [工具执行安全 PR #2091](https://github.com/trpc-group/trpc-agent-go/pull/2091) 已合并，将执行前扫描、权限决策与结构化审计连接到工具调用流程。
+
+项目的具体介绍、运行画面和实现说明放在 [项目展示](/projects)。
+
+## 关于这个小站
+
+这是我的个人成长记录。想了解我做过什么，可以先看 [项目展示](/projects)；想看我怎么走到现在，可以翻 [文章归档](/blog)；想专心做事或听会儿雨声，可以打开 [STW 专注台](/clock)；想停一会儿，可以看看 [STW · Stop the World](/stw)；路过欢迎在 [留言板](/guestbook) 留下一句话，也可以点右下角的 **Zenbot** 一起逛小站。
+
+## 找到我
+
+- **GitHub**：[17hwliao](https://github.com/17hwliao)
+- **团队**：[lec-org](https://github.com/lec-org)
+- **邮箱**：[shiqihaowuliao@qq.com](mailto:shiqihaowuliao@qq.com)
+- **QQ**：3594513696
+
+如果想聊项目、合作或岗位机会，可以邮件联系我。16:T12d7,<p>你好，我是 <strong>17hwliao</strong>，一个喜欢动手做东西、也喜欢折腾界面的后端开发者。</p>
+<p>我学过 Go 和 Java，现在在学习 Agent 与云原生架构相关知识，正在把工具调用、检索、工作流和工程化部署用到项目里。我把实现过程和遇到的问题记下来，方便以后回头看。</p>
+<blockquote>
+<p>或许不必太复杂。
+Perhaps it doesn&#39;t need to be too complicated.</p>
+</blockquote>
+<h2 id="学过什么正在学什么">学过什么，正在学什么</h2><ul>
+<li><strong>学过 Go 和 Java</strong>：Go 实践主要围绕并发、HTTP 服务、WebSocket / SSE 和服务端的状态处理；也留下了一些 Java 学习笔记。</li>
+<li><strong>正在学习 Agent 与云原生</strong>：关注工具调用、模型网关、工作流与执行安全，以及容器编排、服务网格与现代交付体系，边做边记录。</li>
+<li><strong>数据库与工程实践</strong>：MySQL、Redis、Kafka、SQL 执行计划与可追溯的诊断依据。</li>
+<li><strong>应用与界面</strong>：用 TypeScript、Next.js、Electron 与 Kotlin / Jetpack Compose，把工具与想法变成具体的交互。</li>
+</ul>
+<h2 id="做过的项目">做过的项目</h2><ul>
+<li><strong><a href="https://github.com/17hwliao/zamap">Zamap</a></strong>：纯 Go 单文件本机 AI-Agent 统一网关与控制面工作台，整合四协议互转、103+ Agent 无损配置、隐私脱敏与内置 MCP。</li>
+<li><strong><a href="https://github.com/17hwliao/zebot">Zenbot</a></strong>：以桌面人物为入口的单机袖珍 Electron AI 桌宠，支持 19 分件 WebGL Rig、7 套配色热切换、本地 API Key 图文对话与 15 个对话式动作。</li>
+<li><strong><a href="https://github.com/202-TM/ai_help_chat">AI Help Chat（星音）v0.1.0</a></strong>：面向 QQ / 微信的 Windows + Android 双端本地隐私优先 AI 聊天回复助手，支持 PC UIA 语义填入、Android 独立通知归并与局域网 AES-GCM 历史直连，绝不自动发送消息。</li>
+<li><strong><a href="https://github.com/17hwliao/zelife">zelife</a></strong>：柔和极简的本地优先 Android 个人生活管理应用（Kotlin + Jetpack Compose），整合 Bento 总览、精确到分钟的原生闹钟、多账户智能财报、AndroidKeyStore 硬件加密密码本与 Sherpa-ONNX 端侧离线中文语音。</li>
+<li><strong><a href="https://github.com/17hwliao/sql-sentinel">SQL Sentinel</a></strong>：用执行计划、候选方案和分级证据支持 SQL 优化。</li>
+<li><strong><a href="https://github.com/17hwliao/AgentMesh">AgentMesh</a></strong>：统一模型接入，组织租户、路由、流式响应与预算。</li>
+<li><strong><a href="https://github.com/17hwliao/Zenix">Zenix</a></strong>：属于自己的音乐空间，集成黄金多源聚合、个人 K 歌台与局域网红蓝 PK（Spleeter FP16 + SwiftF0）及 19 分件防误触 Zenbot 陪伴小人。</li>
+<li><strong><a href="https://github.com/17hwliao/Table-Card">TableCard</a></strong>：在终端里选游戏、建房间、聊天和对局。</li>
+<li><strong><a href="https://github.com/17hwliao/stage-pilot">Skill</a></strong>：个人 AI Agent 跨宿主 Skill 工程体系（Codex / Claude Code / Antigravity / Orca），统一整合 <code>stage-pilot</code>、<code>zeview</code>、<code>frontend-core</code> / <code>personal-frontend</code> 与 <code>spec-and-dispatch</code> 编排闭环。</li>
+</ul>
+<p>也在参与开源贡献：为 <strong>tRPC-Agent-Go</strong> 提交的 <a href="https://github.com/trpc-group/trpc-agent-go/pull/2091">工具执行安全 PR #2091</a> 已合并，将执行前扫描、权限决策与结构化审计连接到工具调用流程。</p>
+<p>项目的具体介绍、运行画面和实现说明放在 <a href="/projects">项目展示</a>。</p>
+<h2 id="关于这个小站">关于这个小站</h2><p>这是我的个人成长记录。想了解我做过什么，可以先看 <a href="/projects">项目展示</a>；想看我怎么走到现在，可以翻 <a href="/blog">文章归档</a>；想专心做事或听会儿雨声，可以打开 <a href="/clock">STW 专注台</a>；想停一会儿，可以看看 <a href="/stw">STW · Stop the World</a>；路过欢迎在 <a href="/guestbook">留言板</a> 留下一句话，也可以点右下角的 <strong>Zenbot</strong> 一起逛小站。</p>
+<h2 id="找到我">找到我</h2><ul>
+<li><strong>GitHub</strong>：<a href="https://github.com/17hwliao">17hwliao</a></li>
+<li><strong>团队</strong>：<a href="https://github.com/lec-org">lec-org</a></li>
+<li><strong>邮箱</strong>：<a href="mailto:shiqihaowuliao@qq.com">shiqihaowuliao@qq.com</a></li>
+<li><strong>QQ</strong>：3594513696</li>
+</ul>
+<p>如果想聊项目、合作或岗位机会，可以邮件联系我。</p>
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L14",null,{"initialData":{"title":"关于 17hwliao","description":"或许不必太复杂","content":"$15"},"initialHtml":"$16"}],["$L17","$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$e"}}]]
 1:[["children",{"s":"about","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"C9UpmaVlTDEgCAUEDZ4sN"}
-16:{}
-17:"$f:0:1:d:r:props:children:0:props:serverProvidedParams:params"
-1a:null
-22:true
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0e1116"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"17hwliao"}],["$","meta","1",{"name":"description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","2",{"name":"author","content":"17hwliao"}],["$","meta","3",{"name":"creator","content":"17hwliao"}],["$","meta","4",{"property":"og:title","content":"17hwliao"}],["$","meta","5",{"property":"og:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"17hwliao"}],["$","meta","8",{"name":"twitter:description","content":"我学过 Go 和 Java，现在在学习 Agent 相关知识，也在做后端项目。\n云原生分块已经开好，接下来会整理容器、Kubernetes、可观测性与部署链路。\n这里记录我学过什么、做过什么，以及一路上的尝试和复盘。"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$e"}},"a":"$@23","u":"$@24","b":"xDUFzmKoe0BRhkcJ66LfW"}
+25:I[1547,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+17:["$","script","script-0",{"src":"/_next/static/chunks/2c5_f8-k9p3v7.js","async":true}]
+18:["$","script","script-1",{"src":"/_next/static/chunks/3oetz9mc4rktx.js","async":true}]
+19:["$","script","script-2",{"src":"/_next/static/chunks/38fsth0w88ksb.js","async":true}]
+1a:["$","script","script-3",{"src":"/_next/static/chunks/00edjbgd8r1iy.js","async":true}]
+1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+24:true
 e:300
+26:null
 e:C
-21:0
+23:0
 c:"$undefined"
-20:"$undefined"
-1b:"$undefined"
+22:"$undefined"
+1c:"$undefined"
