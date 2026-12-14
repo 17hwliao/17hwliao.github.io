@@ -55,6 +55,6 @@ npm run publish:pages
 
 源站采用 Next.js、React、TypeScript、Tailwind CSS 与 Motion，静态导出由 GitHub Pages 托管。静态资源的具体版本以 `build-info.json` 中对应的源码提交为准。
 
-博客源码采用 **GPL-3.0-only**，详见 [LICENSE](LICENSE)。沿用代码的声明见 [NOTICE](NOTICE) 和 [LICENSES](LICENSES)。文章、图片、音乐及各项目快照按各自权利与许可处理，不随源码统一改为 GPL。
+博客自有源码采用 **Apache-2.0**，详见 [LICENSE](LICENSE)。沿用代码的声明见 [NOTICE](NOTICE) 和 [LICENSES](LICENSES)。文章、图片、音乐及各项目快照按各自权利与许可处理。
 
 作者：[17hwliao](https://github.com/17hwliao) · 问题反馈：[源码仓库 Issues](https://github.com/17hwliao/17hwliao-blog/issues)

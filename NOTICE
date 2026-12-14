@@ -1,8 +1,8 @@
 17hwliao Blog
 Copyright (c) 2026 17hwliao
 
-The blog application and modifications are distributed under the GNU General
-Public License, version 3 only (SPDX-License-Identifier: GPL-3.0-only).
+Original code and modifications owned by 17hwliao are distributed under
+the Apache License, Version 2.0 (SPDX-License-Identifier: Apache-2.0).
 See LICENSE for the full license text.
 
 This distribution includes code originally licensed under the MIT License.
@@ -20,7 +20,7 @@ The Xingyin character and costume artwork in public/xingyin originates from
 the site owner's Zenix project (https://github.com/17hwliao/Zenix). The owner
 authorized its use in this blog. Zenix records the character artwork as
 AI-generated. Zenix names and character markings are retained. Artwork
-continues to follow the content-asset terms described above; the GPL source
+continues to follow the content-asset terms described above; the Apache-2.0 source
 license applies to the blog code. The seven original costume atlases and
 their SHA-256 checksums are listed in public/xingyin/asset-sources.json.
 
